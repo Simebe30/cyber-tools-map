@@ -1,17 +1,1039 @@
 {
-  "cracking": {
-    "icons": ["hi-hash", "hi-chip", "hi-key"],
-    "es": ["Tienes un hash capturado", "Pruebas millones de candidatos con diccionario + GPU", "Obtienes la contraseña en claro"],
-    "en": ["You have a captured hash", "You try millions of candidates with a wordlist + GPU", "You recover the cleartext password"]
+  "domains": {
+    "icons": [
+      "hi-globe",
+      "hi-search",
+      "hi-grid"
+    ],
+    "es": [
+      "Partes de un dominio o rango",
+      "Consultas DNS, WHOIS y registros públicos",
+      "Dibujas su infraestructura y subdominios"
+    ],
+    "en": [
+      "You start from a domain or range",
+      "You query DNS, WHOIS and public records",
+      "You map its infrastructure and subdomains"
+    ]
+  },
+  "projectdiscovery": {
+    "icons": [
+      "hi-globe",
+      "hi-rules",
+      "hi-alert"
+    ],
+    "es": [
+      "Das un dominio objetivo",
+      "Encadenas subfinder, httpx y nuclei",
+      "Obtienes activos vivos y vulnerabilidades"
+    ],
+    "en": [
+      "You give a target domain",
+      "You chain subfinder, httpx and nuclei",
+      "You get live assets and vulnerabilities"
+    ]
+  },
+  "people": {
+    "icons": [
+      "hi-user",
+      "hi-search",
+      "hi-eye"
+    ],
+    "es": [
+      "Partes de tu propio correo o usuario",
+      "Buscas en qué servicios y filtraciones aparece",
+      "Ves tu exposición para reducirla"
+    ],
+    "en": [
+      "You start from your own email or username",
+      "You search which services and breaches show it",
+      "You see your exposure in order to reduce it"
+    ]
+  },
+  "osint/metadata": {
+    "icons": [
+      "hi-file",
+      "hi-search",
+      "hi-eye"
+    ],
+    "es": [
+      "Tomas un fichero o foto",
+      "Extraes sus metadatos ocultos (autor, GPS, equipo)",
+      "Ves qué información revela"
+    ],
+    "en": [
+      "You take a file or photo",
+      "You extract its hidden metadata (author, GPS, device)",
+      "You see what information it reveals"
+    ]
+  },
+  "geolocation": {
+    "icons": [
+      "hi-photo",
+      "hi-search",
+      "hi-pin"
+    ],
+    "es": [
+      "Partes de una imagen o pista",
+      "Cruzas mapas y datos abiertos",
+      "Sitúas y verificas el lugar"
+    ],
+    "en": [
+      "You start from an image or clue",
+      "You cross-reference maps and open data",
+      "You locate and verify the place"
+    ]
+  },
+  "social": {
+    "icons": [
+      "hi-user",
+      "hi-search",
+      "hi-grid"
+    ],
+    "es": [
+      "Partes de un nombre de usuario",
+      "Lo buscas en redes y archivos web",
+      "Encuentras cuentas y rastros"
+    ],
+    "en": [
+      "You start from a username",
+      "You search it across social networks and web archives",
+      "You find accounts and traces"
+    ]
+  },
+  "cloud-exposure": {
+    "icons": [
+      "hi-cloud",
+      "hi-search",
+      "hi-file"
+    ],
+    "es": [
+      "Partes de un nombre de empresa o bucket",
+      "Buscas almacenamiento en la nube abierto",
+      "Ves qué ficheros quedan expuestos"
+    ],
+    "en": [
+      "You start from a company or bucket name",
+      "You search for open cloud storage",
+      "You see which files are exposed"
+    ]
+  },
+  "transport": {
+    "icons": [
+      "hi-pin",
+      "hi-signal",
+      "hi-grid"
+    ],
+    "es": [
+      "Eliges un barco, avión o zona",
+      "Consultas señales públicas (AIS/ADS-B)",
+      "Sigues su posición y rutas"
+    ],
+    "en": [
+      "You pick a ship, aircraft or area",
+      "You query public signals (AIS/ADS-B)",
+      "You track its position and routes"
+    ]
+  },
+  "darkweb": {
+    "icons": [
+      "hi-search",
+      "hi-globe",
+      "hi-file"
+    ],
+    "es": [
+      "Partes de un término o filtración",
+      "Rastreas servicios .onion",
+      "Encuentras menciones y datos expuestos"
+    ],
+    "en": [
+      "You start from a term or leak",
+      "You crawl .onion services",
+      "You find mentions and exposed data"
+    ]
+  },
+  "osint/frameworks": {
+    "icons": [
+      "hi-crosshair",
+      "hi-chip",
+      "hi-file"
+    ],
+    "es": [
+      "Defines el objetivo",
+      "El framework ejecuta muchos módulos OSINT",
+      "Reúne todo en un informe"
+    ],
+    "en": [
+      "You define the target",
+      "The framework runs many OSINT modules",
+      "It gathers everything into a report"
+    ]
+  },
+  "data-sources": {
+    "icons": [
+      "hi-database",
+      "hi-search",
+      "hi-file"
+    ],
+    "es": [
+      "Eliges un registro público",
+      "Consultas la fuente oficial",
+      "Obtienes datos verificables"
+    ],
+    "en": [
+      "You pick a public registry",
+      "You query the official source",
+      "You get verifiable data"
+    ]
   },
   "hosts-ports": {
-    "icons": ["hi-crosshair", "hi-signal", "hi-grid"],
-    "es": ["Defines un rango de IPs objetivo", "Envías sondas para ver qué responde", "Obtienes el mapa de hosts vivos y puertos abiertos"],
-    "en": ["You define a target IP range", "You send probes to see what answers", "You get a map of live hosts and open ports"]
+    "icons": [
+      "hi-crosshair",
+      "hi-signal",
+      "hi-grid"
+    ],
+    "es": [
+      "Defines un rango de IPs objetivo",
+      "Envías sondas para ver qué responde",
+      "Obtienes el mapa de hosts vivos y puertos abiertos"
+    ],
+    "en": [
+      "You define a target IP range",
+      "You send probes to see what answers",
+      "You get a map of live hosts and open ports"
+    ]
+  },
+  "vulns": {
+    "icons": [
+      "hi-crosshair",
+      "hi-rules",
+      "hi-alert"
+    ],
+    "es": [
+      "Apuntas a un sistema o servicio",
+      "El escáner lo compara con fallos conocidos",
+      "Lista las vulnerabilidades y su riesgo"
+    ],
+    "en": [
+      "You point at a system or service",
+      "The scanner matches it against known flaws",
+      "It lists vulnerabilities and their risk"
+    ]
+  },
+  "service-enum": {
+    "icons": [
+      "hi-grid",
+      "hi-search",
+      "hi-rules"
+    ],
+    "es": [
+      "Tienes puertos abiertos",
+      "Interrogas cada servicio por versión y datos",
+      "Obtienes un inventario detallado"
+    ],
+    "en": [
+      "You have open ports",
+      "You query each service for its version and data",
+      "You get a detailed inventory"
+    ]
+  },
+  "capture": {
+    "icons": [
+      "hi-signal",
+      "hi-grid",
+      "hi-eye"
+    ],
+    "es": [
+      "Pones la tarjeta a escuchar",
+      "Capturas los paquetes que circulan",
+      "Los analizas para ver qué pasa"
+    ],
+    "en": [
+      "You set the card to listen",
+      "You capture the packets flowing by",
+      "You analyse them to see what is happening"
+    ]
+  },
+  "packet-crafting": {
+    "icons": [
+      "hi-file",
+      "hi-signal",
+      "hi-eye"
+    ],
+    "es": [
+      "Diseñas un paquete a medida",
+      "Lo envías a la red",
+      "Observas cómo responde el sistema"
+    ],
+    "en": [
+      "You design a custom packet",
+      "You send it onto the network",
+      "You watch how the system responds"
+    ]
+  },
+  "mitm": {
+    "icons": [
+      "hi-link",
+      "hi-eye",
+      "hi-rules"
+    ],
+    "es": [
+      "Te sitúas entre dos equipos",
+      "El tráfico pasa por ti",
+      "Lo inspeccionas o lo modificas"
+    ],
+    "en": [
+      "You place yourself between two hosts",
+      "Traffic flows through you",
+      "You inspect or modify it"
+    ]
+  },
+  "proxies": {
+    "icons": [
+      "hi-browser",
+      "hi-eye",
+      "hi-rules"
+    ],
+    "es": [
+      "Enrutas el navegador por el proxy",
+      "Interceptas cada petición",
+      "La modificas y la reenvías"
+    ],
+    "en": [
+      "You route the browser through the proxy",
+      "You intercept each request",
+      "You modify and replay it"
+    ]
+  },
+  "content-discovery": {
+    "icons": [
+      "hi-globe",
+      "hi-rules",
+      "hi-folder"
+    ],
+    "es": [
+      "Partes de una URL",
+      "Pruebas rutas y ficheros con un diccionario",
+      "Descubres contenido oculto"
+    ],
+    "en": [
+      "You start from a URL",
+      "You try paths and files with a wordlist",
+      "You discover hidden content"
+    ]
+  },
+  "injection": {
+    "icons": [
+      "hi-code",
+      "hi-chip",
+      "hi-alert"
+    ],
+    "es": [
+      "Encuentras una entrada de datos",
+      "Inyectas payloads (SQL, comandos)",
+      "Confirmas si la app los ejecuta"
+    ],
+    "en": [
+      "You find a data input",
+      "You inject payloads (SQL, commands)",
+      "You confirm whether the app runs them"
+    ]
+  },
+  "web-scanners": {
+    "icons": [
+      "hi-globe",
+      "hi-search",
+      "hi-file"
+    ],
+    "es": [
+      "Apuntas a un sitio web",
+      "El escáner identifica tecnología y fallos",
+      "Obtienes un informe de hallazgos"
+    ],
+    "en": [
+      "You point at a website",
+      "The scanner identifies its tech and flaws",
+      "You get a findings report"
+    ]
+  },
+  "cracking": {
+    "icons": [
+      "hi-hash",
+      "hi-chip",
+      "hi-key"
+    ],
+    "es": [
+      "Tienes un hash capturado",
+      "Pruebas millones de candidatos con diccionario + GPU",
+      "Obtienes la contraseña en claro"
+    ],
+    "en": [
+      "You have a captured hash",
+      "You try millions of candidates with a wordlist + GPU",
+      "You recover the cleartext password"
+    ]
+  },
+  "online-bruteforce": {
+    "icons": [
+      "hi-door",
+      "hi-rules",
+      "hi-key"
+    ],
+    "es": [
+      "Eliges un servicio con login",
+      "Pruebas usuario/contraseña en serie",
+      "Encuentras credenciales válidas"
+    ],
+    "en": [
+      "You pick a service with a login",
+      "You try user/password combos in sequence",
+      "You find valid credentials"
+    ]
+  },
+  "wordlists": {
+    "icons": [
+      "hi-rules",
+      "hi-filter",
+      "hi-key"
+    ],
+    "es": [
+      "Partes de un objetivo o tema",
+      "Generas o eliges un diccionario",
+      "Lo usas para crackear o rociar"
+    ],
+    "en": [
+      "You start from a target or theme",
+      "You generate or pick a wordlist",
+      "You use it to crack or spray"
+    ]
+  },
+  "hash-id": {
+    "icons": [
+      "hi-hash",
+      "hi-search",
+      "hi-check"
+    ],
+    "es": [
+      "Tienes un hash desconocido",
+      "Analizas su formato y longitud",
+      "Sabes de qué tipo es"
+    ],
+    "en": [
+      "You have an unknown hash",
+      "You analyse its format and length",
+      "You know its type"
+    ]
+  },
+  "exploitation/frameworks": {
+    "icons": [
+      "hi-crosshair",
+      "hi-chip",
+      "hi-door"
+    ],
+    "es": [
+      "Eliges una vulnerabilidad",
+      "Lanzas el exploit desde el framework",
+      "Obtienes acceso al sistema"
+    ],
+    "en": [
+      "You pick a vulnerability",
+      "You launch the exploit from the framework",
+      "You gain access to the system"
+    ]
+  },
+  "exploit-search": {
+    "icons": [
+      "hi-rules",
+      "hi-search",
+      "hi-check"
+    ],
+    "es": [
+      "Tienes una versión vulnerable",
+      "Buscas exploits públicos para ella",
+      "Eliges el que encaja"
+    ],
+    "en": [
+      "You have a vulnerable version",
+      "You search public exploits for it",
+      "You pick the one that fits"
+    ]
+  },
+  "shells": {
+    "icons": [
+      "hi-door",
+      "hi-terminal",
+      "hi-server"
+    ],
+    "es": [
+      "Consigues ejecución en el objetivo",
+      "Abres una shell de conexión",
+      "Controlas el equipo de forma remota"
+    ],
+    "en": [
+      "You get execution on the target",
+      "You open a connection shell",
+      "You control the host remotely"
+    ]
+  },
+  "priv-linux": {
+    "icons": [
+      "hi-user",
+      "hi-search",
+      "hi-up"
+    ],
+    "es": [
+      "Tienes acceso de usuario",
+      "Buscas configuraciones débiles",
+      "Escalas a root"
+    ],
+    "en": [
+      "You have user access",
+      "You look for weak configurations",
+      "You escalate to root"
+    ]
+  },
+  "priv-windows": {
+    "icons": [
+      "hi-user",
+      "hi-rules",
+      "hi-up"
+    ],
+    "es": [
+      "Tienes acceso limitado",
+      "Enumeras servicios y permisos",
+      "Escalas a administrador/SYSTEM"
+    ],
+    "en": [
+      "You have limited access",
+      "You enumerate services and permissions",
+      "You escalate to administrator/SYSTEM"
+    ]
+  },
+  "credentials": {
+    "icons": [
+      "hi-chip",
+      "hi-key",
+      "hi-link"
+    ],
+    "es": [
+      "Estás dentro del sistema",
+      "Extraes credenciales de memoria o ficheros",
+      "Las reutilizas para moverte"
+    ],
+    "en": [
+      "You are inside the system",
+      "You extract credentials from memory or files",
+      "You reuse them to move laterally"
+    ]
+  },
+  "pivoting": {
+    "icons": [
+      "hi-server",
+      "hi-link",
+      "hi-grid"
+    ],
+    "es": [
+      "Controlas un equipo interno",
+      "Montas un túnel a través de él",
+      "Alcanzas redes antes inaccesibles"
+    ],
+    "en": [
+      "You control an internal host",
+      "You set up a tunnel through it",
+      "You reach previously unreachable networks"
+    ]
+  },
+  "ad-enum": {
+    "icons": [
+      "hi-key",
+      "hi-search",
+      "hi-link"
+    ],
+    "es": [
+      "Tienes credenciales de dominio",
+      "Consultas usuarios, grupos y permisos",
+      "Dibujas los caminos de ataque"
+    ],
+    "en": [
+      "You have domain credentials",
+      "You query users, groups and permissions",
+      "You map the attack paths"
+    ]
+  },
+  "ad-kerberos": {
+    "icons": [
+      "hi-ticket",
+      "hi-chip",
+      "hi-key"
+    ],
+    "es": [
+      "Pides tickets de Kerberos",
+      "Abusas de cuentas o configuraciones débiles",
+      "Robas o falsificas tickets de acceso"
+    ],
+    "en": [
+      "You request Kerberos tickets",
+      "You abuse weak accounts or configurations",
+      "You steal or forge access tickets"
+    ]
+  },
+  "wifi": {
+    "icons": [
+      "hi-wifi",
+      "hi-signal",
+      "hi-key"
+    ],
+    "es": [
+      "Pones la tarjeta en modo monitor",
+      "Capturas el handshake de la red",
+      "Intentas recuperar la contraseña"
+    ],
+    "en": [
+      "You put the card in monitor mode",
+      "You capture the network handshake",
+      "You try to recover the password"
+    ]
+  },
+  "bluetooth": {
+    "icons": [
+      "hi-bluetooth",
+      "hi-signal",
+      "hi-eye"
+    ],
+    "es": [
+      "Escaneas dispositivos cercanos",
+      "Capturas o enumeras su tráfico BLE",
+      "Analizas su seguridad"
+    ],
+    "en": [
+      "You scan nearby devices",
+      "You capture or enumerate their BLE traffic",
+      "You analyse their security"
+    ]
+  },
+  "awareness": {
+    "icons": [
+      "hi-mail",
+      "hi-signal",
+      "hi-eye"
+    ],
+    "es": [
+      "Preparas una campaña simulada",
+      "La envías a tu propia gente",
+      "Mides quién pica para formarles"
+    ],
+    "en": [
+      "You prepare a simulated campaign",
+      "You send it to your own people",
+      "You measure who falls for it to train them"
+    ]
+  },
+  "mfa-phishing": {
+    "icons": [
+      "hi-hook",
+      "hi-browser",
+      "hi-key"
+    ],
+    "es": [
+      "La víctima entra en una web proxy",
+      "Se autentica de verdad y pasa el MFA",
+      "El atacante roba su sesión ya validada"
+    ],
+    "en": [
+      "The victim visits a proxy site",
+      "They truly authenticate and pass MFA",
+      "The attacker steals the already-validated session"
+    ]
+  },
+  "disk": {
+    "icons": [
+      "hi-disk",
+      "hi-search",
+      "hi-file"
+    ],
+    "es": [
+      "Haces una imagen del disco",
+      "Recorres su sistema de ficheros",
+      "Recuperas y analizas evidencias"
+    ],
+    "en": [
+      "You image the disk",
+      "You traverse its file system",
+      "You recover and analyse evidence"
+    ]
+  },
+  "memory": {
+    "icons": [
+      "hi-chip",
+      "hi-search",
+      "hi-bug"
+    ],
+    "es": [
+      "Vuelcas la memoria RAM",
+      "La analizas con herramientas forenses",
+      "Encuentras procesos, claves y malware"
+    ],
+    "en": [
+      "You dump the RAM",
+      "You analyse it with forensic tools",
+      "You find processes, keys and malware"
+    ]
+  },
+  "win-artifacts": {
+    "icons": [
+      "hi-folder",
+      "hi-rules",
+      "hi-eye"
+    ],
+    "es": [
+      "Recoges artefactos de Windows",
+      "Los interpretas (registro, prefetch, logs)",
+      "Reconstruyes la actividad"
+    ],
+    "en": [
+      "You collect Windows artifacts",
+      "You interpret them (registry, prefetch, logs)",
+      "You reconstruct the activity"
+    ]
+  },
+  "steganography": {
+    "icons": [
+      "hi-photo",
+      "hi-search",
+      "hi-file"
+    ],
+    "es": [
+      "Sospechas de un fichero",
+      "Buscas datos ocultos dentro",
+      "Los extraes"
+    ],
+    "en": [
+      "You suspect a file",
+      "You look for data hidden inside",
+      "You extract it"
+    ]
+  },
+  "forensic-analysis": {
+    "icons": [
+      "hi-folder",
+      "hi-chip",
+      "hi-file"
+    ],
+    "es": [
+      "Reúnes los datos del caso",
+      "Usas utilidades de análisis",
+      "Obtienes una línea temporal o informe"
+    ],
+    "en": [
+      "You gather the case data",
+      "You use analysis utilities",
+      "You get a timeline or report"
+    ]
+  },
+  "siem": {
+    "icons": [
+      "hi-server",
+      "hi-chip",
+      "hi-alert"
+    ],
+    "es": [
+      "Envías registros de todos tus sistemas",
+      "El SIEM los correlaciona",
+      "Detecta y alerta de amenazas"
+    ],
+    "en": [
+      "You send logs from all your systems",
+      "The SIEM correlates them",
+      "It detects and alerts on threats"
+    ]
   },
   "ids-ips": {
-    "icons": ["hi-eye", "hi-rules", "hi-alert"],
-    "es": ["El sensor observa el tráfico de la red", "Lo compara con reglas y firmas de ataque", "Genera una alerta o bloquea la conexión"],
-    "en": ["The sensor watches network traffic", "It matches it against rules and attack signatures", "It raises an alert or blocks the connection"]
+    "icons": [
+      "hi-eye",
+      "hi-rules",
+      "hi-alert"
+    ],
+    "es": [
+      "El sensor observa el tráfico de la red",
+      "Lo compara con reglas y firmas de ataque",
+      "Genera una alerta o bloquea la conexión"
+    ],
+    "en": [
+      "The sensor watches network traffic",
+      "It matches it against rules and attack signatures",
+      "It raises an alert or blocks the connection"
+    ]
+  },
+  "hardening": {
+    "icons": [
+      "hi-rules",
+      "hi-shield",
+      "hi-check"
+    ],
+    "es": [
+      "Revisas la configuración actual",
+      "Aplicas guías de endurecimiento",
+      "Reduces la superficie de ataque"
+    ],
+    "en": [
+      "You review the current configuration",
+      "You apply hardening guides",
+      "You reduce the attack surface"
+    ]
+  },
+  "deception": {
+    "icons": [
+      "hi-grid",
+      "hi-eye",
+      "hi-alert"
+    ],
+    "es": [
+      "Despliegas señuelos (honeypots)",
+      "Un atacante interactúa con ellos",
+      "Te avisan de su presencia"
+    ],
+    "en": [
+      "You deploy decoys (honeypots)",
+      "An attacker interacts with them",
+      "They alert you to its presence"
+    ]
+  },
+  "disassemblers": {
+    "icons": [
+      "hi-file",
+      "hi-code",
+      "hi-eye"
+    ],
+    "es": [
+      "Cargas un binario",
+      "Lo desensamblas o decompilas",
+      "Entiendes qué hace por dentro"
+    ],
+    "en": [
+      "You load a binary",
+      "You disassemble or decompile it",
+      "You understand what it does inside"
+    ]
+  },
+  "malware-env": {
+    "icons": [
+      "hi-box",
+      "hi-bug",
+      "hi-eye"
+    ],
+    "es": [
+      "Preparas un entorno aislado",
+      "Ejecutas la muestra con seguridad",
+      "Observas su comportamiento"
+    ],
+    "en": [
+      "You set up an isolated environment",
+      "You run the sample safely",
+      "You observe its behaviour"
+    ]
+  },
+  "encryption": {
+    "icons": [
+      "hi-file",
+      "hi-lock",
+      "hi-key"
+    ],
+    "es": [
+      "Tienes datos sensibles",
+      "Los ciframos con una clave",
+      "Solo tú puedes abrirlos"
+    ],
+    "en": [
+      "You have sensitive data",
+      "You encrypt it with a key",
+      "Only you can open it"
+    ]
+  },
+  "anonymity": {
+    "icons": [
+      "hi-link",
+      "hi-mask",
+      "hi-globe"
+    ],
+    "es": [
+      "Enrutas tu tráfico por varias capas",
+      "Tu origen queda oculto",
+      "Navegas de forma anónima"
+    ],
+    "en": [
+      "You route your traffic through several layers",
+      "Your origin is hidden",
+      "You browse anonymously"
+    ]
+  },
+  "comms": {
+    "icons": [
+      "hi-phone",
+      "hi-key",
+      "hi-lock"
+    ],
+    "es": [
+      "Instalas una app cifrada",
+      "Intercambias claves con el contacto",
+      "Habláis sin que nadie lea"
+    ],
+    "en": [
+      "You install an encrypted app",
+      "You exchange keys with your contact",
+      "You talk with no one reading"
+    ]
+  },
+  "privacy/metadata": {
+    "icons": [
+      "hi-file",
+      "hi-clean",
+      "hi-check"
+    ],
+    "es": [
+      "Vas a compartir un fichero",
+      "Le limpias los metadatos",
+      "Lo envías sin rastros que te identifiquen"
+    ],
+    "en": [
+      "You are about to share a file",
+      "You clean its metadata",
+      "You send it with no traces that identify you"
+    ]
+  },
+  "physical-opsec": {
+    "icons": [
+      "hi-shield",
+      "hi-lock",
+      "hi-check"
+    ],
+    "es": [
+      "Identificas los riesgos físicos",
+      "Aplicas medidas (cifrado, borrado seguro)",
+      "Proteges tus dispositivos y datos"
+    ],
+    "en": [
+      "You identify the physical risks",
+      "You apply measures (encryption, secure wiping)",
+      "You protect your devices and data"
+    ]
+  },
+  "mobile": {
+    "icons": [
+      "hi-phone",
+      "hi-rules",
+      "hi-shield"
+    ],
+    "es": [
+      "Revisas permisos y apps del móvil",
+      "Aplicas ajustes de privacidad",
+      "Reduces el rastreo"
+    ],
+    "en": [
+      "You review phone permissions and apps",
+      "You apply privacy settings",
+      "You reduce tracking"
+    ]
+  },
+  "browser": {
+    "icons": [
+      "hi-browser",
+      "hi-rules",
+      "hi-shield"
+    ],
+    "es": [
+      "Partes de tu navegador",
+      "Añades extensiones y ajustes",
+      "Bloqueas rastreadores y fingerprinting"
+    ],
+    "en": [
+      "You start from your browser",
+      "You add extensions and settings",
+      "You block trackers and fingerprinting"
+    ]
+  },
+  "self-audit": {
+    "icons": [
+      "hi-user",
+      "hi-search",
+      "hi-check"
+    ],
+    "es": [
+      "Introduces tu correo o usuario",
+      "Compruebas filtraciones y exposición",
+      "Actúas para reducir el riesgo"
+    ],
+    "en": [
+      "You enter your email or username",
+      "You check breaches and exposure",
+      "You act to reduce the risk"
+    ]
+  },
+  "anti-facial": {
+    "icons": [
+      "hi-photo",
+      "hi-camera-off",
+      "hi-shield"
+    ],
+    "es": [
+      "Partes de una foto tuya",
+      "Le aplicas protección anti-reconocimiento",
+      "Dificultas que te identifiquen"
+    ],
+    "en": [
+      "You start from a photo of yourself",
+      "You apply anti-recognition protection",
+      "You make it harder to identify you"
+    ]
+  },
+  "guides": {
+    "icons": [
+      "hi-file",
+      "hi-rules",
+      "hi-shield"
+    ],
+    "es": [
+      "Eliges tu modelo de amenaza",
+      "Sigues la guía paso a paso",
+      "Mejoras tu privacidad"
+    ],
+    "en": [
+      "You pick your threat model",
+      "You follow the guide step by step",
+      "You improve your privacy"
+    ]
+  },
+  "vulnerable-apps": {
+    "icons": [
+      "hi-box",
+      "hi-bug",
+      "hi-check"
+    ],
+    "es": [
+      "Despliegas la app o máquina vulnerable",
+      "Practicas ataques de forma legal",
+      "Aprendes a detectarlos y corregirlos"
+    ],
+    "en": [
+      "You deploy the vulnerable app or machine",
+      "You practise attacks legally",
+      "You learn to detect and fix them"
+    ]
+  },
+  "distros-vms": {
+    "icons": [
+      "hi-box",
+      "hi-terminal",
+      "hi-check"
+    ],
+    "es": [
+      "Descargas la distro o VM",
+      "La arrancas con todo preinstalado",
+      "Trabajas con las herramientas listas"
+    ],
+    "en": [
+      "You download the distro or VM",
+      "You boot it with everything preinstalled",
+      "You work with the tools ready"
+    ]
   }
 }

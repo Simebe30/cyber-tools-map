@@ -84,7 +84,7 @@ function renderSubcategory(store, data, cat, sub, accent) {
     `<p class="subcategory__desc">${t(locale, `subcategoryDesc.${sub.id}`)}</p>`,
   );
 
-  const how = data.howto?.[sub.id];
+  const how = data.howto?.[key] ?? data.howto?.[sub.id];
   const steps = how ? how[locale] ?? how.en : null;
   if (steps?.length) {
     const icons = how.icons ?? [];
