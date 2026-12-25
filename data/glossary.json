@@ -404,5 +404,26 @@
       "es": "Punto donde un depurador detiene la ejecución de un programa para inspeccionar su estado.",
       "en": "Point where a debugger halts a program's execution to inspect its state."
     }
+  },
+  {
+    "term": "sandbox",
+    "i18n": {
+      "es": "Entorno aislado donde ejecutar software sospechoso para observar su comportamiento sin riesgo para el sistema real.",
+      "en": "Isolated environment to run suspicious software and observe its behaviour without risk to the real system."
+    }
+  },
+  {
+    "term": "regla YARA",
+    "i18n": {
+      "es": "Descripción de patrones (cadenas, bytes, condiciones) para identificar y clasificar ficheros o malware.",
+      "en": "Pattern description (strings, bytes, conditions) used to identify and classify files or malware."
+    }
+  },
+  {
+    "term": "IOC",
+    "i18n": {
+      "es": "Indicador de compromiso: dato observable (hash, dominio, IP…) que señala una posible intrusión.",
+      "en": "Indicator of compromise: an observable datum (hash, domain, IP…) that signals a possible intrusion."
+    }
   }
 ]

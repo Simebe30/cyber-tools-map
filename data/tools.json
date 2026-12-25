@@ -6019,5 +6019,124 @@
         "legitimateUse": "Debug, in an isolated lab, your own Windows executables or authorised samples to observe their runtime behaviour, for example when analysing malware."
       }
     }
+  },
+  {
+    "id": "remnux",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "REMnux",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": true,
+    "osiLayer": null,
+    "url": "https://github.com/REMnux/distro",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "flare-vm",
+      "yara"
+    ],
+    "tags": [
+      "malware-analysis",
+      "distro",
+      "lab",
+      "forensics"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una distribución de Linux basada en Ubuntu que reúne, ya instalada y configurada, una colección curada de herramientas gratuitas para analizar software malicioso. En lugar de perder tiempo buscando e instalando utilidades una a una, arrancas el entorno y tienes a mano herramientas para examinar ejecutables, documentos y scripts sospechosos, observar su comportamiento y estudiar sus comunicaciones de red. Se puede usar como máquina virtual lista para importar, instalar sobre un sistema existente o ejecutar por piezas como contenedores Docker.",
+        "legitimateUse": "Montar un laboratorio aislado para analizar muestras de malware propias o autorizadas sin arriesgar tus sistemas de producción, por ejemplo al investigar un incidente."
+      },
+      "en": {
+        "summary": "An Ubuntu-based Linux distribution that bundles, already installed and configured, a curated collection of free tools for analysing malicious software. Instead of wasting time finding and installing utilities one by one, you boot the environment and have at hand tools to examine suspicious executables, documents and scripts, observe their behaviour and study their network communications. It can be used as a ready-to-import virtual machine, installed onto an existing system, or run piecemeal as Docker containers.",
+        "legitimateUse": "Set up an isolated lab to analyse your own or authorised malware samples without risking your production systems, for example when investigating an incident."
+      }
+    }
+  },
+  {
+    "id": "flare-vm",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "FLARE-VM",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/mandiant/flare-vm",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "remnux",
+      "x64dbg"
+    ],
+    "tags": [
+      "malware-analysis",
+      "windows",
+      "lab",
+      "reverse-engineering"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una colección de scripts que convierte una máquina virtual Windows limpia en un entorno completo de ingeniería inversa y análisis de malware. En lugar de instalar manualmente decenas de herramientas, ejecutas el instalador y despliega y mantiene un conjunto curado de utilidades (desensambladores, depuradores, analizadores de ficheros, etc.) mediante gestores de paquetes. Es el equivalente a REMnux en el mundo Windows y permite reconstruir fácilmente un laboratorio reproducible a partir de una instantánea limpia.",
+        "legitimateUse": "Preparar un laboratorio Windows aislado y reproducible para analizar muestras propias o autorizadas, de modo que puedas revertir a un estado limpio tras cada análisis."
+      },
+      "en": {
+        "summary": "A collection of scripts that turns a clean Windows virtual machine into a full reverse-engineering and malware-analysis environment. Instead of manually installing dozens of tools, you run the installer and it deploys and maintains a curated set of utilities (disassemblers, debuggers, file analysers, etc.) through package managers. It is the Windows-world equivalent of REMnux and makes it easy to rebuild a reproducible lab from a clean snapshot.",
+        "legitimateUse": "Set up an isolated, reproducible Windows lab to analyse your own or authorised samples, so you can revert to a clean state after each analysis."
+      }
+    }
+  },
+  {
+    "id": "yara",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "YARA",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/VirusTotal/yara",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "remnux",
+      "flare-vm"
+    ],
+    "tags": [
+      "malware-analysis",
+      "pattern-matching",
+      "detection",
+      "classification"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta para describir y detectar patrones en ficheros, muy usada para identificar y clasificar muestras de malware. Escribes reglas que combinan cadenas de texto, secuencias de bytes y condiciones lógicas, y YARA te dice qué ficheros encajan con cada regla, lo que permite agrupar muestras de una misma familia o buscar indicadores concretos en grandes conjuntos de datos. Está muy integrada en flujos de análisis y threat intelligence; el proyecto original está en mantenimiento y tiene un sucesor reescrito llamado YARA-X.",
+        "legitimateUse": "Crear reglas para detectar y clasificar muestras o indicadores en tus propios sistemas y repositorios, por ejemplo para threat hunting o para reconocer familias de malware conocidas."
+      },
+      "en": {
+        "summary": "A tool for describing and detecting patterns in files, widely used to identify and classify malware samples. You write rules combining text strings, byte sequences and logical conditions, and YARA tells you which files match each rule, which lets you group samples of the same family or search for specific indicators across large datasets. It is deeply integrated into analysis and threat-intelligence workflows; the original project is in maintenance mode and has a rewritten successor called YARA-X.",
+        "legitimateUse": "Write rules to detect and classify samples or indicators across your own systems and repositories, for example for threat hunting or to recognise known malware families."
+      }
+    }
   }
 ]
