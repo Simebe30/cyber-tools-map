@@ -6258,5 +6258,122 @@
         "legitimateUse": "Have your own isolated vulnerable target to legally practise reconnaissance, exploitation and post-exploitation without touching real systems."
       }
     }
+  },
+  {
+    "id": "kali-linux",
+    "category": "work-environments",
+    "subcategory": "distros-vms",
+    "name": "Kali Linux",
+    "license": "free",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "beginner",
+    "status": "active",
+    "flagship": true,
+    "osiLayer": null,
+    "url": "https://www.kali.org",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "parrot-os",
+      "blackarch"
+    ],
+    "tags": [
+      "distro",
+      "pentesting",
+      "linux",
+      "lab"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una distribución de Linux basada en Debian y pensada específicamente para pruebas de penetración, análisis forense e investigación de seguridad. Su gran ventaja es que viene con cientos de herramientas de seguridad ya instaladas y configuradas, además de un núcleo preparado para tareas como la inyección de paquetes en redes inalámbricas, de modo que tienes un entorno de trabajo listo desde el primer arranque. Se puede usar como sistema instalado, en vivo desde USB, en máquina virtual o incluso en dispositivos ARM, y está mantenida por OffSec.",
+        "legitimateUse": "Disponer de un entorno de trabajo preparado para auditar tus propios sistemas o redes, o los que tengas permiso explícito para evaluar, sin tener que instalar cada herramienta por separado."
+      },
+      "en": {
+        "summary": "A Debian-based Linux distribution designed specifically for penetration testing, digital forensics and security research. Its big advantage is that it ships with hundreds of security tools already installed and configured, plus a kernel prepared for tasks such as wireless packet injection, so you have a ready-to-use working environment from the first boot. It can be used as an installed system, live from USB, in a virtual machine or even on ARM devices, and is maintained by OffSec.",
+        "legitimateUse": "Have a ready-made working environment to audit your own systems or networks, or those you have explicit permission to assess, without installing each tool separately."
+      }
+    }
+  },
+  {
+    "id": "parrot-os",
+    "category": "work-environments",
+    "subcategory": "distros-vms",
+    "name": "Parrot OS",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://parrotsec.org",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "kali-linux",
+      "blackarch"
+    ],
+    "tags": [
+      "distro",
+      "pentesting",
+      "privacy",
+      "linux"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una distribución de Linux basada en Debian centrada en seguridad, privacidad y desarrollo, y una alternativa directa a Kali. Su edición Security trae un amplio conjunto de herramientas de pentesting, forense e ingeniería inversa, mientras que la edición Home se orienta al uso diario con utilidades de privacidad y anonimato. Suele considerarse algo más ligera y cómoda para el día a día que Kali, y ofrece ediciones específicas, incluida una pensada para los retos de Hack The Box.",
+        "legitimateUse": "Trabajar en un entorno con herramientas de seguridad y privacidad ya integradas para auditar sistemas propios o autorizados, o para operar de forma más reservada en tus propias investigaciones."
+      },
+      "en": {
+        "summary": "A Debian-based Linux distribution focused on security, privacy and development, and a direct alternative to Kali. Its Security edition ships a broad set of pentesting, forensics and reverse-engineering tools, while the Home edition targets daily use with privacy and anonymity utilities. It is often considered somewhat lighter and more comfortable for everyday use than Kali, and it offers specific editions, including one aimed at Hack The Box challenges.",
+        "legitimateUse": "Work in an environment with security and privacy tools already integrated to audit your own or authorised systems, or to operate more privately in your own research."
+      }
+    }
+  },
+  {
+    "id": "blackarch",
+    "category": "work-environments",
+    "subcategory": "distros-vms",
+    "name": "BlackArch Linux",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.blackarch.org",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "kali-linux",
+      "parrot-os"
+    ],
+    "tags": [
+      "distro",
+      "pentesting",
+      "arch-linux",
+      "lab"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una distribución de pruebas de penetración basada en Arch Linux que reúne un enorme repositorio de herramientas de seguridad (varios miles), organizadas por categorías e instalables de forma individual o en grupos. A diferencia de Kali o Parrot, que parten de Debian, BlackArch sigue el modelo de Arch con actualizaciones continuas (rolling release) y, muy útil, puede añadirse como repositorio sobre una instalación de Arch ya existente en lugar de instalar un sistema aparte. Por su filosofía Arch, está más orientada a usuarios con experiencia en Linux.",
+        "legitimateUse": "Montar un entorno de trabajo con un catálogo muy amplio de herramientas para auditar sistemas propios o autorizados, especialmente si ya trabajas sobre Arch Linux."
+      },
+      "en": {
+        "summary": "A penetration-testing distribution based on Arch Linux that gathers a huge repository of security tools (several thousand), organised by category and installable individually or in groups. Unlike Kali or Parrot, which start from Debian, BlackArch follows the Arch model with rolling-release updates and, very usefully, can be added as a repository on top of an existing Arch installation instead of installing a separate system. Because of its Arch philosophy, it is aimed more at users experienced with Linux.",
+        "legitimateUse": "Set up a working environment with a very large catalogue of tools to audit your own or authorised systems, especially if you already work on Arch Linux."
+      }
+    }
   }
 ]

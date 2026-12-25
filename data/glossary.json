@@ -446,5 +446,26 @@
       "es": "Cross-site scripting: inyección de código en una web que se ejecuta en el navegador de otros usuarios.",
       "en": "Cross-site scripting: injecting code into a website that runs in other users' browsers."
     }
+  },
+  {
+    "term": "distro",
+    "i18n": {
+      "es": "Distribución de Linux: un sistema operativo completo con su selección de software ya integrada.",
+      "en": "Linux distribution: a complete operating system with its own bundled selection of software."
+    }
+  },
+  {
+    "term": "máquina virtual",
+    "i18n": {
+      "es": "Ordenador simulado por software que corre dentro de otro, útil para aislar entornos de prueba.",
+      "en": "Software-simulated computer running inside another, useful for isolating test environments."
+    }
+  },
+  {
+    "term": "rolling release",
+    "i18n": {
+      "es": "Modelo de actualización continua en el que el sistema se mantiene al día sin versiones mayores separadas.",
+      "en": "Continuous-update model where the system stays current without separate major versions."
+    }
   }
 ]
