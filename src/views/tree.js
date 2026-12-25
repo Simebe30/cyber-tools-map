@@ -42,6 +42,13 @@ export function renderTree(store, data) {
     );
 
     const body = node.querySelector(".category__body");
+    body.insertAdjacentHTML(
+      "beforeend",
+      `<div class="category__intro">
+        <svg class="category__illu" aria-hidden="true"><use href="#illu-${cat.id}"></use></svg>
+        <p class="category__desc">${t(locale, `categoryDesc.${cat.id}`)}</p>
+      </div>`,
+    );
     for (const sub of cat.subcategories) {
       body.appendChild(renderSubcategory(store, data, cat, sub, accent));
     }
@@ -72,6 +79,10 @@ function renderSubcategory(store, data, cat, sub, accent) {
   );
 
   const list = node.querySelector(".subcategory__tools");
+  list.insertAdjacentHTML(
+    "beforeend",
+    `<p class="subcategory__desc">${t(locale, `subcategoryDesc.${sub.id}`)}</p>`,
+  );
   for (const tool of tools) {
     const btn = document.createElement("button");
     btn.type = "button";

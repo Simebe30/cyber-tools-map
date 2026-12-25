@@ -30,9 +30,12 @@
 
   <script>
     // Inline the sprite so <use href="#id"> resolves without a separate request.
-    fetch("assets/icons.svg")
-      .then((r) => r.text())
-      .then((svg) => { document.getElementById("sprite").innerHTML = svg; });
+    Promise.all([
+      fetch("assets/icons.svg").then((r) => r.text()),
+      fetch("assets/illustrations.svg").then((r) => r.text()),
+    ]).then(([icons, illustrations]) => {
+      document.getElementById("sprite").innerHTML = icons + illustrations;
+    });
   </script>
   <script type="module" src="src/main.js"></script>
 </body>
