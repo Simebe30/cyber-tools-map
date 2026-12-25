@@ -1,13 +1,16 @@
 {
   "cracking": {
+    "icons": ["hi-hash", "hi-chip", "hi-key"],
     "es": ["Tienes un hash capturado", "Pruebas millones de candidatos con diccionario + GPU", "Obtienes la contraseña en claro"],
     "en": ["You have a captured hash", "You try millions of candidates with a wordlist + GPU", "You recover the cleartext password"]
   },
   "hosts-ports": {
+    "icons": ["hi-crosshair", "hi-signal", "hi-grid"],
     "es": ["Defines un rango de IPs objetivo", "Envías sondas para ver qué responde", "Obtienes el mapa de hosts vivos y puertos abiertos"],
     "en": ["You define a target IP range", "You send probes to see what answers", "You get a map of live hosts and open ports"]
   },
   "ids-ips": {
+    "icons": ["hi-eye", "hi-rules", "hi-alert"],
     "es": ["El sensor observa el tráfico de la red", "Lo compara con reglas y firmas de ataque", "Genera una alerta o bloquea la conexión"],
     "en": ["The sensor watches network traffic", "It matches it against rules and attack signatures", "It raises an alert or blocks the connection"]
   }

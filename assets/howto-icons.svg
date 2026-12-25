@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="hi-hash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M9 4 7 20M17 4l-2 16M4 9h16M4 15h16"/>
+  </symbol>
+  <symbol id="hi-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <rect x="7" y="7" width="10" height="10" rx="1"/>
+    <path d="M10 4v3M14 4v3M10 17v3M14 17v3M4 10h3M4 14h3M17 10h3M17 14h3"/>
+  </symbol>
+  <symbol id="hi-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <circle cx="8" cy="12" r="4"/><path d="M12 12h8M18 12v4M21 12v3"/>
+  </symbol>
+  <symbol id="hi-crosshair" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <circle cx="12" cy="12" r="8"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>
+  </symbol>
+  <symbol id="hi-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M5 14a10 10 0 0114 0" opacity=".5"/><path d="M8 17a6 6 0 018 0"/>
+    <circle cx="12" cy="20" r="1.6" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="hi-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <rect x="4" y="4" width="16" height="16" rx="1"/><path d="M4 10h16M4 14h16M10 4v16M14 4v16" opacity=".6"/>
+    <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="hi-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>
+  </symbol>
+  <symbol id="hi-rules" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>
+  </symbol>
+  <symbol id="hi-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 4 22 20H2Z"/><path d="M12 10v5M12 18h.01"/>
+  </symbol>
+</svg>
