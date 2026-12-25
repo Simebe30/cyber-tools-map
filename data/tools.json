@@ -6138,5 +6138,125 @@
         "legitimateUse": "Write rules to detect and classify samples or indicators across your own systems and repositories, for example for threat hunting or to recognise known malware families."
       }
     }
+  },
+  {
+    "id": "dvwa",
+    "category": "labs",
+    "subcategory": "vulnerable-apps",
+    "name": "DVWA",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": true,
+    "osiLayer": null,
+    "url": "https://github.com/digininja/DVWA",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "juice-shop",
+      "metasploitable3"
+    ],
+    "tags": [
+      "lab",
+      "web-security",
+      "training",
+      "vulnerable-app"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una aplicación web deliberadamente insegura, pensada como campo de prácticas para aprender a explotar y, sobre todo, a corregir las vulnerabilidades web más habituales. Reúne ejercicios de inyección SQL, cross-site scripting, subida de ficheros, fuerza bruta y más, con un selector de nivel de dificultad que permite ir subiendo la exigencia a medida que aprendes. Se instala en un servidor local de laboratorio y nunca debe exponerse a Internet, porque es vulnerable a propósito.",
+        "legitimateUse": "Montar un laboratorio propio para practicar ataques y defensas web de forma legal, entender cómo surgen las vulnerabilidades y cómo mitigarlas en tu propio código."
+      },
+      "en": {
+        "summary": "A deliberately insecure web application, meant as a practice ground to learn how to exploit and, above all, how to fix the most common web vulnerabilities. It gathers exercises on SQL injection, cross-site scripting, file upload, brute force and more, with a difficulty-level selector that lets you raise the challenge as you learn. It is installed on a local lab server and must never be exposed to the Internet, because it is vulnerable on purpose.",
+        "legitimateUse": "Set up your own lab to legally practise web attacks and defences, understand how vulnerabilities arise and how to mitigate them in your own code."
+      }
+    }
+  },
+  {
+    "id": "juice-shop",
+    "category": "labs",
+    "subcategory": "vulnerable-apps",
+    "name": "OWASP Juice Shop",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/juice-shop/juice-shop",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "dvwa"
+    ],
+    "tags": [
+      "lab",
+      "web-security",
+      "owasp",
+      "ctf"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una aplicación web moderna e intencionadamente insegura, con aspecto de tienda online real, usada para aprender seguridad web de forma práctica. Cubre todas las categorías del OWASP Top Ten y muchos otros fallos, planteados como retos con distintos niveles de dificultad y un marcador que registra tu progreso, lo que la hace muy adecuada tanto para autoformación como para competiciones CTF. Al estar hecha con tecnologías actuales (JavaScript/TypeScript), refleja mejor que las apps clásicas cómo son las vulnerabilidades en aplicaciones reales de hoy.",
+        "legitimateUse": "Practicar en tu propio laboratorio la detección y corrección de vulnerabilidades web modernas, o montar retos de formación y concienciación para tu equipo."
+      },
+      "en": {
+        "summary": "A modern, intentionally insecure web application that looks like a real online shop, used to learn web security hands-on. It covers every OWASP Top Ten category and many other flaws, framed as challenges with different difficulty levels and a scoreboard that tracks your progress, which makes it well suited to both self-study and CTF competitions. Being built with current technologies (JavaScript/TypeScript), it reflects what vulnerabilities in today's real applications look like better than classic apps.",
+        "legitimateUse": "Practise detecting and fixing modern web vulnerabilities in your own lab, or set up training and awareness challenges for your team."
+      }
+    }
+  },
+  {
+    "id": "metasploitable3",
+    "category": "labs",
+    "subcategory": "vulnerable-apps",
+    "name": "Metasploitable3",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/rapid7/metasploitable3",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "dvwa",
+      "metasploit"
+    ],
+    "tags": [
+      "lab",
+      "vulnerable-vm",
+      "target",
+      "training"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una máquina virtual construida a propósito con multitud de vulnerabilidades, pensada como objetivo de prácticas para ensayar técnicas de explotación en un sistema completo, no solo una web. En lugar de descargar una imagen cerrada, se genera con herramientas de automatización (Packer y Vagrant), lo que permite levantar y reconstruir el objetivo de forma reproducible, con versiones Windows y Linux. Encaja especialmente bien como blanco para practicar con frameworks como Metasploit dentro de un laboratorio aislado.",
+        "legitimateUse": "Disponer de un objetivo vulnerable propio y aislado para practicar reconocimiento, explotación y post-explotación de forma legal, sin tocar sistemas reales."
+      },
+      "en": {
+        "summary": "A virtual machine built on purpose with many vulnerabilities, meant as a practice target to rehearse exploitation techniques on a full system, not just a web app. Instead of downloading a closed image, it is generated with automation tools (Packer and Vagrant), which lets you spin up and rebuild the target reproducibly, with Windows and Linux versions. It fits especially well as a target to practise with frameworks like Metasploit inside an isolated lab.",
+        "legitimateUse": "Have your own isolated vulnerable target to legally practise reconnaissance, exploitation and post-exploitation without touching real systems."
+      }
+    }
   }
 ]

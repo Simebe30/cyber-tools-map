@@ -425,5 +425,26 @@
       "es": "Indicador de compromiso: dato observable (hash, dominio, IP…) que señala una posible intrusión.",
       "en": "Indicator of compromise: an observable datum (hash, domain, IP…) that signals a possible intrusion."
     }
+  },
+  {
+    "term": "CTF",
+    "i18n": {
+      "es": "Capture The Flag: competición de seguridad en la que se resuelven retos para encontrar 'banderas' ocultas.",
+      "en": "Capture The Flag: a security competition where you solve challenges to find hidden 'flags'."
+    }
+  },
+  {
+    "term": "OWASP Top Ten",
+    "i18n": {
+      "es": "Lista de referencia de OWASP con los diez riesgos de seguridad más críticos en aplicaciones web.",
+      "en": "OWASP reference list of the ten most critical web application security risks."
+    }
+  },
+  {
+    "term": "XSS",
+    "i18n": {
+      "es": "Cross-site scripting: inyección de código en una web que se ejecuta en el navegador de otros usuarios.",
+      "en": "Cross-site scripting: injecting code into a website that runs in other users' browsers."
+    }
   }
 ]
