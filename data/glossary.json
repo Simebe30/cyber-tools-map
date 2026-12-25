@@ -376,5 +376,33 @@
       "es": "Estándar de autenticación resistente al phishing basado en claves criptográficas (passkeys) ligadas al dominio.",
       "en": "Phishing-resistant authentication standard based on cryptographic keys (passkeys) bound to the domain."
     }
+  },
+  {
+    "term": "ingeniería inversa",
+    "i18n": {
+      "es": "Analizar un programa ya compilado para entender cómo funciona sin disponer de su código fuente.",
+      "en": "Analysing an already-compiled program to understand how it works without its source code."
+    }
+  },
+  {
+    "term": "desensamblador",
+    "i18n": {
+      "es": "Herramienta que traduce el código máquina de un binario a instrucciones en ensamblador legibles.",
+      "en": "Tool that translates a binary's machine code into readable assembly instructions."
+    }
+  },
+  {
+    "term": "decompilador",
+    "i18n": {
+      "es": "Herramienta que reconstruye, a partir de un binario, una aproximación a su código fuente en un lenguaje de alto nivel.",
+      "en": "Tool that reconstructs, from a binary, an approximation of its source code in a high-level language."
+    }
+  },
+  {
+    "term": "breakpoint",
+    "i18n": {
+      "es": "Punto donde un depurador detiene la ejecución de un programa para inspeccionar su estado.",
+      "en": "Point where a debugger halts a program's execution to inspect its state."
+    }
   }
 ]

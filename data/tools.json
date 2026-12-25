@@ -5896,5 +5896,128 @@
         "legitimateUse": "Demonstrate, in authorised red-team exercises or your own environment, the risk of session-stealing phishing, to justify deploying phishing-resistant MFA (FIDO2) and better detections."
       }
     }
+  },
+  {
+    "id": "ghidra",
+    "category": "reversing",
+    "subcategory": "disassemblers",
+    "name": "Ghidra",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": true,
+    "osiLayer": null,
+    "url": "https://github.com/NationalSecurityAgency/ghidra",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "radare2",
+      "x64dbg"
+    ],
+    "tags": [
+      "reversing",
+      "disassembler",
+      "decompiler",
+      "sre"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un entorno completo de ingeniería inversa de software que toma un programa ya compilado y lo traduce a una forma legible para estudiarlo sin tener el código fuente. Desensambla el binario a instrucciones y, sobre todo, incluye un decompilador que reconstruye algo parecido al código original en C, además de navegación por funciones, referencias cruzadas y scripting para automatizar análisis. Es multiplataforma, soporta muchas arquitecturas y permite trabajo en equipo sobre el mismo binario, lo que lo ha convertido en una de las herramientas de referencia del sector.",
+        "legitimateUse": "Analizar binarios propios o muestras que tengas permiso para estudiar, por ejemplo para entender un malware o auditar software sin fuentes, dentro de un laboratorio controlado."
+      },
+      "en": {
+        "summary": "A full software reverse-engineering environment that takes an already-compiled program and translates it into a readable form to study without having the source code. It disassembles the binary into instructions and, above all, includes a decompiler that reconstructs something close to the original C code, plus function navigation, cross-references and scripting to automate analysis. It is cross-platform, supports many architectures and allows team work on the same binary, which has made it one of the industry's reference tools.",
+        "legitimateUse": "Analyse your own binaries or samples you have permission to study, for example to understand malware or audit software without sources, inside a controlled lab."
+      }
+    }
+  },
+  {
+    "id": "radare2",
+    "category": "reversing",
+    "subcategory": "disassemblers",
+    "name": "radare2",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/radareorg/radare2",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "ghidra",
+      "x64dbg"
+    ],
+    "tags": [
+      "reversing",
+      "disassembler",
+      "debugger",
+      "cli"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un framework de ingeniería inversa de estilo Unix formado por un conjunto de herramientas de línea de comandos para analizar, desensamblar, depurar, parchear y comparar binarios. Todo gira en torno a una consola muy potente y guiada por comandos cortos, lo que lo hace rapidísimo una vez lo dominas pero con una curva de aprendizaje pronunciada. Es muy portable, soporta multitud de arquitecturas y formatos y dispone de una interfaz gráfica aparte (Iaito) y de un fork más moderno llamado rizin.",
+        "legitimateUse": "Inspeccionar y depurar binarios propios o autorizados en un laboratorio para entender su funcionamiento, por ejemplo al analizar malware o validar tu propio software compilado."
+      },
+      "en": {
+        "summary": "A Unix-style reverse-engineering framework made up of a set of command-line tools to analyse, disassemble, debug, patch and diff binaries. Everything revolves around a very powerful console driven by short commands, which makes it extremely fast once mastered but with a steep learning curve. It is highly portable, supports many architectures and formats, and has a separate graphical interface (Iaito) and a more modern fork called rizin.",
+        "legitimateUse": "Inspect and debug your own or authorised binaries in a lab to understand how they work, for example when analysing malware or validating your own compiled software."
+      }
+    }
+  },
+  {
+    "id": "x64dbg",
+    "category": "reversing",
+    "subcategory": "disassemblers",
+    "name": "x64dbg",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/x64dbg/x64dbg",
+    "verifiedAt": "2026-12-25",
+    "related": [
+      "ghidra",
+      "radare2"
+    ],
+    "tags": [
+      "reversing",
+      "debugger",
+      "windows",
+      "malware-analysis"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un depurador de código máquina para Windows, pensado para seguir la ejecución de un programa instrucción a instrucción cuando no tienes el código fuente. Permite poner puntos de interrupción, inspeccionar memoria y registros, modificar el binario sobre la marcha y automatizar tareas con un lenguaje de scripting, con una interfaz gráfica cómoda. Es la herramienta habitual para el análisis dinámico en Windows y complementa a los desensambladores estáticos como Ghidra cuando quieres ver qué hace el programa mientras corre.",
+        "legitimateUse": "Depurar en un laboratorio aislado tus propios ejecutables de Windows o muestras autorizadas para observar su comportamiento en ejecución, por ejemplo al analizar malware."
+      },
+      "en": {
+        "summary": "A machine-code debugger for Windows, meant to follow a program's execution instruction by instruction when you do not have the source code. It lets you set breakpoints, inspect memory and registers, modify the binary on the fly and automate tasks with a scripting language, with a convenient graphical interface. It is the usual tool for dynamic analysis on Windows and complements static disassemblers like Ghidra when you want to see what a program does while it runs.",
+        "legitimateUse": "Debug, in an isolated lab, your own Windows executables or authorised samples to observe their runtime behaviour, for example when analysing malware."
+      }
+    }
   }
 ]
