@@ -12,7 +12,8 @@
     "legitimateUseTitle": "Legitimate use example",
     "closePanel": "Close panel",
     "emptyPanel": "Pick a tool to see its details.",
-    "pricingTitle": "Pricing"
+    "pricingTitle": "Pricing",
+    "howItWorks": "How it works"
   },
   "controls": {
     "branchMode": "Open branches",
