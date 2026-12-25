@@ -58,7 +58,7 @@
     ],
     "level": "beginner",
     "status": "active",
-    "flagship": true,
+    "flagship": false,
     "osiLayer": null,
     "url": "https://www.shodan.io",
     "verifiedAt": "2026-11-11",
@@ -173,6 +173,10 @@
     "name": "Overpass Turbo",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "web"
     ],
@@ -211,6 +215,10 @@
     "name": "SunCalc",
     "license": "free",
     "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "web"
     ],
@@ -248,6 +256,10 @@
     "name": "Google Earth Pro",
     "license": "free",
     "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "desktop"
     ],
@@ -286,6 +298,10 @@
     "name": "Wireshark",
     "license": "free",
     "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "desktop"
     ],
@@ -324,6 +340,10 @@
     "name": "tcpdump",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -361,6 +381,10 @@
     "name": "Scapy",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -398,6 +422,10 @@
     "name": "Responder",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -436,6 +464,10 @@
     "name": "Bettercap",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -474,6 +506,10 @@
     "name": "mitmproxy",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -521,7 +557,7 @@
     ],
     "level": "beginner",
     "status": "active",
-    "flagship": true,
+    "flagship": false,
     "osiLayer": null,
     "url": "https://github.com/projectdiscovery/subfinder",
     "verifiedAt": "2026-11-13",
@@ -725,7 +761,7 @@
     ],
     "level": "beginner",
     "status": "active",
-    "flagship": false,
+    "flagship": true,
     "osiLayer": null,
     "url": "https://github.com/sherlock-project/sherlock",
     "verifiedAt": "2026-11-13",
@@ -806,7 +842,7 @@
     ],
     "level": "beginner",
     "status": "active",
-    "flagship": false,
+    "flagship": true,
     "osiLayer": null,
     "url": "https://buckets.grayhatwarfare.com",
     "verifiedAt": "2026-11-13",
@@ -923,6 +959,10 @@
     "name": "sqlmap",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -961,6 +1001,10 @@
     "name": "Commix",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -998,6 +1042,10 @@
     "name": "Gobuster",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -1038,6 +1086,10 @@
     "name": "ffuf",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -1077,6 +1129,10 @@
     "name": "feroxbuster",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -1115,6 +1171,10 @@
     "name": "dirsearch",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -1153,12 +1213,16 @@
     "name": "Nikto",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
     "level": "beginner",
     "status": "active",
-    "flagship": false,
+    "flagship": true,
     "osiLayer": "7",
     "url": "https://github.com/sullo/nikto",
     "verifiedAt": "2026-11-15",
@@ -1191,6 +1255,10 @@
     "name": "WPScan",
     "license": "freemium",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -1231,6 +1299,10 @@
     "name": "WhatWeb",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
@@ -1269,12 +1341,16 @@
     "name": "MarineTraffic",
     "license": "freemium",
     "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "web"
     ],
     "level": "beginner",
     "status": "active",
-    "flagship": false,
+    "flagship": true,
     "osiLayer": null,
     "url": "https://www.marinetraffic.com",
     "verifiedAt": "2026-11-16",
@@ -1309,6 +1385,10 @@
     "name": "Global Fishing Watch",
     "license": "free",
     "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "web"
     ],
@@ -1346,6 +1426,10 @@
     "name": "ADS-B Exchange",
     "license": "freemium",
     "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "web"
     ],
@@ -1385,12 +1469,16 @@
     "name": "TorBot",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "cli"
     ],
     "level": "intermediate",
     "status": "active",
-    "flagship": false,
+    "flagship": true,
     "osiLayer": null,
     "url": "https://github.com/DedSecInside/TorBot",
     "verifiedAt": "2026-11-16",
@@ -1431,7 +1519,7 @@
     ],
     "level": "intermediate",
     "status": "active",
-    "flagship": false,
+    "flagship": true,
     "osiLayer": null,
     "url": "https://github.com/smicallef/spiderfoot",
     "verifiedAt": "2026-11-16",
@@ -1505,6 +1593,10 @@
     "name": "OSINT Framework",
     "license": "free",
     "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
     "platforms": [
       "web"
     ],
@@ -1541,12 +1633,15 @@
     "name": "Plataforma de Contratación del Sector Público",
     "license": "free",
     "github": false,
+    "appliesTo": [
+      "organization"
+    ],
     "platforms": [
       "web"
     ],
     "level": "beginner",
     "status": "active",
-    "flagship": false,
+    "flagship": true,
     "osiLayer": null,
     "url": "https://www.contrataciondelestado.es",
     "verifiedAt": "2026-11-16",
@@ -1793,7 +1888,7 @@
     ],
     "level": "intermediate",
     "status": "active",
-    "flagship": false,
+    "flagship": true,
     "osiLayer": "3–7",
     "url": "https://www.snort.org",
     "verifiedAt": "2026-11-16",
@@ -1834,7 +1929,7 @@
     ],
     "level": "advanced",
     "status": "active",
-    "flagship": true,
+    "flagship": false,
     "osiLayer": "3–7",
     "url": "https://zeek.org",
     "verifiedAt": "2026-11-16",
@@ -1875,7 +1970,7 @@
     ],
     "level": "beginner",
     "status": "active",
-    "flagship": false,
+    "flagship": true,
     "osiLayer": null,
     "url": "https://cisofy.com/lynis/",
     "verifiedAt": "2026-11-16",
@@ -1992,7 +2087,7 @@
     ],
     "level": "beginner",
     "status": "active",
-    "flagship": true,
+    "flagship": false,
     "osiLayer": null,
     "url": "https://keepassxc.org",
     "verifiedAt": "2026-11-16",
@@ -3072,7 +3167,7 @@
     ],
     "level": "beginner",
     "status": "active",
-    "flagship": true,
+    "flagship": false,
     "osiLayer": null,
     "url": "https://github.com/aquasecurity/trivy",
     "verifiedAt": "2026-11-19",
