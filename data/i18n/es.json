@@ -12,7 +12,8 @@
     "legitimateUseTitle": "Ejemplo de uso legítimo",
     "closePanel": "Cerrar ficha",
     "emptyPanel": "Elige una herramienta para ver su ficha.",
-    "pricingTitle": "Precio"
+    "pricingTitle": "Precio",
+    "howItWorks": "Cómo funciona"
   },
   "controls": {
     "branchMode": "Ramas abiertas",

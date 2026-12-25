@@ -83,6 +83,27 @@ function renderSubcategory(store, data, cat, sub, accent) {
     "beforeend",
     `<p class="subcategory__desc">${t(locale, `subcategoryDesc.${sub.id}`)}</p>`,
   );
+
+  const how = data.howto?.[key] ?? data.howto?.[sub.id];
+  const steps = how ? how[locale] ?? how.en : null;
+  if (steps?.length) {
+    const icons = how.icons ?? [];
+    list.insertAdjacentHTML(
+      "beforeend",
+      `<ol class="howto" aria-label="${t(locale, "app.howItWorks")}">
+        ${steps
+          .map((s, i) => {
+            const icon = icons[i]
+              ? `<svg class="howto__icon" aria-hidden="true"><use href="#${icons[i]}"></use></svg>`
+              : "";
+            const step = `<li class="howto__step"><span class="howto__num">${i + 1}</span>${icon}<span class="howto__txt">${s}</span></li>`;
+            return i > 0 ? `<li class="howto__arrow" aria-hidden="true">→</li>${step}` : step;
+          })
+          .join("")}
+      </ol>`,
+    );
+  }
+
   for (const tool of tools) {
     const btn = document.createElement("button");
     btn.type = "button";
