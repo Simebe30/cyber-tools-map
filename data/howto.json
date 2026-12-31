@@ -187,10 +187,10 @@
     ]
   },
   "hosts-ports": {
-    "icons": [
-      "hi-crosshair",
-      "hi-signal",
-      "hi-grid"
+    "scenes": [
+      "sc-hostsports-1",
+      "sc-hostsports-2",
+      "sc-hostsports-3"
     ],
     "es": [
       "Defines un rango de IPs objetivo",
@@ -204,10 +204,10 @@
     ]
   },
   "vulns": {
-    "icons": [
-      "hi-crosshair",
-      "hi-rules",
-      "hi-alert"
+    "scenes": [
+      "sc-vulns-1",
+      "sc-vulns-2",
+      "sc-vulns-3"
     ],
     "es": [
       "Apuntas a un sistema o servicio",
@@ -221,10 +221,10 @@
     ]
   },
   "service-enum": {
-    "icons": [
-      "hi-grid",
-      "hi-search",
-      "hi-rules"
+    "scenes": [
+      "sc-svcenum-1",
+      "sc-svcenum-2",
+      "sc-svcenum-3"
     ],
     "es": [
       "Tienes puertos abiertos",
@@ -238,10 +238,10 @@
     ]
   },
   "capture": {
-    "icons": [
-      "hi-signal",
-      "hi-grid",
-      "hi-eye"
+    "scenes": [
+      "sc-capture-1",
+      "sc-capture-2",
+      "sc-capture-3"
     ],
     "es": [
       "Pones la tarjeta a escuchar",
@@ -255,10 +255,10 @@
     ]
   },
   "packet-crafting": {
-    "icons": [
-      "hi-file",
-      "hi-signal",
-      "hi-eye"
+    "scenes": [
+      "sc-craft-1",
+      "sc-craft-2",
+      "sc-craft-3"
     ],
     "es": [
       "Diseñas un paquete a medida",
@@ -272,10 +272,10 @@
     ]
   },
   "mitm": {
-    "icons": [
-      "hi-link",
-      "hi-eye",
-      "hi-rules"
+    "scenes": [
+      "sc-mitm-1",
+      "sc-mitm-2",
+      "sc-mitm-3"
     ],
     "es": [
       "Te sitúas entre dos equipos",
@@ -289,10 +289,10 @@
     ]
   },
   "proxies": {
-    "icons": [
-      "hi-browser",
-      "hi-eye",
-      "hi-rules"
+    "scenes": [
+      "sc-proxies-1",
+      "sc-proxies-2",
+      "sc-proxies-3"
     ],
     "es": [
       "Enrutas el navegador por el proxy",
@@ -306,10 +306,10 @@
     ]
   },
   "content-discovery": {
-    "icons": [
-      "hi-globe",
-      "hi-rules",
-      "hi-folder"
+    "scenes": [
+      "sc-content-1",
+      "sc-content-2",
+      "sc-content-3"
     ],
     "es": [
       "Partes de una URL",
@@ -323,10 +323,10 @@
     ]
   },
   "injection": {
-    "icons": [
-      "hi-code",
-      "hi-chip",
-      "hi-alert"
+    "scenes": [
+      "sc-injection-1",
+      "sc-injection-2",
+      "sc-injection-3"
     ],
     "es": [
       "Encuentras una entrada de datos",
@@ -340,10 +340,10 @@
     ]
   },
   "web-scanners": {
-    "icons": [
-      "hi-globe",
-      "hi-search",
-      "hi-file"
+    "scenes": [
+      "sc-webscan-1",
+      "sc-webscan-2",
+      "sc-webscan-3"
     ],
     "es": [
       "Apuntas a un sitio web",
