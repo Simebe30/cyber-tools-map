@@ -33,8 +33,9 @@
     Promise.all([
       fetch("assets/icons.svg").then((r) => r.text()),
       fetch("assets/illustrations.svg").then((r) => r.text()),
-    ]).then(([icons, illustrations]) => {
-      document.getElementById("sprite").innerHTML = icons + illustrations;
+      fetch("assets/howto-icons.svg").then((r) => r.text()),
+    ]).then(([icons, illustrations, howtoIcons]) => {
+      document.getElementById("sprite").innerHTML = icons + illustrations + howtoIcons;
     });
   </script>
   <script type="module" src="src/main.js"></script>

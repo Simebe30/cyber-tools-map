@@ -20,10 +20,12 @@ const DEFAULT_LOCALE = "es";
 async function boot() {
   // Fetch everything in parallel. The glossary is optional: if the file is
   // missing or fails, we fall back to an empty list so the app still works.
-  const [taxonomy, tools, glossaryTerms] = await Promise.all([
+  const [taxonomy, tools, glossaryTerms, howto] = await Promise.all([
     fetch("data/taxonomy.json").then((r) => r.json()),
     fetch("data/tools.json").then((r) => r.json()),
     fetch("data/glossary.json").then((r) => (r.ok ? r.json() : [])).catch(() => []),
+    // Optional "how it works" steps per subcategory; empty object if absent.
+    fetch("data/howto.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
     loadLocales(LOCALES), // resolves to undefined; only its side effect matters
   ]);
 
@@ -50,6 +52,7 @@ async function boot() {
     taxonomy,
     toolsById,
     toolsBySub,
+    howto,
     glossary: buildGlossaryMatcher(glossaryTerms),
     // The search index also includes the localized category/subcategory labels,
     // so searching "geolocalización" finds the tools under that subcategory.
