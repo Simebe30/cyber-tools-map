@@ -91,6 +91,10 @@ a { color: var(--link); }
 }
 .howto__icon { width: 24px; height: 24px; color: var(--zone); }
 .howto__txt { font-size: 11.5px; color: var(--text-muted); line-height: 1.3; }
+/* Illustrated variant: richer per-step scenes instead of a single icon. */
+.howto--scenes { flex-wrap: wrap; }
+.howto--scenes .howto__step { flex: 1 1 130px; padding: var(--space-2) var(--space-2) var(--space-1); }
+.howto__scene { width: 76px; height: 52px; }
 .howto__arrow { display: flex; align-items: center; color: var(--text-muted); font-size: 13px; flex: none; }
 @media (max-width: 560px) { .howto { flex-direction: column; } .howto__arrow { transform: rotate(90deg); align-self: center; } }
 @media (max-width: 520px) { .category__illu { width: 64px; height: 44px; } }

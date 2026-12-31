@@ -1,10 +1,5 @@
 {
   "domains": {
-    "icons": [
-      "hi-globe",
-      "hi-search",
-      "hi-grid"
-    ],
     "es": [
       "Partes de un dominio o rango",
       "Consultas DNS, WHOIS y registros públicos",
@@ -14,14 +9,14 @@
       "You start from a domain or range",
       "You query DNS, WHOIS and public records",
       "You map its infrastructure and subdomains"
+    ],
+    "scenes": [
+      "sc-domains-1",
+      "sc-domains-2",
+      "sc-domains-3"
     ]
   },
   "projectdiscovery": {
-    "icons": [
-      "hi-globe",
-      "hi-rules",
-      "hi-alert"
-    ],
     "es": [
       "Das un dominio objetivo",
       "Encadenas subfinder, httpx y nuclei",
@@ -31,14 +26,14 @@
       "You give a target domain",
       "You chain subfinder, httpx and nuclei",
       "You get live assets and vulnerabilities"
+    ],
+    "scenes": [
+      "sc-pd-1",
+      "sc-pd-2",
+      "sc-pd-3"
     ]
   },
   "people": {
-    "icons": [
-      "hi-user",
-      "hi-search",
-      "hi-eye"
-    ],
     "es": [
       "Partes de tu propio correo o usuario",
       "Buscas en qué servicios y filtraciones aparece",
@@ -48,14 +43,14 @@
       "You start from your own email or username",
       "You search which services and breaches show it",
       "You see your exposure in order to reduce it"
+    ],
+    "scenes": [
+      "sc-people-1",
+      "sc-people-2",
+      "sc-people-3"
     ]
   },
   "osint/metadata": {
-    "icons": [
-      "hi-file",
-      "hi-search",
-      "hi-eye"
-    ],
     "es": [
       "Tomas un fichero o foto",
       "Extraes sus metadatos ocultos (autor, GPS, equipo)",
@@ -65,14 +60,14 @@
       "You take a file or photo",
       "You extract its hidden metadata (author, GPS, device)",
       "You see what information it reveals"
+    ],
+    "scenes": [
+      "sc-osmeta-1",
+      "sc-osmeta-2",
+      "sc-osmeta-3"
     ]
   },
   "geolocation": {
-    "icons": [
-      "hi-photo",
-      "hi-search",
-      "hi-pin"
-    ],
     "es": [
       "Partes de una imagen o pista",
       "Cruzas mapas y datos abiertos",
@@ -82,14 +77,14 @@
       "You start from an image or clue",
       "You cross-reference maps and open data",
       "You locate and verify the place"
+    ],
+    "scenes": [
+      "sc-geo-1",
+      "sc-geo-2",
+      "sc-geo-3"
     ]
   },
   "social": {
-    "icons": [
-      "hi-user",
-      "hi-search",
-      "hi-grid"
-    ],
     "es": [
       "Partes de un nombre de usuario",
       "Lo buscas en redes y archivos web",
@@ -99,14 +94,14 @@
       "You start from a username",
       "You search it across social networks and web archives",
       "You find accounts and traces"
+    ],
+    "scenes": [
+      "sc-social-1",
+      "sc-social-2",
+      "sc-social-3"
     ]
   },
   "cloud-exposure": {
-    "icons": [
-      "hi-cloud",
-      "hi-search",
-      "hi-file"
-    ],
     "es": [
       "Partes de un nombre de empresa o bucket",
       "Buscas almacenamiento en la nube abierto",
@@ -116,14 +111,14 @@
       "You start from a company or bucket name",
       "You search for open cloud storage",
       "You see which files are exposed"
+    ],
+    "scenes": [
+      "sc-cloud-1",
+      "sc-cloud-2",
+      "sc-cloud-3"
     ]
   },
   "transport": {
-    "icons": [
-      "hi-pin",
-      "hi-signal",
-      "hi-grid"
-    ],
     "es": [
       "Eliges un barco, avión o zona",
       "Consultas señales públicas (AIS/ADS-B)",
@@ -133,14 +128,14 @@
       "You pick a ship, aircraft or area",
       "You query public signals (AIS/ADS-B)",
       "You track its position and routes"
+    ],
+    "scenes": [
+      "sc-transport-1",
+      "sc-transport-2",
+      "sc-transport-3"
     ]
   },
   "darkweb": {
-    "icons": [
-      "hi-search",
-      "hi-globe",
-      "hi-file"
-    ],
     "es": [
       "Partes de un término o filtración",
       "Rastreas servicios .onion",
@@ -150,14 +145,14 @@
       "You start from a term or leak",
       "You crawl .onion services",
       "You find mentions and exposed data"
+    ],
+    "scenes": [
+      "sc-dark-1",
+      "sc-dark-2",
+      "sc-dark-3"
     ]
   },
   "osint/frameworks": {
-    "icons": [
-      "hi-crosshair",
-      "hi-chip",
-      "hi-file"
-    ],
     "es": [
       "Defines el objetivo",
       "El framework ejecuta muchos módulos OSINT",
@@ -167,14 +162,14 @@
       "You define the target",
       "The framework runs many OSINT modules",
       "It gathers everything into a report"
+    ],
+    "scenes": [
+      "sc-osframe-1",
+      "sc-osframe-2",
+      "sc-osframe-3"
     ]
   },
   "data-sources": {
-    "icons": [
-      "hi-database",
-      "hi-search",
-      "hi-file"
-    ],
     "es": [
       "Eliges un registro público",
       "Consultas la fuente oficial",
@@ -184,6 +179,11 @@
       "You pick a public registry",
       "You query the official source",
       "You get verifiable data"
+    ],
+    "scenes": [
+      "sc-data-1",
+      "sc-data-2",
+      "sc-data-3"
     ]
   },
   "hosts-ports": {
@@ -357,11 +357,6 @@
     ]
   },
   "cracking": {
-    "icons": [
-      "hi-hash",
-      "hi-chip",
-      "hi-key"
-    ],
     "es": [
       "Tienes un hash capturado",
       "Pruebas millones de candidatos con diccionario + GPU",
@@ -371,14 +366,14 @@
       "You have a captured hash",
       "You try millions of candidates with a wordlist + GPU",
       "You recover the cleartext password"
+    ],
+    "scenes": [
+      "sc-crack-1",
+      "sc-crack-2",
+      "sc-crack-3"
     ]
   },
   "online-bruteforce": {
-    "icons": [
-      "hi-door",
-      "hi-rules",
-      "hi-key"
-    ],
     "es": [
       "Eliges un servicio con login",
       "Pruebas usuario/contraseña en serie",
@@ -388,14 +383,14 @@
       "You pick a service with a login",
       "You try user/password combos in sequence",
       "You find valid credentials"
+    ],
+    "scenes": [
+      "sc-online-1",
+      "sc-online-2",
+      "sc-online-3"
     ]
   },
   "wordlists": {
-    "icons": [
-      "hi-rules",
-      "hi-filter",
-      "hi-key"
-    ],
     "es": [
       "Partes de un objetivo o tema",
       "Generas o eliges un diccionario",
@@ -405,14 +400,14 @@
       "You start from a target or theme",
       "You generate or pick a wordlist",
       "You use it to crack or spray"
+    ],
+    "scenes": [
+      "sc-word-1",
+      "sc-word-2",
+      "sc-word-3"
     ]
   },
   "hash-id": {
-    "icons": [
-      "hi-hash",
-      "hi-search",
-      "hi-check"
-    ],
     "es": [
       "Tienes un hash desconocido",
       "Analizas su formato y longitud",
@@ -422,6 +417,11 @@
       "You have an unknown hash",
       "You analyse its format and length",
       "You know its type"
+    ],
+    "scenes": [
+      "sc-hashid-1",
+      "sc-hashid-2",
+      "sc-hashid-3"
     ]
   },
   "exploitation/frameworks": {

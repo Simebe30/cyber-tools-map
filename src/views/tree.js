@@ -87,16 +87,23 @@ function renderSubcategory(store, data, cat, sub, accent) {
   const how = data.howto?.[key] ?? data.howto?.[sub.id];
   const steps = how ? how[locale] ?? how.en : null;
   if (steps?.length) {
+    // A subcategory can carry rich per-step "scenes" (illustrations) or the
+    // simpler per-step "icons"; scenes take precedence when present.
+    const scenes = how.scenes;
+    const illustrated = Array.isArray(scenes);
     const icons = how.icons ?? [];
     list.insertAdjacentHTML(
       "beforeend",
-      `<ol class="howto" aria-label="${t(locale, "app.howItWorks")}">
+      `<ol class="howto${illustrated ? " howto--scenes" : ""}" aria-label="${t(locale, "app.howItWorks")}">
         ${steps
           .map((s, i) => {
-            const icon = icons[i]
-              ? `<svg class="howto__icon" aria-hidden="true"><use href="#${icons[i]}"></use></svg>`
-              : "";
-            const step = `<li class="howto__step"><span class="howto__num">${i + 1}</span>${icon}<span class="howto__txt">${s}</span></li>`;
+            const art = illustrated
+              ? `<svg class="howto__scene" aria-hidden="true"><use href="#${scenes[i]}"></use></svg>`
+              : icons[i]
+                ? `<svg class="howto__icon" aria-hidden="true"><use href="#${icons[i]}"></use></svg>`
+                : "";
+            const num = illustrated ? "" : `<span class="howto__num">${i + 1}</span>`;
+            const step = `<li class="howto__step">${num}${art}<span class="howto__txt">${s}</span></li>`;
             return i > 0 ? `<li class="howto__arrow" aria-hidden="true">→</li>${step}` : step;
           })
           .join("")}
