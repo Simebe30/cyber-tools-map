@@ -425,10 +425,10 @@
     ]
   },
   "exploitation/frameworks": {
-    "icons": [
-      "hi-crosshair",
-      "hi-chip",
-      "hi-door"
+    "scenes": [
+      "sc-expfw-1",
+      "sc-expfw-2",
+      "sc-expfw-3"
     ],
     "es": [
       "Eliges una vulnerabilidad",
@@ -442,10 +442,10 @@
     ]
   },
   "exploit-search": {
-    "icons": [
-      "hi-rules",
-      "hi-search",
-      "hi-check"
+    "scenes": [
+      "sc-expsearch-1",
+      "sc-expsearch-2",
+      "sc-expsearch-3"
     ],
     "es": [
       "Tienes una versión vulnerable",
@@ -459,10 +459,10 @@
     ]
   },
   "shells": {
-    "icons": [
-      "hi-door",
-      "hi-terminal",
-      "hi-server"
+    "scenes": [
+      "sc-shells-1",
+      "sc-shells-2",
+      "sc-shells-3"
     ],
     "es": [
       "Consigues ejecución en el objetivo",
@@ -476,10 +476,10 @@
     ]
   },
   "priv-linux": {
-    "icons": [
-      "hi-user",
-      "hi-search",
-      "hi-up"
+    "scenes": [
+      "sc-privlin-1",
+      "sc-privlin-2",
+      "sc-privlin-3"
     ],
     "es": [
       "Tienes acceso de usuario",
@@ -493,27 +493,30 @@
     ]
   },
   "priv-windows": {
-    "icons": [
-      "hi-user",
-      "hi-rules",
-      "hi-up"
+    "scenes": [
+      "sc-privwin-1",
+      "sc-privwin-2",
+      "sc-privwin-3",
+      "sc-privwin-4"
     ],
     "es": [
       "Tienes acceso limitado",
       "Enumeras servicios y permisos",
+      "Encuentras una configuración abusable",
       "Escalas a administrador/SYSTEM"
     ],
     "en": [
       "You have limited access",
       "You enumerate services and permissions",
+      "You find an abusable misconfiguration",
       "You escalate to administrator/SYSTEM"
     ]
   },
   "credentials": {
-    "icons": [
-      "hi-chip",
-      "hi-key",
-      "hi-link"
+    "scenes": [
+      "sc-creds-1",
+      "sc-creds-2",
+      "sc-creds-3"
     ],
     "es": [
       "Estás dentro del sistema",
@@ -527,10 +530,10 @@
     ]
   },
   "pivoting": {
-    "icons": [
-      "hi-server",
-      "hi-link",
-      "hi-grid"
+    "scenes": [
+      "sc-pivot-1",
+      "sc-pivot-2",
+      "sc-pivot-3"
     ],
     "es": [
       "Controlas un equipo interno",
@@ -544,10 +547,10 @@
     ]
   },
   "ad-enum": {
-    "icons": [
-      "hi-key",
-      "hi-search",
-      "hi-link"
+    "scenes": [
+      "sc-adenum-1",
+      "sc-adenum-2",
+      "sc-adenum-3"
     ],
     "es": [
       "Tienes credenciales de dominio",
@@ -561,10 +564,10 @@
     ]
   },
   "ad-kerberos": {
-    "icons": [
-      "hi-ticket",
-      "hi-chip",
-      "hi-key"
+    "scenes": [
+      "sc-adkerb-1",
+      "sc-adkerb-2",
+      "sc-adkerb-3"
     ],
     "es": [
       "Pides tickets de Kerberos",
