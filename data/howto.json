@@ -289,10 +289,10 @@
     ]
   },
   "proxies": {
-    "icons": [
-      "hi-browser",
-      "hi-eye",
-      "hi-rules"
+    "scenes": [
+      "sc-proxies-1",
+      "sc-proxies-2",
+      "sc-proxies-3"
     ],
     "es": [
       "Enrutas el navegador por el proxy",
@@ -306,10 +306,10 @@
     ]
   },
   "content-discovery": {
-    "icons": [
-      "hi-globe",
-      "hi-rules",
-      "hi-folder"
+    "scenes": [
+      "sc-content-1",
+      "sc-content-2",
+      "sc-content-3"
     ],
     "es": [
       "Partes de una URL",
@@ -323,10 +323,10 @@
     ]
   },
   "injection": {
-    "icons": [
-      "hi-code",
-      "hi-chip",
-      "hi-alert"
+    "scenes": [
+      "sc-injection-1",
+      "sc-injection-2",
+      "sc-injection-3"
     ],
     "es": [
       "Encuentras una entrada de datos",
@@ -340,10 +340,10 @@
     ]
   },
   "web-scanners": {
-    "icons": [
-      "hi-globe",
-      "hi-search",
-      "hi-file"
+    "scenes": [
+      "sc-webscan-1",
+      "sc-webscan-2",
+      "sc-webscan-3"
     ],
     "es": [
       "Apuntas a un sitio web",
