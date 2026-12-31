@@ -14,7 +14,7 @@
     "emptyPanel": "Elige una herramienta para ver su ficha.",
     "pricingTitle": "Precio",
     "howItWorks": "Cómo funciona",
-    "howItWorksTypical": "Cómo funciona (flujo típico)"
+    "typicalFlow": "flujo típico"
   },
   "controls": {
     "branchMode": "Ramas abiertas",

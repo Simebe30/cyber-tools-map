@@ -14,7 +14,7 @@
     "emptyPanel": "Pick a tool to see its details.",
     "pricingTitle": "Pricing",
     "howItWorks": "How it works",
-    "howItWorksTypical": "How it works (typical flow)"
+    "typicalFlow": "typical flow"
   },
   "controls": {
     "branchMode": "Open branches",

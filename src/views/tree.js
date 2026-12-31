@@ -93,12 +93,13 @@ function renderSubcategory(store, data, cat, sub, accent) {
     const illustrated = Array.isArray(scenes);
     const icons = how.icons ?? [];
     // Some subcategories show one representative path among several real
-    // approaches; flag those so the heading reads "(typical flow)".
-    const label = t(locale, how.typical ? "app.howItWorksTypical" : "app.howItWorks");
-    const title = how.typical ? `<p class="howto__title">${label}</p>` : "";
+    // approaches; flag those with a small "typical flow" pill.
+    const flag = how.typical
+      ? `<p class="howto__flag"><span class="howto__pill">${t(locale, "app.typicalFlow")}</span></p>`
+      : "";
     list.insertAdjacentHTML(
       "beforeend",
-      `${title}<ol class="howto${illustrated ? " howto--scenes" : ""}" aria-label="${label}">
+      `${flag}<ol class="howto${illustrated ? " howto--scenes" : ""}" aria-label="${t(locale, "app.howItWorks")}">
         ${steps
           .map((s, i) => {
             const art = illustrated
