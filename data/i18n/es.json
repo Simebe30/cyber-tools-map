@@ -13,7 +13,8 @@
     "closePanel": "Cerrar ficha",
     "emptyPanel": "Elige una herramienta para ver su ficha.",
     "pricingTitle": "Precio",
-    "howItWorks": "Cómo funciona"
+    "howItWorks": "Cómo funciona",
+    "howItWorksTypical": "Cómo funciona (flujo típico)"
   },
   "controls": {
     "branchMode": "Ramas abiertas",

@@ -14,7 +14,8 @@
       "sc-domains-1",
       "sc-domains-2",
       "sc-domains-3"
-    ]
+    ],
+    "typical": true
   },
   "projectdiscovery": {
     "es": [
@@ -31,7 +32,8 @@
       "sc-pd-1",
       "sc-pd-2",
       "sc-pd-3"
-    ]
+    ],
+    "typical": true
   },
   "people": {
     "es": [
@@ -48,7 +50,8 @@
       "sc-people-1",
       "sc-people-2",
       "sc-people-3"
-    ]
+    ],
+    "typical": true
   },
   "osint/metadata": {
     "es": [
@@ -82,7 +85,8 @@
       "sc-geo-1",
       "sc-geo-2",
       "sc-geo-3"
-    ]
+    ],
+    "typical": true
   },
   "social": {
     "es": [
@@ -99,7 +103,8 @@
       "sc-social-1",
       "sc-social-2",
       "sc-social-3"
-    ]
+    ],
+    "typical": true
   },
   "cloud-exposure": {
     "es": [
@@ -116,7 +121,8 @@
       "sc-cloud-1",
       "sc-cloud-2",
       "sc-cloud-3"
-    ]
+    ],
+    "typical": true
   },
   "transport": {
     "es": [
@@ -133,7 +139,8 @@
       "sc-transport-1",
       "sc-transport-2",
       "sc-transport-3"
-    ]
+    ],
+    "typical": true
   },
   "darkweb": {
     "es": [
@@ -150,7 +157,8 @@
       "sc-dark-1",
       "sc-dark-2",
       "sc-dark-3"
-    ]
+    ],
+    "typical": true
   },
   "osint/frameworks": {
     "es": [
@@ -167,7 +175,8 @@
       "sc-osframe-1",
       "sc-osframe-2",
       "sc-osframe-3"
-    ]
+    ],
+    "typical": true
   },
   "data-sources": {
     "es": [
@@ -201,7 +210,8 @@
       "You define a target IP range",
       "You send probes to see what answers",
       "You get a map of live hosts and open ports"
-    ]
+    ],
+    "typical": true
   },
   "vulns": {
     "scenes": [
@@ -218,7 +228,8 @@
       "You point at a system or service",
       "The scanner matches it against known flaws",
       "It lists vulnerabilities and their risk"
-    ]
+    ],
+    "typical": true
   },
   "service-enum": {
     "scenes": [
@@ -235,7 +246,8 @@
       "You have open ports",
       "You query each service for its version and data",
       "You get a detailed inventory"
-    ]
+    ],
+    "typical": true
   },
   "capture": {
     "scenes": [
@@ -269,7 +281,8 @@
       "You design a custom packet",
       "You send it onto the network",
       "You watch how the system responds"
-    ]
+    ],
+    "typical": true
   },
   "mitm": {
     "scenes": [
@@ -286,7 +299,8 @@
       "You place yourself between two hosts",
       "Traffic flows through you",
       "You inspect or modify it"
-    ]
+    ],
+    "typical": true
   },
   "proxies": {
     "scenes": [
@@ -303,7 +317,8 @@
       "You route the browser through the proxy",
       "You intercept each request",
       "You modify and replay it"
-    ]
+    ],
+    "typical": true
   },
   "content-discovery": {
     "scenes": [
@@ -320,7 +335,8 @@
       "You start from a URL",
       "You try paths and files with a wordlist",
       "You discover hidden content"
-    ]
+    ],
+    "typical": true
   },
   "injection": {
     "scenes": [
@@ -337,7 +353,8 @@
       "You find a data input",
       "You inject payloads (SQL, commands)",
       "You confirm whether the app runs them"
-    ]
+    ],
+    "typical": true
   },
   "web-scanners": {
     "scenes": [
@@ -354,7 +371,8 @@
       "You point at a website",
       "The scanner identifies its tech and flaws",
       "You get a findings report"
-    ]
+    ],
+    "typical": true
   },
   "cracking": {
     "es": [
@@ -371,7 +389,8 @@
       "sc-crack-1",
       "sc-crack-2",
       "sc-crack-3"
-    ]
+    ],
+    "typical": true
   },
   "online-bruteforce": {
     "es": [
@@ -388,7 +407,8 @@
       "sc-online-1",
       "sc-online-2",
       "sc-online-3"
-    ]
+    ],
+    "typical": true
   },
   "wordlists": {
     "es": [
@@ -405,7 +425,8 @@
       "sc-word-1",
       "sc-word-2",
       "sc-word-3"
-    ]
+    ],
+    "typical": true
   },
   "hash-id": {
     "es": [
@@ -439,7 +460,8 @@
       "You pick a vulnerability",
       "You launch the exploit from the framework",
       "You gain access to the system"
-    ]
+    ],
+    "typical": true
   },
   "exploit-search": {
     "scenes": [
@@ -456,7 +478,8 @@
       "You have a vulnerable version",
       "You search public exploits for it",
       "You pick the one that fits"
-    ]
+    ],
+    "typical": true
   },
   "shells": {
     "scenes": [
@@ -473,7 +496,8 @@
       "You get execution on the target",
       "You open a connection shell",
       "You control the host remotely"
-    ]
+    ],
+    "typical": true
   },
   "priv-linux": {
     "scenes": [
@@ -490,7 +514,8 @@
       "You have user access",
       "You look for weak configurations",
       "You escalate to root"
-    ]
+    ],
+    "typical": true
   },
   "priv-windows": {
     "scenes": [
@@ -510,7 +535,8 @@
       "You enumerate services and permissions",
       "You find an abusable misconfiguration",
       "You escalate to administrator/SYSTEM"
-    ]
+    ],
+    "typical": true
   },
   "credentials": {
     "scenes": [
@@ -527,7 +553,8 @@
       "You are inside the system",
       "You extract credentials from memory or files",
       "You reuse them to move laterally"
-    ]
+    ],
+    "typical": true
   },
   "pivoting": {
     "scenes": [
@@ -544,7 +571,8 @@
       "You control an internal host",
       "You set up a tunnel through it",
       "You reach previously unreachable networks"
-    ]
+    ],
+    "typical": true
   },
   "ad-enum": {
     "scenes": [
@@ -561,7 +589,8 @@
       "You have domain credentials",
       "You query users, groups and permissions",
       "You map the attack paths"
-    ]
+    ],
+    "typical": true
   },
   "ad-kerberos": {
     "scenes": [
@@ -578,13 +607,14 @@
       "You request Kerberos tickets",
       "You abuse weak accounts or configurations",
       "You steal or forge access tickets"
-    ]
+    ],
+    "typical": true
   },
   "wifi": {
-    "icons": [
-      "hi-wifi",
-      "hi-signal",
-      "hi-key"
+    "scenes": [
+      "sc-wifi-1",
+      "sc-wifi-2",
+      "sc-wifi-3"
     ],
     "es": [
       "Pones la tarjeta en modo monitor",
@@ -595,13 +625,14 @@
       "You put the card in monitor mode",
       "You capture the network handshake",
       "You try to recover the password"
-    ]
+    ],
+    "typical": true
   },
   "bluetooth": {
-    "icons": [
-      "hi-bluetooth",
-      "hi-signal",
-      "hi-eye"
+    "scenes": [
+      "sc-bt-1",
+      "sc-bt-2",
+      "sc-bt-3"
     ],
     "es": [
       "Escaneas dispositivos cercanos",
@@ -612,13 +643,14 @@
       "You scan nearby devices",
       "You capture or enumerate their BLE traffic",
       "You analyse their security"
-    ]
+    ],
+    "typical": true
   },
   "awareness": {
-    "icons": [
-      "hi-mail",
-      "hi-signal",
-      "hi-eye"
+    "scenes": [
+      "sc-aware-1",
+      "sc-aware-2",
+      "sc-aware-3"
     ],
     "es": [
       "Preparas una campaña simulada",
@@ -629,13 +661,14 @@
       "You prepare a simulated campaign",
       "You send it to your own people",
       "You measure who falls for it to train them"
-    ]
+    ],
+    "typical": true
   },
   "mfa-phishing": {
-    "icons": [
-      "hi-hook",
-      "hi-browser",
-      "hi-key"
+    "scenes": [
+      "sc-mfaph-1",
+      "sc-mfaph-2",
+      "sc-mfaph-3"
     ],
     "es": [
       "La víctima entra en una web proxy",
@@ -646,7 +679,8 @@
       "The victim visits a proxy site",
       "They truly authenticate and pass MFA",
       "The attacker steals the already-validated session"
-    ]
+    ],
+    "typical": true
   },
   "disk": {
     "scenes": [
@@ -720,7 +754,8 @@
       "You suspect a file",
       "You look for data hidden inside",
       "You extract it"
-    ]
+    ],
+    "typical": true
   },
   "forensic-analysis": {
     "scenes": [
