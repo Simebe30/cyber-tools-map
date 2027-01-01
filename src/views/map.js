@@ -144,9 +144,9 @@ function renderCategoryLevel(store, data) {
   const SPINE2 = 775;
   const BOX_H = 152;
   const MID = NH / 2;
-  const hubMid = T + 30;
-  const illoTop = T + 78;
-  const illoH = 210;
+  const catDesc = t(locale, `categoryDesc.${cat.id}`);
+  const catCardH = Math.max(120, 58 + Math.ceil(catDesc.length / 30) * 17);
+  const hubMid = T + catCardH / 2;
 
   // Stack the subcategories; the selected one gets a detail box inserted right
   // below it, pushing the rest down.
@@ -180,17 +180,16 @@ function renderCategoryLevel(store, data) {
         .join("")
     : "";
 
-  const hub = `<g class="map-hub--cat" style="--zone:${accent}">
-      <rect class="map-node__box" x="${CAT_X}" y="${T}" width="${CAT_W}" height="60" rx="12" style="stroke-width:2.5"/>
-      <circle class="map-node__dot" cx="${CAT_X + 18}" cy="${T + 22}" r="5"/>
-      <text class="map-hub__title" x="${CAT_X + 34}" y="${T + 26}">${escapeHtml(t(locale, `category.${cat.id}`))}</text>
-      <text class="map-node__count" x="${CAT_X + 34}" y="${T + 46}" text-anchor="start">${cat.subcategories.length} ${t(locale, "view.subcategories")}</text>
-    </g>`;
-
-  const illo = `<foreignObject x="${CAT_X}" y="${illoTop}" width="${CAT_W}" height="${illoH}">
-      <div xmlns="http://www.w3.org/1999/xhtml" class="map-illo-box" style="--zone:${accent}">
-        <svg class="map-illo" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg" style="color:${accent}"><use href="#illu-${cat.id}"/></svg>
-        <p class="map-illo-desc">${escapeHtml(t(locale, `categoryDesc.${cat.id}`))}</p>
+  const catCard = `<foreignObject x="${CAT_X}" y="${T}" width="${CAT_W}" height="${catCardH}">
+      <div xmlns="http://www.w3.org/1999/xhtml" class="map-catcard" style="--zone:${accent}">
+        <div class="map-catcard__head">
+          <span class="map-catcard__ico"><svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><use href="#icon-${cat.icon}"></use></svg></span>
+          <div class="map-catcard__meta">
+            <p class="map-catcard__name">${escapeHtml(t(locale, `category.${cat.id}`))}</p>
+            <p class="map-catcard__count">${cat.subcategories.length} ${t(locale, "view.subcategories")}</p>
+          </div>
+        </div>
+        <p class="map-catcard__desc">${escapeHtml(catDesc)}</p>
       </div>
     </foreignObject>`;
 
@@ -229,9 +228,9 @@ function renderCategoryLevel(store, data) {
     })
     .join("");
 
-  const H = Math.max(subBottom, sel ? toolY(tools.length) : 0, illoTop + illoH) + 24;
+  const H = Math.max(subBottom, sel ? toolY(tools.length) : 0, T + catCardH) + 24;
   const svg = `<svg class="map-svg" viewBox="0 0 ${MW} ${H}" xmlns="http://www.w3.org/2000/svg">
-    ${subLinks}${toolLinks}${hub}${illo}${subNodes}${subBox}${toolNodes}
+    ${subLinks}${toolLinks}${catCard}${subNodes}${subBox}${toolNodes}
   </svg>`;
 
   const crumb = `<nav class="map-crumbs" aria-label="breadcrumb">
