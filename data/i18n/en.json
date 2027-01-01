@@ -19,7 +19,8 @@
     "securityTitle": "Security notice",
     "searchNoResults": "No results",
     "searchGroupSubcats": "Subcategories",
-    "searchGroupTools": "Tools"
+    "searchGroupTools": "Tools",
+    "legendTitle": "License"
   },
   "controls": {
     "branchMode": "Open branches",
@@ -232,5 +233,18 @@
     "vulnerable-apps": "Vulnerable applications and machines to practise on.",
     "distros-vms": "Security distributions and virtual machines.",
     "platforms": "Hosted online platforms to practise on: machines, challenges and learning paths."
+  },
+  "filter": {
+    "title": "Filters",
+    "clear": "Clear",
+    "license": "License",
+    "platform": "Platform",
+    "level": "Level",
+    "zone": "Zone",
+    "other": "Other",
+    "github": "GitHub",
+    "flagship": "★ Essentials",
+    "of": "of",
+    "results": "tools"
   }
 }

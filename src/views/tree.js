@@ -1,4 +1,5 @@
 import { t } from "../i18n.js";
+import { matchesFilters, anyActive } from "./filters.js";
 
 /**
  * Renders the category -> subcategory -> tool tree.
@@ -7,7 +8,8 @@ import { t } from "../i18n.js";
  */
 export function renderTree(store, data) {
   const { taxonomy, toolsBySub } = data;
-  const { locale, openCategories, openSubcategories } = store.get();
+  const { locale, openCategories, openSubcategories, filters } = store.get();
+  const active = anyActive(filters);
 
   const tree = document.createElement("div");
   tree.className = "tree";
@@ -16,15 +18,22 @@ export function renderTree(store, data) {
     const accent = taxonomy.zones[cat.zone].accent;
     const isOpen = openCategories.has(cat.id);
 
+    // Apply active filters: keep only matching tools per subcategory, and drop
+    // branches that end up empty so the tree shows just what matches.
+    const subs = cat.subcategories.map((s) => ({
+      sub: s,
+      tools: (toolsBySub.get(subKey(cat.id, s.id)) ?? []).filter((tl) =>
+        matchesFilters(tl, filters, data.zoneOf),
+      ),
+    }));
+    const visibleSubs = active ? subs.filter((x) => x.tools.length) : subs;
+    const toolCount = visibleSubs.reduce((n, x) => n + x.tools.length, 0);
+    if (active && toolCount === 0) continue;
+
     const node = document.createElement("div");
     node.className = "category";
     node.style.setProperty("--zone", accent);
     node.dataset.open = isOpen;
-
-    const toolCount = cat.subcategories.reduce(
-      (n, s) => n + (toolsBySub.get(subKey(cat.id, s.id))?.length ?? 0),
-      0,
-    );
 
     node.innerHTML = `
       <button type="button" class="category__head" aria-expanded="${isOpen}">
@@ -49,18 +58,17 @@ export function renderTree(store, data) {
         <p class="category__desc">${t(locale, `categoryDesc.${cat.id}`)}</p>
       </div>`,
     );
-    for (const sub of cat.subcategories) {
-      body.appendChild(renderSubcategory(store, data, cat, sub, accent));
+    for (const { sub, tools } of visibleSubs) {
+      body.appendChild(renderSubcategory(store, data, cat, sub, accent, tools));
     }
     tree.appendChild(node);
   }
   return tree;
 }
 
-function renderSubcategory(store, data, cat, sub, accent) {
+function renderSubcategory(store, data, cat, sub, accent, tools) {
   const { locale, openSubcategories } = store.get();
   const key = subKey(cat.id, sub.id);
-  const tools = data.toolsBySub.get(key) ?? [];
   const isOpen = openSubcategories.has(key);
 
   const node = document.createElement("div");
@@ -69,7 +77,7 @@ function renderSubcategory(store, data, cat, sub, accent) {
   node.style.setProperty("--zone", accent);
   node.innerHTML = `
     <button type="button" class="subcategory__head" aria-expanded="${isOpen}">
-      <span style="flex:1">${t(locale, `subcategory.${sub.id}`)}</span>
+      <span class="subcategory__name">${t(locale, `subcategory.${sub.id}`)}</span>
       <span class="subcategory__count">${tools.length}</span>
       <span class="subcategory__toggle" aria-hidden="true">${isOpen ? "–" : "+"}</span>
     </button>
@@ -122,6 +130,8 @@ function renderSubcategory(store, data, cat, sub, accent) {
     btn.type = "button";
     btn.className = "tool-link";
     btn.innerHTML = `
+      <span class="tool-link__dot tool-link__dot--${tool.license}"
+            title="${t(locale, `license.${tool.license}`)}" aria-hidden="true"></span>
       <span class="tool-link__name">${tool.name}</span>
       ${tool.flagship ? '<span class="tool-link__flag">★</span>' : ""}`;
     btn.addEventListener("click", () => store.set({ selectedToolId: tool.id }));

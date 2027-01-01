@@ -19,7 +19,8 @@
     "securityTitle": "Aviso de seguridad",
     "searchNoResults": "Sin resultados",
     "searchGroupSubcats": "Subcategorías",
-    "searchGroupTools": "Herramientas"
+    "searchGroupTools": "Herramientas",
+    "legendTitle": "Licencia"
   },
   "controls": {
     "branchMode": "Ramas abiertas",
@@ -232,5 +233,18 @@
     "vulnerable-apps": "Aplicaciones y máquinas vulnerables para practicar.",
     "distros-vms": "Distribuciones y máquinas virtuales de seguridad.",
     "platforms": "Plataformas online alojadas para practicar: máquinas, retos e itinerarios."
+  },
+  "filter": {
+    "title": "Filtros",
+    "clear": "Limpiar",
+    "license": "Licencia",
+    "platform": "Plataforma",
+    "level": "Nivel",
+    "zone": "Zona",
+    "other": "Otros",
+    "github": "GitHub",
+    "flagship": "★ Imprescindibles",
+    "of": "de",
+    "results": "herramientas"
   }
 }
