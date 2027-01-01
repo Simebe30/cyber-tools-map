@@ -77,12 +77,14 @@
       "es": {
         "summary": "Es un buscador de dispositivos conectados a internet: servidores, cámaras, routers o sistemas industriales. Rastrea direcciones IP, apunta qué puertos tienen abiertos y qué programa responde en cada uno, y te deja buscar por esos criterios; por ejemplo, todas las cámaras de un modelo concreto expuestas en un país.",
         "legitimateUse": "Comprobar qué servicios de tu propia empresa están expuestos a internet y que un atacante podría aprovechar.",
-        "price": "Hay cuenta gratuita con resultados limitados; las funciones avanzadas requieren pago (consultar precios en shodan.io, hay descuento académico)."
+        "price": "Hay cuenta gratuita con resultados limitados; las funciones avanzadas requieren pago (consultar precios en shodan.io, hay descuento académico).",
+        "freeVersion": "Cuenta gratuita con búsquedas y resultados limitados; más resultados, filtros y exportación requieren membresía de pago."
       },
       "en": {
         "summary": "A search engine for internet-connected devices: servers, cameras, routers or industrial systems. It scans IP addresses, notes which ports are open and what software answers on each, and lets you search by those criteria; for example, every camera of a given model exposed in a country.",
         "legitimateUse": "Check which of your own company's services are exposed to the internet and could be abused by an attacker.",
-        "price": "There is a free account with limited results; advanced features require payment (check prices at shodan.io; an academic discount is available)."
+        "price": "There is a free account with limited results; advanced features require payment (check prices at shodan.io; an academic discount is available).",
+        "freeVersion": "Free account with limited searches and results; more results, filters and export require a paid membership."
       }
     }
   },
@@ -860,12 +862,14 @@
       "es": {
         "summary": "Es un buscador de 'cubos' (buckets) de almacenamiento en la nube que han quedado abiertos al público por error, sobre todo de Amazon S3. Mantiene una base de datos ya rastreada, así que buscas por palabra clave o tipo de archivo y te muestra al instante los archivos expuestos que nadie protege. Pone en evidencia un fallo de configuración muy común.",
         "legitimateUse": "Buscar el nombre o las palabras clave de tu propia organización para comprobar que no tienes ningún bucket de S3 abierto filtrando archivos.",
-        "price": "Búsqueda básica de archivos gratis; buscar por bucket requiere cuenta gratuita (con email) y el acceso completo es de pago (consultar precios en la web oficial, nov 2026)."
+        "price": "Búsqueda básica de archivos gratis; buscar por bucket requiere cuenta gratuita (con email) y el acceso completo es de pago (consultar precios en la web oficial, nov 2026).",
+        "freeVersion": "Nivel gratuito con búsqueda limitada de ficheros y buckets públicos; más resultados y funciones con plan de pago."
       },
       "en": {
         "summary": "A search engine for cloud storage 'buckets' that have been left open to the public by mistake, mostly on Amazon S3. It keeps a pre-crawled database, so you search by keyword or file type and it instantly shows the exposed files nobody is protecting. It highlights a very common misconfiguration.",
         "legitimateUse": "Search your own organization's name or keywords to confirm you have no open S3 bucket leaking files.",
-        "price": "Basic file search is free; searching by bucket needs a free account (email), and full access is paid (check prices on the official site, Nov 2026)."
+        "price": "Basic file search is free; searching by bucket needs a free account (email), and full access is paid (check prices on the official site, Nov 2026).",
+        "freeVersion": "Free tier with limited search of public files and buckets; more results and features with a paid plan."
       }
     }
   },
@@ -903,12 +907,14 @@
       "es": {
         "summary": "Es la herramienta de referencia para probar la seguridad de una web. Se coloca entre tu navegador y el servidor como proxy, así que puedes ver, parar y modificar cada petición HTTP antes de que llegue. Alrededor de esa idea añade un repetidor de peticiones, un fuzzer y, en la versión de pago, un escáner automático de vulnerabilidades.",
         "legitimateUse": "Interceptar las peticiones de una web propia o de un laboratorio autorizado para ver cómo maneja los datos y encontrar fallos antes que un atacante.",
-        "price": "Community gratis (proxy y herramientas manuales, Intruder limitado, sin guardar proyectos); Professional de pago, unos 449–499 USD/usuario/año (consultar precio oficial en portswigger.net, nov 2026); edición Enterprise/DAST aparte."
+        "price": "Community gratis (proxy y herramientas manuales, Intruder limitado, sin guardar proyectos); Professional de pago, unos 449–499 USD/usuario/año (consultar precio oficial en portswigger.net, nov 2026); edición Enterprise/DAST aparte.",
+        "freeVersion": "Community Edition, gratuita: incluye las herramientas manuales (proxy, repeater, intruder limitado), pero sin el escáner automático ni las funciones avanzadas de la edición Professional."
       },
       "en": {
         "summary": "The reference tool for testing a website's security. It sits between your browser and the server as a proxy, so you can see, pause and modify every HTTP request before it is sent. Around that idea it adds a request repeater, a fuzzer and, in the paid version, an automatic vulnerability scanner.",
         "legitimateUse": "Intercept the requests of your own site or an authorized lab to see how it handles data and find flaws before an attacker does.",
-        "price": "Community free (proxy and manual tools, limited Intruder, no saved projects); Professional is paid, around USD 449–499/user/year (check the official price at portswigger.net, Nov 2026); separate Enterprise/DAST edition."
+        "price": "Community free (proxy and manual tools, limited Intruder, no saved projects); Professional is paid, around USD 449–499/user/year (check the official price at portswigger.net, Nov 2026); separate Enterprise/DAST edition.",
+        "freeVersion": "Community Edition, free: includes the manual tools (proxy, repeater, limited intruder) but not the automated scanner or the advanced features of the Professional edition."
       }
     }
   },
@@ -1283,12 +1289,14 @@
       "es": {
         "summary": "Es el escáner de referencia para webs hechas con WordPress. Detecta la versión del núcleo, los plugins y los temas instalados, y los compara con una base de datos de vulnerabilidades conocidas para decirte qué es explotable. También puede enumerar usuarios y probar contraseñas.",
         "legitimateUse": "Revisar tu propio WordPress para encontrar plugins o temas desactualizados con vulnerabilidades conocidas y actualizarlos antes de que los exploten.",
-        "price": "La herramienta de línea de comandos es gratuita; consultar la base de datos de vulnerabilidades necesita un token de API (plan gratuito de 25 peticiones al día, planes de pago para más y licencia comercial para uso comercial — consultar wpscan.com, nov 2026)."
+        "price": "La herramienta de línea de comandos es gratuita; consultar la base de datos de vulnerabilidades necesita un token de API (plan gratuito de 25 peticiones al día, planes de pago para más y licencia comercial para uso comercial — consultar wpscan.com, nov 2026).",
+        "freeVersion": "La herramienta es gratuita y de código abierto; su API de datos de vulnerabilidades ofrece un cupo diario gratuito, con planes de pago para cupos mayores."
       },
       "en": {
         "summary": "The reference scanner for WordPress sites. It detects the core version and the installed plugins and themes, and compares them against a database of known vulnerabilities to tell you what is exploitable. It can also enumerate users and test passwords.",
         "legitimateUse": "Check your own WordPress to find outdated plugins or themes with known vulnerabilities and update them before they are exploited.",
-        "price": "The command-line tool is free; querying the vulnerability database needs an API token (free plan of 25 requests/day, paid plans for more and a commercial license for commercial use — check wpscan.com, Nov 2026)."
+        "price": "The command-line tool is free; querying the vulnerability database needs an API token (free plan of 25 requests/day, paid plans for more and a commercial license for commercial use — check wpscan.com, Nov 2026).",
+        "freeVersion": "The tool is free and open source; its vulnerability-data API offers a free daily quota, with paid plans for higher quotas."
       }
     }
   },
@@ -1369,12 +1377,14 @@
       "es": {
         "summary": "Es un mapa en tiempo casi real de los barcos del mundo. Se apoya en el sistema AIS que los buques emiten para posicionarse y muestra dónde está cada barco, su rumbo, su velocidad y sus datos (nombre, identificadores, tipo). Permite seguir un barco concreto o ver el tráfico de una zona o un puerto.",
         "legitimateUse": "En una investigación OSINT, corroborar dónde estaba un barco en una fecha para verificar o desmentir una afirmación.",
-        "price": "Mapa básico gratuito tras registro; el seguimiento por satélite, el histórico y las funciones avanzadas son de pago (consultar precios en marinetraffic.com, nov 2026)."
+        "price": "Mapa básico gratuito tras registro; el seguimiento por satélite, el histórico y las funciones avanzadas son de pago (consultar precios en marinetraffic.com, nov 2026).",
+        "freeVersion": "Cuenta gratuita con consulta básica de posiciones en el mapa; histórico, más detalle y API con suscripción de pago."
       },
       "en": {
         "summary": "A near-real-time map of the world's ships. It relies on the AIS signals vessels broadcast to position themselves and shows where each ship is, its course, speed and details (name, identifiers, type). You can follow a specific ship or see the traffic in an area or a port.",
         "legitimateUse": "In an OSINT investigation, corroborate where a ship was on a given date to verify or disprove a claim.",
-        "price": "Basic map free after sign-up; satellite tracking, history and advanced features are paid (check pricing at marinetraffic.com, Nov 2026)."
+        "price": "Basic map free after sign-up; satellite tracking, history and advanced features are paid (check pricing at marinetraffic.com, Nov 2026).",
+        "freeVersion": "Free account with basic position lookups on the map; history, more detail and API with a paid subscription."
       }
     }
   },
@@ -1453,12 +1463,14 @@
       "es": {
         "summary": "Es un mapa comunitario de aviones en vuelo que muestra el tráfico aéreo sin filtrar. A diferencia de otros servicios, no oculta aviones militares ni privados, porque se nutre de una red de receptores de aficionados. Permite ver qué aeronave está dónde, su ruta y su altitud en tiempo real.",
         "legitimateUse": "En periodismo o investigación, documentar el movimiento de una aeronave de interés público a partir de datos que otros servicios filtran.",
-        "price": "El mapa en vivo es gratuito; el acceso a datos históricos y a la API, y el uso comercial, son de pago (consultar adsbexchange.com, nov 2026)."
+        "price": "El mapa en vivo es gratuito; el acceso a datos históricos y a la API, y el uso comercial, son de pago (consultar adsbexchange.com, nov 2026).",
+        "freeVersion": "Datos de vuelos consultables gratis en su web; el acceso por API y a granel tiene planes de pago."
       },
       "en": {
         "summary": "A community map of aircraft in flight that shows air traffic unfiltered. Unlike other services, it does not hide military or private aircraft, because it is fed by a network of hobbyist receivers. You can see which aircraft is where, its route and altitude in real time.",
         "legitimateUse": "In journalism or research, document the movement of an aircraft of public interest from data other services filter out.",
-        "price": "The live map is free; access to historical data and the API, and commercial use, are paid (check adsbexchange.com, Nov 2026)."
+        "price": "The live map is free; access to historical data and the API, and commercial use, are paid (check adsbexchange.com, Nov 2026).",
+        "freeVersion": "Flight data viewable for free on their site; API and bulk access have paid plans."
       }
     }
   },
@@ -1780,12 +1792,14 @@
       "es": {
         "summary": "Es una plataforma comercial para recoger, indexar y analizar enormes volúmenes de registros y datos de máquina. Su capa de seguridad (Enterprise Security) es uno de los SIEM de referencia en empresas: busca, correla y alerta sobre eventos para detectar y responder a amenazas. Potente, pero de pago.",
         "legitimateUse": "En una empresa, centralizar y analizar los registros de toda la infraestructura para que el equipo de seguridad detecte y responda a incidentes.",
-        "price": "De pago, por presupuesto según el volumen de datos. Hay una edición gratuita limitada (500 MB/día, sin funciones de seguridad) y una prueba de 60 días; Enterprise Security se cotiza aparte (consultar splunk.com, nov 2026)."
+        "price": "De pago, por presupuesto según el volumen de datos. Hay una edición gratuita limitada (500 MB/día, sin funciones de seguridad) y una prueba de 60 días; Enterprise Security se cotiza aparte (consultar splunk.com, nov 2026).",
+        "freeVersion": "Splunk Free: versión gratuita con un límite diario de datos indexados y sin autenticación de usuarios ni alertas; para más volumen y funciones, las ediciones de pago."
       },
       "en": {
         "summary": "A commercial platform to collect, index and analyze huge volumes of logs and machine data. Its security layer (Enterprise Security) is one of the reference enterprise SIEMs: it searches, correlates and alerts on events to detect and respond to threats. Powerful, but paid.",
         "legitimateUse": "In a company, centralize and analyze logs from the whole infrastructure so the security team can detect and respond to incidents.",
-        "price": "Paid, quote-based by data volume. There is a limited free edition (500 MB/day, no security features) and a 60-day trial; Enterprise Security is quoted separately (check splunk.com, Nov 2026)."
+        "price": "Paid, quote-based by data volume. There is a limited free edition (500 MB/day, no security features) and a 60-day trial; Enterprise Security is quoted separately (check splunk.com, Nov 2026).",
+        "freeVersion": "Splunk Free: a free edition with a daily limit on indexed data and no user authentication or alerting; for more volume and features, the paid editions."
       }
     }
   },
@@ -1823,12 +1837,14 @@
       "es": {
         "summary": "Es la capa de seguridad (SIEM + protección de endpoints) construida sobre el stack de Elastic (Elasticsearch y Kibana). Recoge y busca registros a gran escala y trae un motor de detección con reglas listas para cazar amenazas. Tiene un nivel básico gratuito bastante completo y funciones avanzadas de pago.",
         "legitimateUse": "Montar un SIEM sobre Elastic para centralizar los registros de tu organización y detectar amenazas con las reglas incluidas.",
-        "price": "Nivel Basic gratuito con SIEM y detección; las funciones avanzadas (Gold/Platinum/Enterprise) son de pago (consultar elastic.co, nov 2026). Licencia Elastic License 2.0 / SSPL (y AGPLv3 desde 2024)."
+        "price": "Nivel Basic gratuito con SIEM y detección; las funciones avanzadas (Gold/Platinum/Enterprise) son de pago (consultar elastic.co, nov 2026). Licencia Elastic License 2.0 / SSPL (y AGPLv3 desde 2024).",
+        "freeVersion": "Incluye funciones gratuitas de SIEM y detección (niveles open/basic); las capacidades avanzadas están en las suscripciones de pago."
       },
       "en": {
         "summary": "The security layer (SIEM + endpoint protection) built on the Elastic stack (Elasticsearch and Kibana). It collects and searches logs at scale and ships a detection engine with ready-made rules for threat hunting. It has a fairly complete free Basic tier and paid advanced features.",
         "legitimateUse": "Set up a SIEM on Elastic to centralize your organization's logs and detect threats with the included rules.",
-        "price": "Free Basic tier with SIEM and detection; advanced features (Gold/Platinum/Enterprise) are paid (check elastic.co, Nov 2026). Elastic License 2.0 / SSPL (and AGPLv3 since 2024)."
+        "price": "Free Basic tier with SIEM and detection; advanced features (Gold/Platinum/Enterprise) are paid (check elastic.co, Nov 2026). Elastic License 2.0 / SSPL (and AGPLv3 since 2024).",
+        "freeVersion": "Includes free SIEM and detection features (open/basic tiers); advanced capabilities are in the paid subscriptions."
       }
     }
   },
@@ -2666,12 +2682,14 @@
       "es": {
         "summary": "Sirve para no dar tu correo real al registrarte en sitios web. Crea alias —direcciones que reenvían todo a tu buzón de siempre— y, cuando un alias empieza a recibir spam o se filtra en una brecha, lo desactivas sin tocar tu dirección principal. Puedes responder desde el alias, así que el destinatario nunca ve tu correo real.",
         "legitimateUse": "Usar un alias distinto por servicio para que, si uno aparece en una brecha de datos, sepas qué empresa te filtró y puedas cortarlo sin cambiar de correo.",
-        "price": "Plan gratuito con 10 alias y un buzón; plan Premium de pago con alias ilimitados y dominios propios. Consulta precios en la web oficial (consultado 19-11-2026)."
+        "price": "Plan gratuito con 10 alias y un buzón; plan Premium de pago con alias ilimitados y dominios propios. Consulta precios en la web oficial (consultado 19-11-2026).",
+        "freeVersion": "Plan gratuito con un número limitado de alias de correo; alias ilimitados y dominios propios en el plan de pago."
       },
       "en": {
         "summary": "Keeps you from handing out your real email when signing up for websites. It creates aliases — addresses that forward everything to your usual inbox — and when an alias starts getting spam or shows up in a breach, you disable it without touching your main address. You can reply from the alias, so the recipient never sees your real email.",
         "legitimateUse": "Use a different alias per service so that, if one turns up in a data breach, you know which company leaked it and can cut it off without changing your email.",
-        "price": "Free plan with 10 aliases and one mailbox; paid Premium plan with unlimited aliases and custom domains. Check prices on the official site (checked 2026-11-19)."
+        "price": "Free plan with 10 aliases and one mailbox; paid Premium plan with unlimited aliases and custom domains. Check prices on the official site (checked 2026-11-19).",
+        "freeVersion": "Free plan with a limited number of email aliases; unlimited aliases and custom domains in the paid plan."
       }
     }
   },
@@ -3265,12 +3283,14 @@
       "es": {
         "summary": "Es uno de los escáneres de vulnerabilidades comerciales más extendidos: evalúa equipos y servicios con una enorme biblioteca de comprobaciones (plugins) que se actualiza constantemente, e informa de vulnerabilidades, fallos de configuración y problemas de cumplimiento con su gravedad. Se maneja desde una interfaz web y es habitual verlo como estándar en auditorías profesionales.",
         "legitimateUse": "Auditar tus propios equipos (hasta el límite de la edición gratuita) para detectar vulnerabilidades y malas configuraciones y priorizar su corrección.",
-        "price": "Nessus Essentials es gratis para hasta 16 direcciones IP; Essentials Plus cuesta unos 199 USD/año (uso personal o educativo) y Nessus Professional unos 4.790 USD/año. Precios oficiales en tenable.com, consultado 19-11-2026."
+        "price": "Nessus Essentials es gratis para hasta 16 direcciones IP; Essentials Plus cuesta unos 199 USD/año (uso personal o educativo) y Nessus Professional unos 4.790 USD/año. Precios oficiales en tenable.com, consultado 19-11-2026.",
+        "freeVersion": "Nessus Essentials, gratuita: escaneo de vulnerabilidades para un número reducido de IPs, pensada para uso personal y aprendizaje; las ediciones Professional/Expert son de pago."
       },
       "en": {
         "summary": "One of the most widely used commercial vulnerability scanners: it assesses hosts and services with a huge, constantly updated library of checks (plugins) and reports vulnerabilities, misconfigurations and compliance issues with their severity. It is driven from a web interface and is commonly treated as a standard in professional audits.",
         "legitimateUse": "Audit your own hosts (up to the free edition's limit) to find vulnerabilities and misconfigurations and prioritize fixing them.",
-        "price": "Nessus Essentials is free for up to 16 IP addresses; Essentials Plus is about US$199/year (personal or educational use) and Nessus Professional about US$4,790/year. Official prices at tenable.com, checked 2026-11-19."
+        "price": "Nessus Essentials is free for up to 16 IP addresses; Essentials Plus is about US$199/year (personal or educational use) and Nessus Professional about US$4,790/year. Official prices at tenable.com, checked 2026-11-19.",
+        "freeVersion": "Nessus Essentials, free: vulnerability scanning for a small number of IPs, aimed at personal and learning use; the Professional/Expert editions are paid."
       }
     }
   },
@@ -3870,12 +3890,14 @@
       "es": {
         "summary": "Es una herramienta de adquisición y previsualización de evidencias: crea copias bit a bit (imágenes) de discos, unidades USB o memoria, calculando hashes para demostrar que la copia es idéntica al original y no se ha alterado. También deja previsualizar el contenido y montar imágenes en solo lectura, por lo que suele ser el primer paso de una investigación: capturar la evidencia sin modificarla.",
         "legitimateUse": "Crear una imagen forense de un disco tuyo preservando su integridad con hashes, antes de analizarlo con otra herramienta, para no trabajar nunca sobre el original.",
-        "price": "La versión estándar de FTK Imager es gratuita; existe FTK Imager Pro de pago (suscripción anual ≈499 USD/usuario) con funciones añadidas (móvil, descifrado). Precios oficiales en exterro.com, consultado 19-11-2026."
+        "price": "La versión estándar de FTK Imager es gratuita; existe FTK Imager Pro de pago (suscripción anual ≈499 USD/usuario) con funciones añadidas (móvil, descifrado). Precios oficiales en exterro.com, consultado 19-11-2026.",
+        "freeVersion": "Herramienta gratuita para adquirir y previsualizar imágenes forenses; se integra en el ecosistema comercial FTK, que es de pago."
       },
       "en": {
         "summary": "An evidence acquisition and preview tool: it creates bit-for-bit copies (images) of disks, USB drives or memory, computing hashes to prove the copy is identical to the original and has not been altered. It also previews content and mounts images read-only, so it is usually the first step of an investigation: capturing the evidence without changing it.",
         "legitimateUse": "Create a forensic image of one of your own disks, preserving its integrity with hashes, before analyzing it with another tool, so you never work on the original.",
-        "price": "The standard FTK Imager is free; a paid FTK Imager Pro exists (annual subscription ≈US$499/user) with added features (mobile, decryption). Official prices at exterro.com, checked 2026-11-19."
+        "price": "The standard FTK Imager is free; a paid FTK Imager Pro exists (annual subscription ≈US$499/user) with added features (mobile, decryption). Official prices at exterro.com, checked 2026-11-19.",
+        "freeVersion": "Free tool to acquire and preview forensic images; it integrates into the commercial FTK ecosystem, which is paid."
       }
     }
   },
@@ -3995,12 +4017,14 @@
       "es": {
         "summary": "Es una herramienta de triaje forense que recopila y procesa en minutos los artefactos más relevantes de un sistema Windows: en vez de imaginar el disco entero, apunta a las ubicaciones clave (registro, logs de eventos, MFT, rastros de ejecución…), las copia y las parsea con módulos (muchos basados en las Eric Zimmerman's Tools). Pensada para los primeros minutos de un incidente, cuando la velocidad importa.",
         "legitimateUse": "Recoger rápido los artefactos clave de un equipo tuyo al inicio de un incidente para empezar a investigar sin esperar a una imagen completa del disco.",
-        "price": "Gratuita (edición Solo) para uso personal, educativo, de investigación, gubernamental o interno de una empresa; el uso comercial o en encargos de pago requiere la licencia Enterprise (de pago). La política cambió el 1 de enero de 2026. Detalles oficiales en kroll.com, consultado 19-11-2026."
+        "price": "Gratuita (edición Solo) para uso personal, educativo, de investigación, gubernamental o interno de una empresa; el uso comercial o en encargos de pago requiere la licencia Enterprise (de pago). La política cambió el 1 de enero de 2026. Detalles oficiales en kroll.com, consultado 19-11-2026.",
+        "freeVersion": "Gratuito para uso individual y no comercial; el uso comercial requiere una licencia de pago."
       },
       "en": {
         "summary": "A forensic triage tool that collects and processes a Windows system's most relevant artifacts in minutes: instead of imaging the whole disk, it targets the key locations (registry, event logs, MFT, execution traces…), copies them and parses them with modules (many based on the Eric Zimmerman's Tools). Built for the first minutes of an incident, when speed matters.",
         "legitimateUse": "Quickly collect the key artifacts of one of your own machines at the start of an incident so you can begin investigating without waiting for a full disk image.",
-        "price": "Free (Solo edition) for personal, educational, research, government or internal company use; commercial use or paid engagements require the (paid) Enterprise license. The policy changed on 2026-01-01. Official details at kroll.com, checked 2026-11-19."
+        "price": "Free (Solo edition) for personal, educational, research, government or internal company use; commercial use or paid engagements require the (paid) Enterprise license. The policy changed on 2026-01-01. Official details at kroll.com, checked 2026-11-19.",
+        "freeVersion": "Free for individual, non-commercial use; commercial use requires a paid license."
       }
     }
   },
@@ -4358,12 +4382,14 @@
       "es": {
         "summary": "Es un servicio de Mozilla que vigila si tu correo aparece en filtraciones y te avisa cuando ocurre, usando la base de datos de brechas de Have I Been Pwned. Además hace un escaneo de sitios de 'data brokers' (empresas que recopilan y venden tus datos personales) para mostrarte dónde estás expuesto. Es una forma cómoda de monitorizar tu exposición de forma continua.",
         "legitimateUse": "Monitorizar de forma continua si tus datos personales aparecen en nuevas filtraciones o en sitios que los venden, para ir reduciéndolos.",
-        "price": "El servicio básico (escaneo y aviso de brechas, y un barrido inicial de data brokers) es gratuito; el plan Monitor Plus, de pago (unos 8,99 USD/mes en plan anual, solo EE. UU. por ahora), elimina de forma automática tus datos de más de 190 sitios de data brokers. Precios oficiales en mozilla.org, consultado 19-11-2026."
+        "price": "El servicio básico (escaneo y aviso de brechas, y un barrido inicial de data brokers) es gratuito; el plan Monitor Plus, de pago (unos 8,99 USD/mes en plan anual, solo EE. UU. por ahora), elimina de forma automática tus datos de más de 190 sitios de data brokers. Precios oficiales en mozilla.org, consultado 19-11-2026.",
+        "freeVersion": "Servicio gratuito para comprobar si tu correo aparece en filtraciones conocidas; un plan de pago añade monitorización continua y ayuda para eliminar tus datos."
       },
       "en": {
         "summary": "A Mozilla service that watches whether your email appears in breaches and alerts you when it does, using Have I Been Pwned's breach database. It also scans 'data broker' sites (companies that collect and sell your personal data) to show you where you are exposed. It is a convenient way to monitor your exposure continuously.",
         "legitimateUse": "Continuously monitor whether your personal data shows up in new breaches or on sites that sell it, so you can gradually reduce it.",
-        "price": "The basic service (breach scan and alerts, plus an initial data-broker sweep) is free; the paid Monitor Plus plan (about US$8.99/month on the annual plan, US only for now) automatically removes your data from 190+ data-broker sites. Official prices at mozilla.org, checked 2026-11-19."
+        "price": "The basic service (breach scan and alerts, plus an initial data-broker sweep) is free; the paid Monitor Plus plan (about US$8.99/month on the annual plan, US only for now) automatically removes your data from 190+ data-broker sites. Official prices at mozilla.org, checked 2026-11-19.",
+        "freeVersion": "Free service to check whether your email appears in known breaches; a paid plan adds continuous monitoring and help removing your data."
       }
     }
   },
@@ -4764,12 +4790,14 @@
       "es": {
         "summary": "Es un buscador de inteligencia de vulnerabilidades: agrega en una sola base consultable datos de cientos de fuentes (CVE, avisos de fabricantes, exploits, parches, puntuaciones de riesgo) y permite buscarlos como en un motor web, por producto, versión o CVE. Enlaza cada vulnerabilidad con sus exploits y contexto, útil tanto para priorizar parches como para investigar.",
         "legitimateUse": "Consultar el contexto completo de una vulnerabilidad que te afecta (gravedad, exploits disponibles, parches) para decidir qué corregir primero.",
-        "price": "La consulta en la web y un nivel gratuito de API (100 créditos al mes) son gratis; los planes de pago (Basic/Pro, desde unos 600 USD/mes) amplían el acceso a la API y a colecciones premium. Precios oficiales en vulners.com, consultado 20-11-2026."
+        "price": "La consulta en la web y un nivel gratuito de API (100 créditos al mes) son gratis; los planes de pago (Basic/Pro, desde unos 600 USD/mes) amplían el acceso a la API y a colecciones premium. Precios oficiales en vulners.com, consultado 20-11-2026.",
+        "freeVersion": "Nivel gratuito con acceso y API limitados a su base de vulnerabilidades; cupos y funciones mayores en los planes de pago."
       },
       "en": {
         "summary": "A vulnerability intelligence search engine: it aggregates data from hundreds of sources (CVEs, vendor advisories, exploits, patches, risk scores) into a single queryable database and lets you search it like a web engine, by product, version or CVE. It links each vulnerability to its exploits and context, useful both for prioritizing patches and for research.",
         "legitimateUse": "Look up the full context of a vulnerability affecting you (severity, available exploits, patches) to decide what to fix first.",
-        "price": "Web search and a free API tier (100 credits/month) are free; paid plans (Basic/Pro, from about US$600/month) expand API access and premium collections. Official prices at vulners.com, checked 2026-11-20."
+        "price": "Web search and a free API tier (100 credits/month) are free; paid plans (Basic/Pro, from about US$600/month) expand API access and premium collections. Official prices at vulners.com, checked 2026-11-20.",
+        "freeVersion": "Free tier with limited access and API to its vulnerability database; higher quotas and features in the paid plans."
       }
     }
   },
@@ -6505,12 +6533,14 @@
       "es": {
         "summary": "Es una plataforma online de práctica ofensiva donde resuelves máquinas y retos deliberadamente vulnerables que aloja la propia plataforma. Te conectas a esas máquinas (por VPN o desde una caja de ataque en la nube) y las vas comprometiendo para capturar 'flags', con dificultad creciente y rankings. Cubre pentesting, web, Active Directory, forense y más, y suma itinerarios de aprendizaje y certificaciones propias.",
         "legitimateUse": "Practicar técnicas ofensivas de forma legal solo en los laboratorios que la propia plataforma te autoriza, para formarte y preparar certificaciones sin tocar sistemas de terceros.",
-        "price": "Cuenta gratuita con máquinas y retos limitados; suscripciones de pago (VIP y HTB Academy) para contenido retirado, write-ups y la caja en la nube. Consultado el 01/01/2027 en https://www.hackthebox.com/hacker/pricing"
+        "price": "Cuenta gratuita con máquinas y retos limitados; suscripciones de pago (VIP y HTB Academy) para contenido retirado, write-ups y la caja en la nube. Consultado el 01/01/2027 en https://www.hackthebox.com/hacker/pricing",
+        "freeVersion": "Cuenta gratuita con un número limitado de máquinas y retos activos; VIP y HTB Academy de pago para contenido retirado, write-ups y la caja en la nube."
       },
       "en": {
         "summary": "An online offensive-practice platform where you solve deliberately vulnerable machines and challenges hosted by the platform itself. You connect to those machines (over VPN or from a cloud attack box) and compromise them to capture 'flags', with increasing difficulty and rankings. It covers pentesting, web, Active Directory, forensics and more, and adds its own learning paths and certifications.",
         "legitimateUse": "Legally practise offensive techniques only in the labs the platform authorises, to train and prepare for certifications without touching third-party systems.",
-        "price": "Free account with a limited set of machines and challenges; paid subscriptions (VIP and HTB Academy) for retired content, write-ups and the cloud box. Checked 2027-01-01 at https://www.hackthebox.com/hacker/pricing"
+        "price": "Free account with a limited set of machines and challenges; paid subscriptions (VIP and HTB Academy) for retired content, write-ups and the cloud box. Checked 2027-01-01 at https://www.hackthebox.com/hacker/pricing",
+        "freeVersion": "Free account with a limited set of active machines and challenges; paid VIP and HTB Academy for retired content, write-ups and the cloud box."
       }
     }
   },
@@ -6548,12 +6578,14 @@
       "es": {
         "summary": "Es una plataforma online para aprender ciberseguridad con ejercicios guiados directamente en el navegador. Organiza el contenido en 'rooms' (salas) temáticas e itinerarios por rol (SOC, pentester junior, red team…), e incluye una máquina de ataque en la nube para que no tengas que montar nada. Está muy orientada a empezar desde cero y avanzar paso a paso.",
         "legitimateUse": "Aprender y practicar de forma legal en las salas y laboratorios que la plataforma te proporciona; ideal para construir una base sólida antes de pasar a entornos más abiertos.",
-        "price": "Plan gratuito (cientos de salas y 1 h/día de máquina de ataque, sin tarjeta ni caducidad); planes de pago Premium y MAX para itinerarios completos y contenido avanzado. Consultado el 01/01/2027 en https://tryhackme.com/pricing"
+        "price": "Plan gratuito (cientos de salas y 1 h/día de máquina de ataque, sin tarjeta ni caducidad); planes de pago Premium y MAX para itinerarios completos y contenido avanzado. Consultado el 01/01/2027 en https://tryhackme.com/pricing",
+        "freeVersion": "Plan gratuito con cientos de salas y 1 h/día de máquina de ataque, sin tarjeta ni caducidad; Premium y MAX de pago para itinerarios completos y contenido avanzado."
       },
       "en": {
         "summary": "An online platform to learn cybersecurity through guided exercises right in the browser. It organises content into themed 'rooms' and role-based learning paths (SOC, junior pentester, red team…), and includes a cloud attack machine so you don't have to set anything up. It is strongly geared to starting from scratch and progressing step by step.",
         "legitimateUse": "Legally learn and practise in the rooms and labs the platform provides; ideal for building a solid base before moving to more open environments.",
-        "price": "Free plan (hundreds of rooms and 1 hr/day of attack machine, no card, no expiry); paid Premium and MAX plans for full learning paths and advanced content. Checked 2027-01-01 at https://tryhackme.com/pricing"
+        "price": "Free plan (hundreds of rooms and 1 hr/day of attack machine, no card, no expiry); paid Premium and MAX plans for full learning paths and advanced content. Checked 2027-01-01 at https://tryhackme.com/pricing",
+        "freeVersion": "Free plan with hundreds of rooms and 1 hr/day of attack machine, no card and no expiry; paid Premium and MAX for full learning paths and advanced content."
       }
     }
   },
@@ -6712,12 +6744,14 @@
       "es": {
         "summary": "Es una plataforma online con cientos de retos de ciberseguridad de todos los niveles, mantenida por una asociación sin ánimo de lucro. Cubre web, criptografía, forense, redes, esteganografía y más, con entornos virtuales donde practicar y una comunidad que comparte soluciones. Es de las bibliotecas de retos más grandes y variadas.",
         "legitimateUse": "Resolver de forma legal los retos y entornos que la propia plataforma ofrece para aprender, cubriendo muchas áreas de la ciberseguridad.",
-        "price": "Acceso gratuito a la mayoría de retos; suscripción Premium (y Root-Me PRO para organizaciones) para contenido y entornos adicionales. Consultado el 01/01/2027 en https://www.root-me.org"
+        "price": "Acceso gratuito a la mayoría de retos; suscripción Premium (y Root-Me PRO para organizaciones) para contenido y entornos adicionales. Consultado el 01/01/2027 en https://www.root-me.org",
+        "freeVersion": "Acceso gratuito a la mayoría de retos; suscripción Premium (y Root-Me PRO para organizaciones) de pago para contenido y entornos adicionales."
       },
       "en": {
         "summary": "An online platform with hundreds of cybersecurity challenges of all levels, maintained by a non-profit association. It covers web, cryptography, forensics, networking, steganography and more, with virtual environments to practise in and a community that shares solutions. It is one of the largest and most varied challenge libraries.",
         "legitimateUse": "Legally solve the challenges and environments the platform itself offers for learning, covering many areas of cybersecurity.",
-        "price": "Free access to most challenges; Premium subscription (and Root-Me PRO for organisations) for extra content and environments. Checked 2027-01-01 at https://www.root-me.org"
+        "price": "Free access to most challenges; Premium subscription (and Root-Me PRO for organisations) for extra content and environments. Checked 2027-01-01 at https://www.root-me.org",
+        "freeVersion": "Free access to most challenges; paid Premium subscription (and Root-Me PRO for organisations) for extra content and environments."
       }
     }
   },
