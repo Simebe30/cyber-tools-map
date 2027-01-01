@@ -8378,5 +8378,52 @@
         "legitimateUse": "Reduce your own footprint and tracking exposure while browsing, without relying on the Tor network."
       }
     }
+  },
+  {
+    "id": "maltego",
+    "category": "osint",
+    "subcategory": "frameworks",
+    "name": "Maltego",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "organization",
+      "individual"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.maltego.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "spiderfoot",
+      "recon-ng",
+      "theharvester"
+    ],
+    "tags": [
+      "osint",
+      "link-analysis",
+      "graph",
+      "framework",
+      "transforms"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es la plataforma de referencia para el análisis de enlaces en investigaciones OSINT. Representa en un grafo las relaciones entre entidades (dominios, correos, IPs, infraestructura, perfiles) y, mediante 'transforms' que consultan fuentes de datos, va expandiendo ese grafo de forma automática, de modo que puedes ver conexiones que en una lista de texto pasarían desapercibidas.",
+        "legitimateUse": "Mapear la infraestructura y las relaciones expuestas de tu propia organización (dominios, subdominios, servidores, correos) en investigaciones autorizadas para entender y reducir tu superficie de ataque.",
+        "freeVersion": "Community Edition (plan Basic), gratuita con registro: permite crear grafos y ejecutar transforms con límites en el número de resultados y en el acceso a datos comerciales; suficiente para aprender análisis de enlaces.",
+        "price": "Planes de pago para uso intensivo y comercial: Professional (del orden de 5.000 €/año por usuario, la cifra varía según la fuente y el revendedor) y Organization a medida. Consultado el 01/01/2027 en maltego.com/pricing."
+      },
+      "en": {
+        "summary": "The reference platform for link analysis in OSINT investigations. It represents the relationships between entities (domains, emails, IPs, infrastructure, profiles) in a graph and, through 'transforms' that query data sources, expands that graph automatically, so you can see connections that would go unnoticed in a text list.",
+        "legitimateUse": "Map your own organisation's exposed infrastructure and relationships (domains, subdomains, servers, emails) in authorised investigations to understand and reduce your attack surface.",
+        "freeVersion": "Community Edition (Basic plan), free with registration: lets you build graphs and run transforms with limits on the number of results and on commercial-data access; enough to learn link analysis.",
+        "price": "Paid plans for heavy and commercial use: Professional (around EUR 5,000/yr per user, the figure varies by source and reseller) and Organization (custom). Checked 2027-01-01 at maltego.com/pricing."
+      }
+    }
   }
 ]
