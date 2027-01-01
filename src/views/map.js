@@ -76,10 +76,18 @@ function renderOverview(store, data) {
     return `<path class="map-link map-link--bus" d="${d}"/>`;
   };
 
+  const z = data.taxonomy.zones;
   const svg = `<svg class="map-svg map-overview" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="hubStroke" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="${z.transversal.accent}"/>
+        <stop offset="0.5" stop-color="${z.defensive.accent}"/>
+        <stop offset="1" stop-color="${z.offensive.accent}"/>
+      </linearGradient>
+    </defs>
     ${left.map((c, i) => link(c, i, "left")).join("")}
     ${right.map((c, i) => link(c, i, "right")).join("")}
-    <g class="map-hub">
+    <g class="map-hub map-hub--root">
       <rect class="map-hub__box" x="${HUB_L}" y="${hubY - HUB_H / 2}" width="${HUB_W}" height="${HUB_H}" rx="16"/>
       <text class="map-hub__title" x="${W / 2}" y="${hubY - 4}" text-anchor="middle">${escapeHtml(t(locale, "view.root"))}</text>
       <text class="map-hub__sub" x="${W / 2}" y="${hubY + 16}" text-anchor="middle">${cats.length} ${t(locale, "view.categories")}</text>
@@ -185,9 +193,9 @@ function renderCategoryLevel(store, data) {
       return `<g class="map-node${on ? " map-node--on" : ""}" data-subcategory="${x.sub.id}"
                  style="--zone:${accent}" role="button" tabindex="0"
                  aria-label="${escapeHtml(t(locale, `subcategory.${x.sub.id}`))}">
-        <rect class="map-node__box" x="${SUB_X}" y="${x.y}" width="${SUB_W}" height="${NH}" rx="9"/>
-        <circle class="map-node__dot" cx="${SUB_X + 15}" cy="${x.y + MID}" r="4"/>
-        <text class="map-node__label" x="${SUB_X + 28}" y="${x.y + MID + 4}">${escapeHtml(t(locale, `subcategory.${x.sub.id}`))}</text>
+        <rect class="map-node__box" x="${SUB_X}" y="${x.y}" width="${SUB_W}" height="${NH}" rx="${MID}"/>
+        <use class="map-node__ico" href="#icon-${cat.icon}" x="${SUB_X + 14}" y="${x.y + MID - 9}" width="18" height="18" style="color:${accent}"/>
+        <text class="map-node__label" x="${SUB_X + 40}" y="${x.y + MID + 4}" style="fill:${accent}">${escapeHtml(t(locale, `subcategory.${x.sub.id}`))}</text>
         <text class="map-node__count" x="${SUB_X + SUB_W - 14}" y="${x.y + MID + 4}" text-anchor="end">${x.tools.length}</text>
       </g>`;
     })
@@ -207,9 +215,9 @@ function renderCategoryLevel(store, data) {
       const on = tool.id === selectedToolId;
       return `<g class="map-node${on ? " map-node--on" : ""}" data-tool="${tool.id}"
                  style="--zone:${accent}" role="button" tabindex="0" aria-label="${escapeHtml(tool.name)}">
-        <rect class="map-node__box" x="${TOOL_X}" y="${toolY(i)}" width="${TOOL_W}" height="${NH}" rx="9"/>
-        <circle cx="${TOOL_X + 15}" cy="${toolY(i) + MID}" r="4" fill="${LIC_COLOR[tool.license] || "#888"}"/>
-        <text class="map-node__label map-tool__label" x="${TOOL_X + 28}" y="${toolY(i) + MID + 4}">${escapeHtml(tool.name)}${tool.flagship ? " ★" : ""}</text>
+        <rect class="map-node__box" x="${TOOL_X}" y="${toolY(i)}" width="${TOOL_W}" height="${NH}" rx="${MID}"/>
+        <circle cx="${TOOL_X + 16}" cy="${toolY(i) + MID}" r="4.5" fill="${LIC_COLOR[tool.license] || "#888"}"/>
+        <text class="map-node__label map-tool__label" x="${TOOL_X + 30}" y="${toolY(i) + MID + 4}">${escapeHtml(tool.name)}${tool.flagship ? " ★" : ""}</text>
       </g>`;
     })
     .join("");
