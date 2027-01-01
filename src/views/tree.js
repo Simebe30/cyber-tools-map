@@ -66,7 +66,7 @@ export function renderTree(store, data) {
   return tree;
 }
 
-function renderSubcategory(store, data, cat, sub, accent, tools) {
+export function renderSubcategory(store, data, cat, sub, accent, tools) {
   const { locale, openSubcategories } = store.get();
   const key = subKey(cat.id, sub.id);
   const isOpen = openSubcategories.has(key);

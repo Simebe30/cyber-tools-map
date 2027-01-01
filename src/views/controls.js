@@ -8,11 +8,17 @@ import { countActive } from "./filters.js";
  * The rest of the interactive controls live in the toolbar below the header.
  */
 export function renderHeaderControls(store) {
-  const { locale, locales, theme } = store.get();
+  const { locale, locales, theme, view } = store.get();
 
   const el = document.createElement("div");
   el.className = "header-controls";
   el.innerHTML = `
+    <div class="segmented view-toggle" role="group" aria-label="${t(locale, "view.toggle")}">
+      <button type="button" class="segmented__btn" data-view="map"
+              aria-pressed="${view === "map"}">${t(locale, "view.map")}</button>
+      <button type="button" class="segmented__btn" data-view="tree"
+              aria-pressed="${view === "tree"}">${t(locale, "view.tree")}</button>
+    </div>
     <div class="segmented" role="group" aria-label="${t(locale, "controls.language")}">
       ${locales
         .map(
@@ -27,6 +33,9 @@ export function renderHeaderControls(store) {
       <svg class="icon"><use href="#icon-${theme === "dark" ? "sun" : "moon"}"></use></svg>
     </button>`;
 
+  el.querySelectorAll("[data-view]").forEach((btn) =>
+    btn.addEventListener("click", () => store.set({ view: btn.dataset.view })),
+  );
   el.querySelectorAll("[data-locale]").forEach((btn) =>
     btn.addEventListener("click", () => store.set({ locale: btn.dataset.locale })),
   );

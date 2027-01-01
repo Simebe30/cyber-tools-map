@@ -246,5 +246,12 @@
     "flagship": "★ Imprescindibles",
     "of": "de",
     "results": "herramientas"
+  },
+  "view": {
+    "tree": "Árbol",
+    "map": "Mapa",
+    "hint": "Pulsa una categoría para ver sus subcategorías y herramientas.",
+    "categories": "categorías",
+    "toggle": "Vista"
   }
 }
