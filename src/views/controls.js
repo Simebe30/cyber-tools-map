@@ -15,19 +15,21 @@ export function renderControls(store, data) {
   const { locale, locales, theme, branchMode, query } = store.get();
 
   const q = query.trim();
-  const results = q ? search(data.index, query).slice(0, 12) : [];
+  const tools = q ? search(data.index, query).slice(0, 10) : [];
+  const subcats = q ? searchSubcats(data, q, locale) : [];
 
   const el = document.createElement("div");
   el.className = "controls";
   el.innerHTML = `
     <div class="search-wrap">
+      <svg class="search-icon" aria-hidden="true"><use href="#icon-search"></use></svg>
       <input class="field search" type="search"
              value="${escapeAttr(query)}"
              placeholder="${t(locale, "app.searchPlaceholder")}"
              aria-label="${t(locale, "app.searchLabel")}"
              autocomplete="off" role="combobox"
              aria-expanded="${q ? "true" : "false"}" />
-      ${q ? renderResults(results, locale) : ""}
+      ${q ? renderResults(subcats, tools, locale, data) : ""}
     </div>
     <div class="segmented" role="group" aria-label="${t(locale, "controls.language")}">
       ${locales
@@ -59,6 +61,11 @@ export function renderControls(store, data) {
   el.querySelectorAll("[data-result-id]").forEach((btn) =>
     btn.addEventListener("click", () => selectResult(store, data, btn.dataset.resultId)),
   );
+  el.querySelectorAll("[data-result-sub]").forEach((btn) =>
+    btn.addEventListener("click", () =>
+      selectSubcat(store, btn.dataset.resultCat, btn.dataset.resultSub),
+    ),
+  );
   el.querySelectorAll("[data-locale]").forEach((btn) =>
     btn.addEventListener("click", () => store.set({ locale: btn.dataset.locale })),
   );
@@ -84,32 +91,86 @@ export function renderControls(store, data) {
   return el;
 }
 
-/** The dropdown: one clickable row per match, or an empty-state line. */
-function renderResults(results, locale) {
-  if (!results.length) {
+/**
+ * The dropdown: matching subcategories first (jump to a whole branch), then
+ * matching tools. Shows an empty-state line when nothing matches.
+ */
+function renderResults(subcats, tools, locale, data) {
+  if (!subcats.length && !tools.length) {
     return `<div class="results-pop"><p class="results__count">${t(
       locale,
       "app.searchNoResults",
     )}</p></div>`;
   }
-  return `<ul class="results-pop results" role="listbox">
-    ${results
-      .map(
-        (tool) => `<li role="option">
-          <button type="button" class="results__item" data-result-id="${tool.id}">
-            <span class="results__path">${escapeHtml(
-              t(locale, `category.${tool.category}`),
-            )} › ${escapeHtml(t(locale, `subcategory.${tool.subcategory}`))}</span>
-            <span class="results__name">${escapeHtml(tool.name)}</span>
-            <span class="results__snip">${escapeHtml(
-              truncate(tool.i18n[locale]?.summary ?? "", 90),
-            )}</span>
-          </button>
-        </li>`,
-      )
-      .join("")}
-  </ul>`;
+
+  const subSection = subcats.length
+    ? `<p class="results__group">${t(locale, "app.searchGroupSubcats")}</p>
+       ${subcats
+         .map((s) => {
+           const accent = data.taxonomy.zones[s.zone].accent;
+           return `<button type="button" class="results__item" role="option"
+                     data-result-sub="${s.subId}" data-result-cat="${s.catId}">
+             <span class="results__row">
+               <span class="results__dot" style="background:${accent}"></span>
+               <span class="results__name">${escapeHtml(s.label)}</span>
+               <span class="results__badge">${s.count}</span>
+             </span>
+           </button>`;
+         })
+         .join("")}`
+    : "";
+
+  const toolSection = tools.length
+    ? `<p class="results__group">${t(locale, "app.searchGroupTools")}</p>
+       ${tools
+         .map(
+           (tool) => `<button type="button" class="results__item" role="option" data-result-id="${tool.id}">
+             <span class="results__path">${escapeHtml(
+               t(locale, `category.${tool.category}`),
+             )} › ${escapeHtml(t(locale, `subcategory.${tool.subcategory}`))}</span>
+             <span class="results__name">${escapeHtml(tool.name)}</span>
+             <span class="results__snip">${escapeHtml(
+               truncate(tool.i18n[locale]?.summary ?? "", 90),
+             )}</span>
+           </button>`,
+         )
+         .join("")}`
+    : "";
+
+  return `<div class="results-pop" role="listbox">${subSection}${toolSection}</div>`;
 }
+
+/** Subcategories whose localized label contains the query. */
+function searchSubcats(data, query, locale) {
+  const needle = normalize(query);
+  const out = [];
+  for (const cat of data.taxonomy.categories) {
+    for (const sub of cat.subcategories ?? []) {
+      const label = t(locale, `subcategory.${sub.id}`);
+      if (normalize(label).includes(needle)) {
+        out.push({
+          catId: cat.id,
+          subId: sub.id,
+          label,
+          zone: cat.zone,
+          count: (data.toolsBySub.get(subKey(cat.id, sub.id)) ?? []).length,
+        });
+      }
+    }
+  }
+  return out.slice(0, 6);
+}
+
+/** Open a subcategory from the search dropdown and close it. */
+function selectSubcat(store, catId, subId) {
+  const { branchMode, openCategories, openSubcategories } = store.get();
+  const openCats =
+    branchMode === "single" ? new Set([catId]) : new Set(openCategories).add(catId);
+  const openSubs = new Set(openSubcategories).add(subKey(catId, subId));
+  store.set({ openCategories: openCats, openSubcategories: openSubs, query: "" });
+}
+
+const normalize = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
 /**
  * Open or close every branch at once. Expanding opens all categories and
