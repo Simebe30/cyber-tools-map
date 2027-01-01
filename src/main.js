@@ -12,6 +12,7 @@ import { buildIndex } from "./search.js";
 import { buildGlossaryMatcher } from "./glossary.js";
 import { renderHeaderControls, renderToolbar } from "./views/controls.js";
 import { renderFilters, renderLegend } from "./views/filters.js";
+import { renderMap } from "./views/map.js";
 import { renderTree, subKey } from "./views/tree.js";
 import { renderPanel } from "./views/panel.js";
 
@@ -69,6 +70,8 @@ async function boot() {
     locale: DEFAULT_LOCALE,
     locales: LOCALES,
     theme: "dark",
+    view: "map", // "map" (hub overview) or "tree" (accordion); mobile forces tree via CSS
+    mapCategory: null, // which category's detail is open in the map view
     branchMode: "single", // "single" = opening a category closes the others
     query: "",
     filtersOpen: false, // whether the filter panel is expanded
@@ -90,6 +93,7 @@ async function boot() {
     toolbar: document.getElementById("toolbar"),
     filters: document.getElementById("filters"),
     legend: document.getElementById("legend"),
+    map: document.getElementById("map"),
     tree: document.getElementById("tree"),
     panel: document.getElementById("panel"),
   };
@@ -98,12 +102,14 @@ async function boot() {
   // (CSS and screen readers read those attributes).
   store.subscribe((state) => {
     document.documentElement.dataset.theme = state.theme;
+    document.documentElement.dataset.view = state.view;
     document.documentElement.lang = state.locale;
     render(store, data, mounts);
   });
 
   render(store, data, mounts); // first paint
   document.documentElement.dataset.theme = "dark";
+  document.documentElement.dataset.view = store.get().view;
 }
 
 /** Rebuilds the three views from the current state. */
@@ -127,6 +133,7 @@ function render(store, data, mounts) {
   replace(mounts.toolbar, renderToolbar(store, data));
   replace(mounts.filters, renderFilters(store, data));
   replace(mounts.legend, renderLegend(store, data));
+  replace(mounts.map, renderMap(store, data));
   replace(mounts.tree, renderTree(store, data));
   replace(mounts.panel, renderPanel(store, data));
 

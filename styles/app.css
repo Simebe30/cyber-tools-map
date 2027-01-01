@@ -364,3 +364,37 @@ a { color: var(--link); }
 .results__item:hover, .results__item:focus-visible { background: color-mix(in srgb, var(--text-muted) 10%, var(--surface-2)); }
 .filters-panel__clear:hover, .filters-btn:hover { color: var(--text); }
 .panel__cta:hover { opacity: 0.88; }
+
+/* ---- View switching (map / tree) ---- */
+.app__view { flex: 1 1 560px; min-width: 0; }
+#map { display: none; }
+[data-view="map"] #map { display: block; }
+[data-view="map"] #tree { display: none; }
+[data-view="tree"] #map { display: none; }
+[data-view="tree"] #tree { display: block; }
+
+/* ---- Map view ---- */
+.map-svg { width: 100%; height: auto; }
+.map-link { stroke-width: 1.5; fill: none; opacity: 0.4; }
+.map-node { cursor: pointer; }
+.map-node__box { fill: var(--surface); stroke: var(--zone); stroke-width: 1.5; transition: fill 0.12s; }
+.map-node:hover .map-node__box { fill: color-mix(in srgb, var(--zone) 10%, var(--surface)); }
+.map-node--on .map-node__box { fill: color-mix(in srgb, var(--zone) 16%, var(--surface)); stroke-width: 2.5; }
+.map-node:focus-visible .map-node__box { stroke-width: 2.5; }
+.map-node__dot { fill: var(--zone); }
+.map-node__label { fill: var(--text); font-size: 13px; }
+.map-hub__box { fill: var(--surface-2); stroke: var(--border); stroke-width: 1.5; }
+.map-hub__title { fill: var(--text); font-size: 15px; font-weight: 700; }
+.map-hub__sub { fill: var(--text-muted); font-size: 12px; }
+.map-detail { margin-top: var(--space-5); }
+.map-hint { color: var(--text-muted); font-size: 13px; text-align: center; padding: var(--space-5) 0; }
+.map-detail__head { border-left: 4px solid var(--zone); padding-left: var(--space-3); margin-bottom: var(--space-4); }
+.map-detail__title { margin: 0; font-size: 18px; color: var(--zone); }
+.map-detail__desc { margin: var(--space-1) 0 0; color: var(--text-muted); font-size: 13px; font-style: italic; }
+
+/* Mobile: no map, tree only (decision 3b); hide the view toggle too. */
+@media (max-width: 720px) {
+  #map { display: none !important; }
+  #tree { display: block !important; }
+  .view-toggle { display: none; }
+}

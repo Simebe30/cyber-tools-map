@@ -246,5 +246,12 @@
     "flagship": "★ Essentials",
     "of": "of",
     "results": "tools"
+  },
+  "view": {
+    "tree": "Tree",
+    "map": "Map",
+    "hint": "Click a category to see its subcategories and tools.",
+    "categories": "categories",
+    "toggle": "View"
   }
 }
