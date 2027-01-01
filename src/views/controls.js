@@ -63,7 +63,16 @@ export function renderControls(store, data) {
     btn.addEventListener("click", () => store.set({ locale: btn.dataset.locale })),
   );
   el.querySelectorAll("[data-branch]").forEach((btn) =>
-    btn.addEventListener("click", () => store.set({ branchMode: btn.dataset.branch })),
+    btn.addEventListener("click", () => {
+      const mode = btn.dataset.branch;
+      const patch = { branchMode: mode };
+      // Switching to "single" takes effect immediately: keep at most one
+      // category open instead of waiting for the next category click.
+      if (mode === "single") {
+        patch.openCategories = new Set([...store.get().openCategories].slice(0, 1));
+      }
+      store.set(patch);
+    }),
   );
   el.querySelectorAll("[data-tree]").forEach((btn) =>
     btn.addEventListener("click", () => setAll(store, data, btn.dataset.tree === "expand")),
