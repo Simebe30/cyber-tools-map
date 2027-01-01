@@ -85,13 +85,21 @@ export function renderFilters(store, data) {
   el.innerHTML = `
     <div class="filters-panel__head">
       <span class="filters-panel__count">${shown} ${t(locale, "filter.of")} ${total} ${t(locale, "filter.results")}</span>
-      ${anyActive(filters) ? `<button type="button" class="filters-panel__clear" data-clear>${t(locale, "filter.clear")}</button>` : ""}
+      <span class="filters-panel__actions">
+        ${anyActive(filters) ? `<button type="button" class="filters-panel__clear" data-clear>${t(locale, "filter.clear")}</button>` : ""}
+        <button type="button" class="filters-panel__close" data-filters-close aria-label="${t(locale, "filter.close")}">
+          <svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </span>
     </div>
     ${facetRows}
     ${otherRow}`;
 
   wireToggles(el, store);
   el.querySelector("[data-clear]")?.addEventListener("click", () => clearFilters(store));
+  el.querySelector("[data-filters-close]")?.addEventListener("click", () =>
+    store.set({ filtersOpen: false }),
+  );
   return el;
 }
 

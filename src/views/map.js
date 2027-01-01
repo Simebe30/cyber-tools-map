@@ -20,7 +20,7 @@ const LIC_COLOR = { free: "#2BBE8E", freemium: "#E0952B", paid: "#D6409F" };
 
 /** Estimated box width: a fixed minimum that grows only when the label is long. */
 const nodeWidth = (label, { lead = 42, min = 170 } = {}) =>
-  Math.max(min, Math.round(lead + (label ? label.length : 0) * 7.2 + 16));
+  Math.max(min, Math.round(lead + (label ? label.length : 0) * 8.8 + 16));
 
 const escapeHtml = (s) =>
   s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);

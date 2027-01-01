@@ -110,9 +110,17 @@ async function boot() {
     render(store, data, mounts);
   });
 
-  // Leave focus mode with Escape.
+  // Leave focus mode with Escape; on mobile, also close the ficha sheet.
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && store.get().mapFocus) store.set({ mapFocus: false });
+    if (e.key !== "Escape") return;
+    if (store.get().mapFocus) store.set({ mapFocus: false });
+    else if (store.get().selectedToolId) store.set({ selectedToolId: null });
+  });
+
+  // Mobile ficha sheet: tapping the dimmed backdrop (the #panel itself, not the
+  // card inside it) closes the ficha.
+  mounts.panel.addEventListener("click", (e) => {
+    if (e.target === mounts.panel) store.set({ selectedToolId: null });
   });
 
   render(store, data, mounts); // first paint
