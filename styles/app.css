@@ -81,7 +81,7 @@ a { color: var(--link); }
   border-radius: 999px; padding: 2px 9px;
 }
 .howto {
-  display: flex; align-items: stretch; gap: 6px;
+  display: flex; align-items: stretch; gap: var(--space-3);
   list-style: none; margin: 0 0 var(--space-2); padding: 0;
 }
 .howto__step {
@@ -343,4 +343,8 @@ a { color: var(--link); }
 }
 .subcategory[data-open="true"] .subcategory__head {
   background: color-mix(in srgb, var(--zone) 12%, transparent);
+}
+.subcategory[data-open="true"] .subcategory__tools {
+  background: color-mix(in srgb, var(--zone) 4%, transparent);
+  padding-right: var(--space-3);
 }
