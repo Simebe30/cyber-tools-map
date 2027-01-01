@@ -1,32 +1,32 @@
 import { t } from "../i18n.js";
-import { subKey, renderSubcategory } from "./tree.js";
+import { subKey } from "./tree.js";
 import { matchesFilters, anyActive } from "./filters.js";
 
 /**
- * Map view with drill-down navigation:
- *   level 0 — overview: central hub + the 16 categories branching to both sides.
- *   level 1 — a category: that category as a hub + its subcategories branching.
- *   level 2 — a subcategory: its how-it-works and tool list (reusing the tree's
- *             subcategory renderer, forced open); picking a tool opens the ficha.
- * A "back" control steps up one level.
+ * Map view.
+ *   Overview: central hub + the categories branching to both sides.
+ *   Category: the category (with its illustration and description) on the left,
+ *             its subcategories in the middle, and — once a subcategory is
+ *             picked — that subcategory's tools on the right. Picking a tool
+ *             opens the floating ficha. Breadcrumbs and a pannable/zoomable
+ *             canvas throughout.
  */
 
 const W = 1000;
 const NODE_H = 44;
 const ROW_H = 74;
 const TOP = 56;
+const LIC_COLOR = { free: "#2BBE8E", freemium: "#E0952B", paid: "#D6409F" };
 
 const escapeHtml = (s) =>
   s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
 export function renderMap(store, data) {
-  const { mapCategory, mapSubcategory } = store.get();
-  if (!mapCategory) return renderOverview(store, data);
-  if (!mapSubcategory) return renderCategoryLevel(store, data);
-  return renderSubcategoryLevel(store, data);
+  const { mapCategory } = store.get();
+  return mapCategory ? renderCategoryLevel(store, data) : renderOverview(store, data);
 }
 
-/* ---- level 0: overview ---- */
+/* ---- overview ---- */
 
 function renderOverview(store, data) {
   const { locale } = store.get();
@@ -82,99 +82,127 @@ function renderOverview(store, data) {
   return el;
 }
 
-/* ---- level 1: a category and its subcategories ---- */
+/* ---- category: category · subcategories · tools ---- */
 
 function renderCategoryLevel(store, data) {
-  const { locale, mapCategory, filters } = store.get();
+  const { locale, mapCategory, mapSubcategory, selectedToolId, filters } = store.get();
   const cat = data.taxonomy.categories.find((c) => c.id === mapCategory);
   const accent = data.taxonomy.zones[cat.zone].accent;
 
-  // Visible subcategories (respecting active filters).
   const subs = cat.subcategories
     .map((s) => ({
       sub: s,
-      count: (data.toolsBySub.get(subKey(cat.id, s.id)) ?? []).filter((tl) =>
+      tools: (data.toolsBySub.get(subKey(cat.id, s.id)) ?? []).filter((tl) =>
         matchesFilters(tl, filters, data.zoneOf),
-      ).length,
+      ),
     }))
-    .filter((x) => !anyActive(filters) || x.count > 0);
+    .filter((x) => !anyActive(filters) || x.tools.length);
 
-  const rows = Math.max(subs.length, 1);
-  const H = TOP * 2 + ROW_H * (rows - 1) + NODE_H;
-  const hubY = H / 2;
-  const rowY = (i) => TOP + NODE_H / 2 + i * ROW_H;
-  const HUB_X = 60;
-  const HUB_W = 230;
-  const SUB_X = 380;
-  const SUB_W = 540;
+  const selIndex = subs.findIndex((x) => x.sub.id === mapSubcategory);
+  const tools = selIndex >= 0 ? subs[selIndex].tools : [];
 
-  const svg = `<svg class="map-svg" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" style="--zone:${accent}">
-    ${subs
-      .map(
-        (_, i) =>
-          `<path class="map-link" style="stroke:${accent}" d="M${HUB_X + HUB_W} ${hubY} L${SUB_X} ${rowY(i)}"/>`,
-      )
-      .join("")}
-    <g class="map-hub map-hub--cat">
-      <rect class="map-node__box" x="${HUB_X}" y="${hubY - 34}" width="${HUB_W}" height="68" rx="12" style="stroke-width:2.5"/>
-      <circle class="map-node__dot" cx="${HUB_X + 18}" cy="${hubY}" r="5"/>
-      <text class="map-hub__title" x="${HUB_X + 34}" y="${hubY + 5}">${escapeHtml(t(locale, `category.${cat.id}`))}</text>
-    </g>
-    ${subs
-      .map(({ sub, count }, i) => {
-        const y = rowY(i);
-        return `<g class="map-node" data-subcategory="${sub.id}" style="--zone:${accent}"
-                   role="button" tabindex="0" aria-label="${escapeHtml(t(locale, `subcategory.${sub.id}`))}">
-          <rect class="map-node__box" x="${SUB_X}" y="${y - NODE_H / 2}" width="${SUB_W}" height="${NODE_H}" rx="10"/>
-          <circle class="map-node__dot" cx="${SUB_X + 16}" cy="${y}" r="4"/>
-          <text class="map-node__label" x="${SUB_X + 30}" y="${y + 4}">${escapeHtml(t(locale, `subcategory.${sub.id}`))}</text>
-          <text class="map-node__count" x="${SUB_X + SUB_W - 16}" y="${y + 4}" text-anchor="end">${count}</text>
-        </g>`;
-      })
-      .join("")}
+  // layout
+  const MW = 1180;
+  const RH = 54;
+  const T = 28;
+  const NH = 40;
+  const CAT_X = 30;
+  const CAT_W = 250;
+  const SUB_X = 400;
+  const SUB_W = 330;
+  const TOOL_X = 810;
+  const TOOL_W = 320;
+  const SPINE1 = 365;
+  const SPINE2 = 775;
+  const rowY = (i) => T + i * RH;
+  const midY = (i) => rowY(i) + NH / 2;
+  const hubMid = T + 30;
+  const illoTop = T + 78;
+  const illoH = 210;
+  const bodyRows = Math.max(subs.length, tools.length, 1);
+  const H = Math.max(T + bodyRows * RH, illoTop + illoH) + 24;
+
+  const subLinks = subs
+    .map(
+      (_, i) =>
+        `<path class="map-link" style="stroke:${accent}" d="M${CAT_X + CAT_W} ${hubMid} H${SPINE1} V${midY(i)} H${SUB_X}"/>`,
+    )
+    .join("");
+  const toolLinks =
+    selIndex >= 0
+      ? tools
+          .map(
+            (_, i) =>
+              `<path class="map-link" style="stroke:${accent}" d="M${SUB_X + SUB_W} ${midY(selIndex)} H${SPINE2} V${midY(i)} H${TOOL_X}"/>`,
+          )
+          .join("")
+      : "";
+
+  const hub = `<g class="map-hub--cat" style="--zone:${accent}">
+      <rect class="map-node__box" x="${CAT_X}" y="${T}" width="${CAT_W}" height="60" rx="12" style="stroke-width:2.5"/>
+      <circle class="map-node__dot" cx="${CAT_X + 18}" cy="${T + 22}" r="5"/>
+      <text class="map-hub__title" x="${CAT_X + 34}" y="${T + 26}">${escapeHtml(t(locale, `category.${cat.id}`))}</text>
+      <text class="map-node__count" x="${CAT_X + 34}" y="${T + 46}" text-anchor="start">${cat.subcategories.length} ${t(locale, "view.subcategories")}</text>
+    </g>`;
+
+  const illo = `<foreignObject x="${CAT_X}" y="${illoTop}" width="${CAT_W}" height="${illoH}">
+      <div xmlns="http://www.w3.org/1999/xhtml" class="map-illo-box" style="--zone:${accent}">
+        <svg class="map-illo" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg" style="color:${accent}"><use href="#illu-${cat.id}"/></svg>
+        <p class="map-illo-desc">${escapeHtml(t(locale, `categoryDesc.${cat.id}`))}</p>
+      </div>
+    </foreignObject>`;
+
+  const subNodes = subs
+    .map(({ sub, tools: ts }, i) => {
+      const on = sub.id === mapSubcategory;
+      return `<g class="map-node${on ? " map-node--on" : ""}" data-subcategory="${sub.id}"
+                 style="--zone:${accent}" role="button" tabindex="0"
+                 aria-label="${escapeHtml(t(locale, `subcategory.${sub.id}`))}">
+        <rect class="map-node__box" x="${SUB_X}" y="${rowY(i)}" width="${SUB_W}" height="${NH}" rx="9"/>
+        <circle class="map-node__dot" cx="${SUB_X + 15}" cy="${midY(i)}" r="4"/>
+        <text class="map-node__label" x="${SUB_X + 28}" y="${midY(i) + 4}">${escapeHtml(t(locale, `subcategory.${sub.id}`))}</text>
+        <text class="map-node__count" x="${SUB_X + SUB_W - 14}" y="${midY(i) + 4}" text-anchor="end">${ts.length}</text>
+      </g>`;
+    })
+    .join("");
+
+  const toolNodes = tools
+    .map((tool, i) => {
+      const on = tool.id === selectedToolId;
+      return `<g class="map-node${on ? " map-node--on" : ""}" data-tool="${tool.id}"
+                 style="--zone:${accent}" role="button" tabindex="0" aria-label="${escapeHtml(tool.name)}">
+        <rect class="map-node__box" x="${TOOL_X}" y="${rowY(i)}" width="${TOOL_W}" height="${NH}" rx="9"/>
+        <circle cx="${TOOL_X + 15}" cy="${midY(i)}" r="4" fill="${LIC_COLOR[tool.license] || "#888"}"/>
+        <text class="map-node__label map-tool__label" x="${TOOL_X + 28}" y="${midY(i) + 4}">${escapeHtml(tool.name)}${tool.flagship ? " ★" : ""}</text>
+      </g>`;
+    })
+    .join("");
+
+  const svg = `<svg class="map-svg" viewBox="0 0 ${MW} ${H}" xmlns="http://www.w3.org/2000/svg">
+    ${subLinks}${toolLinks}${hub}${illo}${subNodes}${toolNodes}
   </svg>`;
 
-  const el = wrap(
-    `<button type="button" class="map-back" data-back="overview">← ${t(locale, "view.backMap")}</button>
-     <div class="map-canvas">${svg}</div>`,
-  );
-  el.querySelector("[data-back]").addEventListener("click", () =>
+  const crumb = `<nav class="map-crumbs" aria-label="breadcrumb">
+      <button type="button" data-crumb="overview">${t(locale, "view.root")}</button>
+      <span class="map-crumbs__sep">›</span>
+      <button type="button" data-crumb="category"${mapSubcategory ? "" : ' class="map-crumbs__cur"'}>${escapeHtml(t(locale, `category.${cat.id}`))}</button>
+      ${mapSubcategory ? `<span class="map-crumbs__sep">›</span><span class="map-crumbs__cur">${escapeHtml(t(locale, `subcategory.${mapSubcategory}`))}</span>` : ""}
+    </nav>`;
+
+  const el = wrap(`${crumb}<div class="map-canvas">${svg}</div>`);
+  el.querySelector('[data-crumb="overview"]').addEventListener("click", () =>
     store.set({ mapCategory: null, mapSubcategory: null }),
+  );
+  el.querySelector('[data-crumb="category"]').addEventListener("click", () =>
+    store.set({ mapSubcategory: null }),
   );
   const pz = panZoom(el.querySelector(".map-canvas"));
   el.querySelectorAll("[data-subcategory]").forEach((g) =>
     activate(g, () => store.set({ mapSubcategory: g.dataset.subcategory }), pz),
   );
-  return el;
-}
-
-/* ---- level 2: a subcategory's how-it-works and tools ---- */
-
-function renderSubcategoryLevel(store, data) {
-  const { locale, mapCategory, mapSubcategory, filters } = store.get();
-  const cat = data.taxonomy.categories.find((c) => c.id === mapCategory);
-  const sub = cat.subcategories.find((s) => s.id === mapSubcategory);
-  const accent = data.taxonomy.zones[cat.zone].accent;
-  const tools = (data.toolsBySub.get(subKey(cat.id, sub.id)) ?? []).filter((tl) =>
-    matchesFilters(tl, filters, data.zoneOf),
+  el.querySelectorAll("[data-tool]").forEach((g) =>
+    activate(g, () => store.set({ selectedToolId: g.dataset.tool }), pz),
   );
-
-  const el = wrap(
-    `<button type="button" class="map-back" data-back="category">← ${escapeHtml(t(locale, `category.${cat.id}`))}</button>
-     <p class="map-crumb">${escapeHtml(t(locale, `category.${cat.id}`))} › ${escapeHtml(t(locale, `subcategory.${sub.id}`))}</p>
-     <div class="map-detail" id="map-detail"></div>`,
-  );
-  el.querySelector("[data-back]").addEventListener("click", () =>
-    store.set({ mapSubcategory: null }),
-  );
-
-  const detail = el.querySelector("#map-detail");
-  detail.style.setProperty("--zone", accent);
-  if (anyActive(filters) && !tools.length) {
-    detail.innerHTML = `<p class="map-hint">${t(locale, "view.noResults")}</p>`;
-    return el;
-  }
-  detail.appendChild(renderSubcategory(store, data, cat, sub, accent, tools, true));
   return el;
 }
 
@@ -208,14 +236,14 @@ function activate(node, fn, pz) {
 function panZoom(canvas) {
   const svg = canvas.querySelector("svg");
   const vb = svg.viewBox.baseVal;
-  const W = vb.width || 1000;
-  const H = vb.height || 700;
+  const Wv = vb.width || 1000;
+  const Hv = vb.height || 700;
   Object.assign(svg.style, {
     position: "absolute",
     top: "0",
     left: "0",
-    width: `${W}px`,
-    height: `${H}px`,
+    width: `${Wv}px`,
+    height: `${Hv}px`,
     transformOrigin: "0 0",
   });
 
@@ -231,9 +259,9 @@ function panZoom(canvas) {
     const cw = canvas.clientWidth;
     const ch = canvas.clientHeight;
     if (!cw) return;
-    scale = Math.min(1, cw / W);
-    tx = (cw - W * scale) / 2;
-    ty = Math.max(12, (ch - H * scale) / 2);
+    scale = Math.min(1, cw / Wv);
+    tx = (cw - Wv * scale) / 2;
+    ty = Math.max(12, (ch - Hv * scale) / 2);
     apply();
   };
   requestAnimationFrame(center);

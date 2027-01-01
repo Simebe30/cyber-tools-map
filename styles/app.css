@@ -426,3 +426,18 @@ a { color: var(--link); }
   [data-view="map"] #panel .panel { box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35); }
   [data-view="map"] #panel:has(.panel--empty) { display: none; }
 }
+
+/* ---- Map: breadcrumb, category illustration box, tool nodes ---- */
+.map-crumbs { display: flex; align-items: center; gap: 6px; margin-bottom: var(--space-3); font-size: 13px; flex-wrap: wrap; }
+.map-crumbs button { background: transparent; border: 0; color: var(--text-muted); font: inherit; cursor: pointer; padding: 2px 4px; border-radius: 6px; }
+.map-crumbs button:hover { color: var(--text); text-decoration: underline; }
+.map-crumbs__sep { color: var(--text-muted); }
+.map-crumbs__cur { color: var(--text); font-weight: 600; }
+.map-hub--cat .map-node__box { fill: color-mix(in srgb, var(--zone) 14%, var(--surface)); stroke: var(--zone); }
+.map-illo-box {
+  border: 1px solid var(--border-soft); border-radius: 12px; padding: 12px 14px;
+  background: color-mix(in srgb, var(--zone) 5%, var(--surface)); height: 100%; box-sizing: border-box;
+}
+.map-illo { width: 64px; height: 42px; display: block; margin-bottom: 8px; }
+.map-illo-desc { margin: 0; font-size: 11.5px; font-style: italic; color: var(--text-muted); line-height: 1.45; }
+.map-tool__label { font-family: var(--font-mono, ui-monospace, monospace); font-size: 12.5px; }
