@@ -69,7 +69,7 @@ function renderSubcategory(store, data, cat, sub, accent) {
   node.style.setProperty("--zone", accent);
   node.innerHTML = `
     <button type="button" class="subcategory__head" aria-expanded="${isOpen}">
-      <span style="flex:1">${t(locale, `subcategory.${sub.id}`)}</span>
+      <span class="subcategory__name">${t(locale, `subcategory.${sub.id}`)}</span>
       <span class="subcategory__count">${tools.length}</span>
       <span class="subcategory__toggle" aria-hidden="true">${isOpen ? "–" : "+"}</span>
     </button>

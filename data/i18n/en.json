@@ -19,7 +19,8 @@
     "securityTitle": "Security notice",
     "searchNoResults": "No results",
     "searchGroupSubcats": "Subcategories",
-    "searchGroupTools": "Tools"
+    "searchGroupTools": "Tools",
+    "legendTitle": "License"
   },
   "controls": {
     "branchMode": "Open branches",

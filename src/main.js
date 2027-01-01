@@ -110,6 +110,19 @@ function render(store, data, mounts) {
     node.textContent = t(locale, node.dataset.i18n);
   }
 
+  // License colour legend, so the dots next to each tool are self-explanatory.
+  const legend = document.getElementById("legend");
+  if (legend) {
+    legend.innerHTML =
+      `<span class="legend__title">${t(locale, "app.legendTitle")}</span>` +
+      ["free", "freemium", "paid"]
+        .map(
+          (l) =>
+            `<span class="legend__item"><span class="tool-link__dot tool-link__dot--${l}"></span>${t(locale, `license.${l}`)}</span>`,
+        )
+        .join("");
+  }
+
   replace(mounts.controls, renderControls(store, data));
   replace(mounts.tree, renderTree(store, data));
   replace(mounts.panel, renderPanel(store, data));

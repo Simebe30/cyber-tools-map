@@ -19,7 +19,8 @@
     "securityTitle": "Aviso de seguridad",
     "searchNoResults": "Sin resultados",
     "searchGroupSubcats": "Subcategorías",
-    "searchGroupTools": "Herramientas"
+    "searchGroupTools": "Herramientas",
+    "legendTitle": "Licencia"
   },
   "controls": {
     "branchMode": "Ramas abiertas",
