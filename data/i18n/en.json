@@ -20,7 +20,8 @@
     "searchNoResults": "No results",
     "searchGroupSubcats": "Subcategories",
     "searchGroupTools": "Tools",
-    "legendTitle": "License"
+    "legendTitle": "License",
+    "searchFoot": "Search by name or by what you want to do: it looks at each tool's name, description and tags."
   },
   "controls": {
     "branchMode": "Open branches",

@@ -70,6 +70,24 @@ export function annotate(matcher, text, locale) {
   const safe = escapeHtml(text);
   if (!matcher) return safe;
 
+  // Leave links alone: a term like "http" or "https" inside a URL must not be
+  // turned into a tooltip. Split the text around URLs and only annotate the
+  // parts outside them.
+  const url = /(https?:\/\/[^\s<]+|www\.[^\s<]+)/gi;
+  let out = "";
+  let last = 0;
+  let m;
+  while ((m = url.exec(safe)) !== null) {
+    out += wrapTerms(matcher, safe.slice(last, m.index), locale);
+    out += m[0]; // URL kept untouched
+    last = m.index + m[0].length;
+  }
+  out += wrapTerms(matcher, safe.slice(last), locale);
+  return out;
+}
+
+/** Wrap every glossary term in already-escaped text with its tooltip span. */
+function wrapTerms(matcher, safe, locale) {
   return safe.replace(matcher.regex, (match, core) => {
     // Look up by the base term (group 1), so a plural like "buckets" still
     // resolves to the "bucket" entry while the whole word stays highlighted.

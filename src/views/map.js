@@ -105,9 +105,9 @@ function renderCategoryLevel(store, data) {
 
   // layout
   const MW = 1180;
-  const RH = 54;
-  const T = 28;
   const NH = 40;
+  const GAP = 14;
+  const T = 28;
   const CAT_X = 30;
   const CAT_W = 250;
   const SUB_X = 400;
@@ -116,29 +116,41 @@ function renderCategoryLevel(store, data) {
   const TOOL_W = 320;
   const SPINE1 = 365;
   const SPINE2 = 775;
-  const rowY = (i) => T + i * RH;
-  const midY = (i) => rowY(i) + NH / 2;
+  const BOX_H = 152;
+  const MID = NH / 2;
   const hubMid = T + 30;
   const illoTop = T + 78;
   const illoH = 210;
-  const bodyRows = Math.max(subs.length, tools.length, 1);
-  const H = Math.max(T + bodyRows * RH, illoTop + illoH) + 24;
+
+  // Stack the subcategories; the selected one gets a detail box inserted right
+  // below it, pushing the rest down.
+  let y = T;
+  for (const x of subs) {
+    x.y = y;
+    y += NH + GAP;
+    if (x.sub.id === mapSubcategory) {
+      x.boxY = y;
+      y += BOX_H + GAP;
+    }
+  }
+  const subBottom = y;
+  const sel = selIndex >= 0 ? subs[selIndex] : null;
+  const toolY = (i) => (sel ? sel.y : T) + i * (NH + GAP);
 
   const subLinks = subs
     .map(
-      (_, i) =>
-        `<path class="map-link" style="stroke:${accent}" d="M${CAT_X + CAT_W} ${hubMid} H${SPINE1} V${midY(i)} H${SUB_X}"/>`,
+      (x) =>
+        `<path class="map-link" style="stroke:${accent}" d="M${CAT_X + CAT_W} ${hubMid} H${SPINE1} V${x.y + MID} H${SUB_X}"/>`,
     )
     .join("");
-  const toolLinks =
-    selIndex >= 0
-      ? tools
-          .map(
-            (_, i) =>
-              `<path class="map-link" style="stroke:${accent}" d="M${SUB_X + SUB_W} ${midY(selIndex)} H${SPINE2} V${midY(i)} H${TOOL_X}"/>`,
-          )
-          .join("")
-      : "";
+  const toolLinks = sel
+    ? tools
+        .map(
+          (_, i) =>
+            `<path class="map-link" style="stroke:${accent}" d="M${SUB_X + SUB_W} ${sel.y + MID} H${SPINE2} V${toolY(i) + MID} H${TOOL_X}"/>`,
+        )
+        .join("")
+    : "";
 
   const hub = `<g class="map-hub--cat" style="--zone:${accent}">
       <rect class="map-node__box" x="${CAT_X}" y="${T}" width="${CAT_W}" height="60" rx="12" style="stroke-width:2.5"/>
@@ -155,33 +167,43 @@ function renderCategoryLevel(store, data) {
     </foreignObject>`;
 
   const subNodes = subs
-    .map(({ sub, tools: ts }, i) => {
-      const on = sub.id === mapSubcategory;
-      return `<g class="map-node${on ? " map-node--on" : ""}" data-subcategory="${sub.id}"
+    .map((x) => {
+      const on = x.sub.id === mapSubcategory;
+      return `<g class="map-node${on ? " map-node--on" : ""}" data-subcategory="${x.sub.id}"
                  style="--zone:${accent}" role="button" tabindex="0"
-                 aria-label="${escapeHtml(t(locale, `subcategory.${sub.id}`))}">
-        <rect class="map-node__box" x="${SUB_X}" y="${rowY(i)}" width="${SUB_W}" height="${NH}" rx="9"/>
-        <circle class="map-node__dot" cx="${SUB_X + 15}" cy="${midY(i)}" r="4"/>
-        <text class="map-node__label" x="${SUB_X + 28}" y="${midY(i) + 4}">${escapeHtml(t(locale, `subcategory.${sub.id}`))}</text>
-        <text class="map-node__count" x="${SUB_X + SUB_W - 14}" y="${midY(i) + 4}" text-anchor="end">${ts.length}</text>
+                 aria-label="${escapeHtml(t(locale, `subcategory.${x.sub.id}`))}">
+        <rect class="map-node__box" x="${SUB_X}" y="${x.y}" width="${SUB_W}" height="${NH}" rx="9"/>
+        <circle class="map-node__dot" cx="${SUB_X + 15}" cy="${x.y + MID}" r="4"/>
+        <text class="map-node__label" x="${SUB_X + 28}" y="${x.y + MID + 4}">${escapeHtml(t(locale, `subcategory.${x.sub.id}`))}</text>
+        <text class="map-node__count" x="${SUB_X + SUB_W - 14}" y="${x.y + MID + 4}" text-anchor="end">${x.tools.length}</text>
       </g>`;
     })
     .join("");
+
+  const subBox = sel
+    ? `<foreignObject x="${SUB_X}" y="${sel.boxY}" width="${SUB_W}" height="${BOX_H}">
+        <div xmlns="http://www.w3.org/1999/xhtml" class="map-subbox" style="--zone:${accent}">
+          <p class="map-illo-desc">${escapeHtml(t(locale, `subcategoryDesc.${sel.sub.id}`))}</p>
+          ${howtoStrip(data, cat, sel.sub, locale)}
+        </div>
+      </foreignObject>`
+    : "";
 
   const toolNodes = tools
     .map((tool, i) => {
       const on = tool.id === selectedToolId;
       return `<g class="map-node${on ? " map-node--on" : ""}" data-tool="${tool.id}"
                  style="--zone:${accent}" role="button" tabindex="0" aria-label="${escapeHtml(tool.name)}">
-        <rect class="map-node__box" x="${TOOL_X}" y="${rowY(i)}" width="${TOOL_W}" height="${NH}" rx="9"/>
-        <circle cx="${TOOL_X + 15}" cy="${midY(i)}" r="4" fill="${LIC_COLOR[tool.license] || "#888"}"/>
-        <text class="map-node__label map-tool__label" x="${TOOL_X + 28}" y="${midY(i) + 4}">${escapeHtml(tool.name)}${tool.flagship ? " ★" : ""}</text>
+        <rect class="map-node__box" x="${TOOL_X}" y="${toolY(i)}" width="${TOOL_W}" height="${NH}" rx="9"/>
+        <circle cx="${TOOL_X + 15}" cy="${toolY(i) + MID}" r="4" fill="${LIC_COLOR[tool.license] || "#888"}"/>
+        <text class="map-node__label map-tool__label" x="${TOOL_X + 28}" y="${toolY(i) + MID + 4}">${escapeHtml(tool.name)}${tool.flagship ? " ★" : ""}</text>
       </g>`;
     })
     .join("");
 
+  const H = Math.max(subBottom, sel ? toolY(tools.length) : 0, illoTop + illoH) + 24;
   const svg = `<svg class="map-svg" viewBox="0 0 ${MW} ${H}" xmlns="http://www.w3.org/2000/svg">
-    ${subLinks}${toolLinks}${hub}${illo}${subNodes}${toolNodes}
+    ${subLinks}${toolLinks}${hub}${illo}${subNodes}${subBox}${toolNodes}
   </svg>`;
 
   const crumb = `<nav class="map-crumbs" aria-label="breadcrumb">
@@ -325,6 +347,24 @@ function wrap(html) {
   el.className = "map-view";
   el.innerHTML = html;
   return el;
+}
+
+/** The subcategory's "how it works" scene strip, for the detail box (SVG-safe). */
+function howtoStrip(data, cat, sub, locale) {
+  const key = subKey(cat.id, sub.id);
+  const how = data.howto?.[key] ?? data.howto?.[sub.id];
+  const steps = how ? how[locale] ?? how.en : null;
+  if (!steps?.length || !Array.isArray(how.scenes)) return "";
+  return (
+    `<ol class="howto howto--scenes map-howto">` +
+    steps
+      .map((s, i) => {
+        const step = `<li class="howto__step"><svg class="howto__scene" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><use href="#${how.scenes[i]}"></use></svg><span class="howto__txt">${escapeHtml(s)}</span></li>`;
+        return i > 0 ? `<li class="howto__arrow" aria-hidden="true">→</li>${step}` : step;
+      })
+      .join("") +
+    `</ol>`
+  );
 }
 
 function activate(node, fn, pz) {
