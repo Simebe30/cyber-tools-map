@@ -10,6 +10,11 @@ systems or with explicit authorization.
 
 ![Cyber Tools Map — map overview](assets/screenshot.png)
 
+<p align="center">
+  <img src="assets/screenshot-detail.png" alt="A category drilled in, with a tool card open" width="49%" />
+  <img src="assets/screenshot-tree.png" alt="Tree view" width="49%" />
+</p>
+
 ## Features
 
 - **Map view** — a pannable, zoomable canvas: a central hub branches to the 16
