@@ -877,10 +877,10 @@
     ]
   },
   "encryption": {
-    "icons": [
-      "hi-file",
-      "hi-lock",
-      "hi-key"
+    "scenes": [
+      "pv-en1",
+      "pv-en2",
+      "pv-en3"
     ],
     "es": [
       "Tienes datos sensibles",
@@ -894,10 +894,10 @@
     ]
   },
   "anonymity": {
-    "icons": [
-      "hi-link",
-      "hi-mask",
-      "hi-globe"
+    "scenes": [
+      "pv-an1",
+      "pv-an2",
+      "pv-an3"
     ],
     "es": [
       "Enrutas tu tráfico por varias capas",
@@ -911,10 +911,10 @@
     ]
   },
   "comms": {
-    "icons": [
-      "hi-phone",
-      "hi-key",
-      "hi-lock"
+    "scenes": [
+      "pv-co1",
+      "pv-co2",
+      "pv-co3"
     ],
     "es": [
       "Instalas una app cifrada",
@@ -928,10 +928,10 @@
     ]
   },
   "privacy/metadata": {
-    "icons": [
-      "hi-file",
-      "hi-clean",
-      "hi-check"
+    "scenes": [
+      "pv-pm1",
+      "pv-pm2",
+      "pv-pm3"
     ],
     "es": [
       "Vas a compartir un fichero",
@@ -945,10 +945,10 @@
     ]
   },
   "physical-opsec": {
-    "icons": [
-      "hi-shield",
-      "hi-lock",
-      "hi-check"
+    "scenes": [
+      "pv-po1",
+      "pv-po2",
+      "pv-po3"
     ],
     "es": [
       "Identificas los riesgos físicos",
@@ -962,10 +962,10 @@
     ]
   },
   "mobile": {
-    "icons": [
-      "hi-phone",
-      "hi-rules",
-      "hi-shield"
+    "scenes": [
+      "pv-mo1",
+      "pv-mo2",
+      "pv-mo3"
     ],
     "es": [
       "Revisas permisos y apps del móvil",
@@ -979,10 +979,10 @@
     ]
   },
   "browser": {
-    "icons": [
-      "hi-browser",
-      "hi-rules",
-      "hi-shield"
+    "scenes": [
+      "pv-br1",
+      "pv-br2",
+      "pv-br3"
     ],
     "es": [
       "Partes de tu navegador",
@@ -996,10 +996,10 @@
     ]
   },
   "self-audit": {
-    "icons": [
-      "hi-user",
-      "hi-search",
-      "hi-check"
+    "scenes": [
+      "pv-sa1",
+      "pv-sa2",
+      "pv-sa3"
     ],
     "es": [
       "Introduces tu correo o usuario",
@@ -1013,10 +1013,10 @@
     ]
   },
   "anti-facial": {
-    "icons": [
-      "hi-photo",
-      "hi-camera-off",
-      "hi-shield"
+    "scenes": [
+      "pv-af1",
+      "pv-af2",
+      "pv-af3"
     ],
     "es": [
       "Partes de una foto tuya",
@@ -1030,10 +1030,10 @@
     ]
   },
   "guides": {
-    "icons": [
-      "hi-file",
-      "hi-rules",
-      "hi-shield"
+    "scenes": [
+      "pv-g1",
+      "pv-g2",
+      "pv-g3"
     ],
     "es": [
       "Eliges tu modelo de amenaza",
