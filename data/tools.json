@@ -6819,7 +6819,7 @@
     "url": "https://github.com/ly4k/Certipy",
     "verifiedAt": "2027-01-01",
     "related": [
-      "bloodhound-ce",
+      "bloodhound",
       "rubeus"
     ],
     "tags": [
@@ -6859,7 +6859,7 @@
     "url": "https://github.com/PowerShellMafia/PowerSploit",
     "verifiedAt": "2027-01-01",
     "related": [
-      "bloodhound-ce",
+      "bloodhound",
       "sharphound"
     ],
     "tags": [
@@ -7557,7 +7557,7 @@
     "verifiedAt": "2027-01-01",
     "related": [
       "hayabusa",
-      "eric-zimmermans-tools"
+      "ez-tools"
     ],
     "tags": [
       "forensics",
@@ -7599,7 +7599,7 @@
     "verifiedAt": "2027-01-01",
     "related": [
       "chainsaw",
-      "eric-zimmermans-tools"
+      "ez-tools"
     ],
     "tags": [
       "forensics",
