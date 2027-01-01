@@ -108,3 +108,8 @@ own infrastructure, accounts or web apps.
 ## Deploy
 
 GitHub Pages → *Settings → Pages → Deploy from a branch → `main` / `root`*.
+
+## License
+
+Released under the [MIT License](LICENSE).
+
