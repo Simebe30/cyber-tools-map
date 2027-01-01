@@ -527,3 +527,24 @@ a { color: var(--link); }
 }
 .filters-panel__close:hover { color: var(--text); background: var(--border-soft); }
 .filters-panel__close .icon { width: 16px; height: 16px; }
+
+/* ---- Mobile: the ficha opens as a bottom sheet over a dimmed backdrop ---- */
+@media (max-width: 720px) {
+  #panel:has(.panel--empty) { display: none; }
+  #panel:has(.panel:not(.panel--empty)) {
+    position: fixed; inset: 0; z-index: 80;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex; align-items: flex-end;
+  }
+  #panel .panel:not(.panel--empty) {
+    width: 100%; max-height: 84vh; overflow: auto;
+    border-radius: 16px 16px 0 0;
+    animation: sheet-up 0.22s ease-out;
+  }
+  #panel .panel:not(.panel--empty)::before {
+    content: ""; display: block; width: 36px; height: 4px; border-radius: 2px;
+    background: var(--border-strong); margin: 2px auto 10px;
+  }
+}
+@keyframes sheet-up { from { transform: translateY(100%); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { #panel .panel { animation: none; } }

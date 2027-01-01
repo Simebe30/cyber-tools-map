@@ -23,7 +23,6 @@ export function renderPanel(store, data) {
   if (!tool) {
     el.classList.add("panel--empty");
     el.textContent = t(locale, "app.emptyPanel");
-    lastScrolled = null;
     return el;
   }
 
@@ -111,18 +110,5 @@ export function renderPanel(store, data) {
     store.set({ selectedToolId: null }),
   );
 
-  // On narrow screens the panel sits below the tree, so a freshly opened ficha
-  // would be off-screen. Scroll it into view once per new selection.
-  if (lastScrolled !== tool.id) {
-    lastScrolled = tool.id;
-    if (window.matchMedia("(max-width: 720px)").matches) {
-      requestAnimationFrame(() =>
-        el.scrollIntoView({ behavior: "smooth", block: "start" }),
-      );
-    }
-  }
-
   return el;
 }
-
-let lastScrolled = null;
