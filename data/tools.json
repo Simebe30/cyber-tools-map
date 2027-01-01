@@ -6470,5 +6470,91 @@
         "legitimateUse": "Set up a working environment with a very large catalogue of tools to audit your own or authorised systems, especially if you already work on Arch Linux."
       }
     }
+  },
+  {
+    "id": "hackthebox",
+    "category": "labs",
+    "subcategory": "platforms",
+    "name": "Hack The Box",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": true,
+    "osiLayer": null,
+    "url": "https://www.hackthebox.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "tryhackme"
+    ],
+    "tags": [
+      "lab",
+      "training",
+      "ctf",
+      "pentesting",
+      "platform"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma online de práctica ofensiva donde resuelves máquinas y retos deliberadamente vulnerables que aloja la propia plataforma. Te conectas a esas máquinas (por VPN o desde una caja de ataque en la nube) y las vas comprometiendo para capturar 'flags', con dificultad creciente y rankings. Cubre pentesting, web, Active Directory, forense y más, y suma itinerarios de aprendizaje y certificaciones propias.",
+        "legitimateUse": "Practicar técnicas ofensivas de forma legal solo en los laboratorios que la propia plataforma te autoriza, para formarte y preparar certificaciones sin tocar sistemas de terceros.",
+        "price": "Cuenta gratuita con máquinas y retos limitados; suscripciones de pago (VIP y HTB Academy) para contenido retirado, write-ups y la caja en la nube. Consultado el 01/01/2027 en https://www.hackthebox.com/hacker/pricing"
+      },
+      "en": {
+        "summary": "An online offensive-practice platform where you solve deliberately vulnerable machines and challenges hosted by the platform itself. You connect to those machines (over VPN or from a cloud attack box) and compromise them to capture 'flags', with increasing difficulty and rankings. It covers pentesting, web, Active Directory, forensics and more, and adds its own learning paths and certifications.",
+        "legitimateUse": "Legally practise offensive techniques only in the labs the platform authorises, to train and prepare for certifications without touching third-party systems.",
+        "price": "Free account with a limited set of machines and challenges; paid subscriptions (VIP and HTB Academy) for retired content, write-ups and the cloud box. Checked 2027-01-01 at https://www.hackthebox.com/hacker/pricing"
+      }
+    }
+  },
+  {
+    "id": "tryhackme",
+    "category": "labs",
+    "subcategory": "platforms",
+    "name": "TryHackMe",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": true,
+    "osiLayer": null,
+    "url": "https://tryhackme.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "hackthebox"
+    ],
+    "tags": [
+      "lab",
+      "training",
+      "ctf",
+      "beginner",
+      "platform"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma online para aprender ciberseguridad con ejercicios guiados directamente en el navegador. Organiza el contenido en 'rooms' (salas) temáticas e itinerarios por rol (SOC, pentester junior, red team…), e incluye una máquina de ataque en la nube para que no tengas que montar nada. Está muy orientada a empezar desde cero y avanzar paso a paso.",
+        "legitimateUse": "Aprender y practicar de forma legal en las salas y laboratorios que la plataforma te proporciona; ideal para construir una base sólida antes de pasar a entornos más abiertos.",
+        "price": "Plan gratuito (cientos de salas y 1 h/día de máquina de ataque, sin tarjeta ni caducidad); planes de pago Premium y MAX para itinerarios completos y contenido avanzado. Consultado el 01/01/2027 en https://tryhackme.com/pricing"
+      },
+      "en": {
+        "summary": "An online platform to learn cybersecurity through guided exercises right in the browser. It organises content into themed 'rooms' and role-based learning paths (SOC, junior pentester, red team…), and includes a cloud attack machine so you don't have to set anything up. It is strongly geared to starting from scratch and progressing step by step.",
+        "legitimateUse": "Legally learn and practise in the rooms and labs the platform provides; ideal for building a solid base before moving to more open environments.",
+        "price": "Free plan (hundreds of rooms and 1 hr/day of attack machine, no card, no expiry); paid Premium and MAX plans for full learning paths and advanced content. Checked 2027-01-01 at https://tryhackme.com/pricing"
+      }
+    }
   }
 ]

@@ -137,7 +137,8 @@
     "anti-facial": "Anti-reconocimiento facial",
     "guides": "Guías",
     "vulnerable-apps": "Aplicaciones y máquinas vulnerables",
-    "distros-vms": "Distribuciones y VMs"
+    "distros-vms": "Distribuciones y VMs",
+    "platforms": "Plataformas de práctica"
   },
   "applies": {
     "organization": "Organización",
@@ -158,7 +159,7 @@
     "defense": "Vigilar y endurecer sistemas: SIEM, detección de intrusiones, hardening y engaño.",
     "reversing": "Entender por dentro un binario o un malware: desensambladores, debuggers y entornos de análisis.",
     "privacy": "Proteger tu identidad y tus datos: cifrado, anonimato, comunicaciones y antiforense.",
-    "labs": "Entornos deliberadamente vulnerables para practicar de forma legal.",
+    "labs": "Entornos y plataformas para practicar de forma legal.",
     "work-environments": "Sistemas y distribuciones listos para trabajar en seguridad."
   },
   "subcategoryDesc": {
@@ -220,6 +221,7 @@
     "anti-facial": "Protegerte del reconocimiento facial.",
     "guides": "Guías y recursos de privacidad.",
     "vulnerable-apps": "Aplicaciones y máquinas vulnerables para practicar.",
-    "distros-vms": "Distribuciones y máquinas virtuales de seguridad."
+    "distros-vms": "Distribuciones y máquinas virtuales de seguridad.",
+    "platforms": "Plataformas online alojadas para practicar: máquinas, retos e itinerarios."
   }
 }
