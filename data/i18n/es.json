@@ -12,12 +12,14 @@
     "legitimateUseTitle": "Ejemplo de uso legítimo",
     "closePanel": "Cerrar ficha",
     "emptyPanel": "Elige una herramienta para ver su ficha.",
-    "pricingTitle": "Precio",
+    "pricingTitle": "De pago",
     "howItWorks": "Cómo funciona",
     "typicalFlow": "flujo típico",
     "freeVersionTitle": "Versión gratuita",
     "securityTitle": "Aviso de seguridad",
-    "searchNoResults": "Sin resultados"
+    "searchNoResults": "Sin resultados",
+    "searchGroupSubcats": "Subcategorías",
+    "searchGroupTools": "Herramientas"
   },
   "controls": {
     "branchMode": "Ramas abiertas",

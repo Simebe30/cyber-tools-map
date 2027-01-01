@@ -67,15 +67,15 @@ export function renderPanel(store, data) {
     <!-- Free-version block: for paid / freemium tools that offer a free tier -->
     ${text.freeVersion
       ? `<div class="callout callout--free">
-           <span class="callout__label">${t(locale, "app.freeVersionTitle")}</span>
+           <span class="callout__label"><svg class="callout__icon" aria-hidden="true"><use href="#icon-check"></use></svg>${t(locale, "app.freeVersionTitle")}</span>
            <p style="margin:var(--space-2) 0 0">${annotate(data.glossary, text.freeVersion, locale)}</p>
          </div>`
       : ""}
 
     <!-- Price block only exists for freemium / paid tools -->
     ${text.price
-      ? `<div class="callout">
-           <span class="callout__label">${t(locale, "app.pricingTitle")}</span>
+      ? `<div class="callout callout--paid">
+           <span class="callout__label"><svg class="callout__icon" aria-hidden="true"><use href="#icon-tag"></use></svg>${t(locale, "app.pricingTitle")}</span>
            <p style="margin:var(--space-2) 0 0">${annotate(data.glossary, text.price, locale)}</p>
          </div>`
       : ""}
@@ -90,8 +90,8 @@ export function renderPanel(store, data) {
 
     <!-- Facts grid. "Applies to" only shows when the tool declares it -->
     <dl class="meta">
-      ${tool.appliesTo ? `<div><dt>${t(locale, "field.appliesTo")}</dt>
-        <dd>${tool.appliesTo.map((a) => t(locale, `applies.${a}`)).join(", ")}</dd></div>` : ""}
+      ${tool.appliesTo?.length === 1 ? `<div><dt>${t(locale, "field.appliesTo")}</dt>
+        <dd>${t(locale, `applies.${tool.appliesTo[0]}`)}</dd></div>` : ""}
       <div><dt>${t(locale, "field.status")}</dt><dd>${t(locale, `status.${tool.status}`)}</dd></div>
       <div><dt>${t(locale, "field.osiLayer")}</dt>
         <dd>${tool.osiLayer ?? t(locale, "na")}</dd></div>
