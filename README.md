@@ -8,8 +8,12 @@ licence and platforms, and a link to the official site.
 Built as an educational portfolio project. Only use the listed tools on your own
 systems or with explicit authorization.
 
-<!-- Add a screenshot or a short GIF of the map here, e.g.:
-![Cyber Tools Map](assets/screenshot.png) -->
+![Cyber Tools Map — map overview](assets/screenshot.png)
+
+<p align="center">
+  <img src="assets/screenshot-detail.png" alt="A category drilled in, with a tool card open" width="49%" />
+  <img src="assets/screenshot-tree.png" alt="Tree view" width="49%" />
+</p>
 
 ## Features
 
@@ -108,3 +112,8 @@ own infrastructure, accounts or web apps.
 ## Deploy
 
 GitHub Pages → *Settings → Pages → Deploy from a branch → `main` / `root`*.
+
+## License
+
+Released under the [MIT License](LICENSE).
+
