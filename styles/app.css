@@ -441,3 +441,8 @@ a { color: var(--link); }
 .map-illo { width: 64px; height: 42px; display: block; margin-bottom: 8px; }
 .map-illo-desc { margin: 0; font-size: 11.5px; font-style: italic; color: var(--text-muted); line-height: 1.45; }
 .map-tool__label { font-family: var(--font-mono, ui-monospace, monospace); font-size: 12.5px; }
+
+/* Tree-only controls (open/close all, single/multi) make no sense in the map. */
+@media (min-width: 721px) {
+  [data-view="map"] .toolbar__views { display: none; }
+}
