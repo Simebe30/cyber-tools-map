@@ -332,3 +332,15 @@ a { color: var(--link); }
 
 /* Category / subcategory descriptions in italics. */
 .category__desc, .subcategory__desc { font-style: italic; }
+
+/* ---- Open-state zone tint: the expanded item's header gets a soft zone tint ---- */
+.category[data-open="true"] > .category__head {
+  background: color-mix(in srgb, var(--zone) 12%, var(--surface));
+}
+.subcategory[data-open="true"] {
+  border: 1px solid color-mix(in srgb, var(--zone) 35%, var(--border-soft));
+  border-radius: 10px; overflow: hidden;
+}
+.subcategory[data-open="true"] .subcategory__head {
+  background: color-mix(in srgb, var(--zone) 12%, transparent);
+}
