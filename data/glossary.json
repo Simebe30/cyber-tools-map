@@ -957,5 +957,201 @@
       "es": "Contenedor cifrado donde se guardan ficheros o secretos, protegidos por una contraseña o clave.",
       "en": "An encrypted container where files or secrets are stored, protected by a password or key."
     }
+  },
+  {
+    "term": "RDP",
+    "i18n": {
+      "es": "Protocolo de Microsoft para controlar un Windows en remoto viendo su escritorio.",
+      "en": "Microsoft protocol to remotely control a Windows machine by viewing its desktop."
+    }
+  },
+  {
+    "term": "SSH",
+    "i18n": {
+      "es": "Protocolo para conectarse y controlar un equipo en remoto de forma cifrada (sobre todo Linux y servidores).",
+      "en": "Protocol to connect to and control a machine remotely in encrypted form (mainly Linux and servers)."
+    }
+  },
+  {
+    "term": "FTP",
+    "i18n": {
+      "es": "Protocolo antiguo para transferir archivos; en su forma básica viaja sin cifrar.",
+      "en": "An old protocol to transfer files; in its basic form it travels unencrypted."
+    }
+  },
+  {
+    "term": "WinRM",
+    "i18n": {
+      "es": "Servicio de Windows para administrar y ejecutar comandos en equipos en remoto.",
+      "en": "A Windows service to manage and run commands on machines remotely."
+    }
+  },
+  {
+    "term": "HTTP",
+    "i18n": {
+      "es": "Protocolo con el que el navegador pide páginas a un servidor web; sin cifrar.",
+      "en": "The protocol a browser uses to request pages from a web server; unencrypted."
+    }
+  },
+  {
+    "term": "HTTPS",
+    "i18n": {
+      "es": "HTTP cifrado con TLS: protege las páginas web mientras viajan.",
+      "en": "HTTP encrypted with TLS: it protects web pages while they travel."
+    }
+  },
+  {
+    "term": "URL",
+    "i18n": {
+      "es": "La dirección de un recurso en internet (por ejemplo, https://ejemplo.com/pagina).",
+      "en": "The address of a resource on the internet (for example, https://example.com/page)."
+    }
+  },
+  {
+    "term": "TCP",
+    "i18n": {
+      "es": "Protocolo base de internet que entrega los datos de forma ordenada y fiable.",
+      "en": "A core internet protocol that delivers data in order and reliably."
+    }
+  },
+  {
+    "term": "UDP",
+    "i18n": {
+      "es": "Protocolo de internet rápido que no garantiza la entrega (streaming, DNS, juegos).",
+      "en": "A fast internet protocol that does not guarantee delivery (streaming, DNS, games)."
+    }
+  },
+  {
+    "term": "token",
+    "i18n": {
+      "es": "Credencial temporal que demuestra una sesión o un permiso sin reenviar la contraseña.",
+      "en": "A temporary credential that proves a session or permission without resending the password."
+    }
+  },
+  {
+    "term": "wordlist",
+    "i18n": {
+      "es": "Lista de palabras o contraseñas probables que usan los ataques por diccionario.",
+      "en": "A list of likely words or passwords used by dictionary attacks."
+    }
+  },
+  {
+    "term": "pentest",
+    "i18n": {
+      "es": "Prueba de penetración: ataque simulado y autorizado para encontrar fallos antes que un atacante real.",
+      "en": "Penetration test: an authorised simulated attack to find flaws before a real attacker does."
+    }
+  },
+  {
+    "term": "pentesting",
+    "i18n": {
+      "es": "Prueba de penetración: ataque simulado y autorizado para encontrar fallos antes que un atacante real.",
+      "en": "Penetration testing: an authorised simulated attack to find flaws before a real attacker does."
+    }
+  },
+  {
+    "term": "red team",
+    "i18n": {
+      "es": "Equipo que simula a un atacante real para poner a prueba las defensas de una organización.",
+      "en": "A team that emulates a real attacker to test an organisation's defences."
+    }
+  },
+  {
+    "term": "blue team",
+    "i18n": {
+      "es": "Equipo que defiende: detecta y responde a los ataques de una organización.",
+      "en": "The defending team: it detects and responds to an organisation's attacks."
+    }
+  },
+  {
+    "term": "SOC",
+    "i18n": {
+      "es": "Centro de operaciones de seguridad: el equipo que vigila y responde a incidentes.",
+      "en": "Security Operations Center: the team that monitors and responds to incidents."
+    }
+  },
+  {
+    "term": "CSIRT",
+    "i18n": {
+      "es": "Equipo especializado en responder a incidentes de seguridad.",
+      "en": "A team specialised in responding to security incidents."
+    }
+  },
+  {
+    "term": "EDR",
+    "i18n": {
+      "es": "Herramienta que vigila los equipos (endpoints) para detectar y frenar amenazas.",
+      "en": "A tool that watches endpoints to detect and stop threats."
+    }
+  },
+  {
+    "term": "XDR",
+    "i18n": {
+      "es": "Evolución del EDR que correlaciona señales de varias fuentes (equipos, red, nube).",
+      "en": "An evolution of EDR that correlates signals from several sources (endpoints, network, cloud)."
+    }
+  },
+  {
+    "term": "MFA",
+    "i18n": {
+      "es": "Autenticación con varios factores (por ejemplo, contraseña más un código del móvil).",
+      "en": "Authentication with several factors (for example, a password plus a phone code)."
+    }
+  },
+  {
+    "term": "ACL",
+    "i18n": {
+      "es": "Lista que define quién puede acceder a un recurso y con qué permisos.",
+      "en": "A list that defines who can access a resource and with what permissions."
+    }
+  },
+  {
+    "term": "firmware",
+    "i18n": {
+      "es": "Software de bajo nivel grabado en un dispositivo que controla su hardware.",
+      "en": "Low-level software embedded in a device that controls its hardware."
+    }
+  },
+  {
+    "term": "gateway",
+    "i18n": {
+      "es": "Punto por el que una red se conecta con otra (por ejemplo, tu router hacia internet).",
+      "en": "The point where one network connects to another (for example, your router to the internet)."
+    }
+  },
+  {
+    "term": "router",
+    "i18n": {
+      "es": "Dispositivo que dirige el tráfico entre redes.",
+      "en": "A device that routes traffic between networks."
+    }
+  },
+  {
+    "term": "port forwarding",
+    "i18n": {
+      "es": "Redirigir el tráfico de un puerto hacia otro equipo o servicio interno.",
+      "en": "Redirecting traffic from a port to another internal machine or service."
+    }
+  },
+  {
+    "term": "exfiltración",
+    "i18n": {
+      "es": "Sacar datos robados fuera de la red de la víctima.",
+      "en": "Getting stolen data out of the victim's network."
+    }
+  },
+  {
+    "term": "exfiltration",
+    "i18n": {
+      "es": "Sacar datos robados fuera de la red de la víctima.",
+      "en": "Getting stolen data out of the victim's network."
+    }
+  },
+  {
+    "term": "sudo",
+    "i18n": {
+      "es": "Comando de Linux para ejecutar una acción con permisos de administrador.",
+      "en": "A Linux command to run an action with administrator privileges."
+    }
   }
 ]
