@@ -16,14 +16,19 @@
     "howItWorks": "How it works",
     "typicalFlow": "typical flow",
     "freeVersionTitle": "Free version",
-    "securityTitle": "Security notice"
+    "securityTitle": "Security notice",
+    "searchNoResults": "No results"
   },
   "controls": {
     "branchMode": "Open branches",
     "branchSingle": "One only",
     "branchMulti": "Several at once",
     "toLight": "Switch to light mode",
-    "toDark": "Switch to dark mode"
+    "toDark": "Switch to dark mode",
+    "language": "Language",
+    "expandAll": "Expand all",
+    "collapseAll": "Collapse all",
+    "treeActions": "Open or close all branches"
   },
   "zone": {
     "offensive": "Offensive",

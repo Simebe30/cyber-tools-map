@@ -16,14 +16,19 @@
     "howItWorks": "Cómo funciona",
     "typicalFlow": "flujo típico",
     "freeVersionTitle": "Versión gratuita",
-    "securityTitle": "Aviso de seguridad"
+    "securityTitle": "Aviso de seguridad",
+    "searchNoResults": "Sin resultados"
   },
   "controls": {
     "branchMode": "Ramas abiertas",
     "branchSingle": "Solo una",
     "branchMulti": "Varias a la vez",
     "toLight": "Cambiar a modo claro",
-    "toDark": "Cambiar a modo oscuro"
+    "toDark": "Cambiar a modo oscuro",
+    "language": "Idioma",
+    "expandAll": "Abrir todo",
+    "collapseAll": "Cerrar todo",
+    "treeActions": "Abrir o cerrar todas las ramas"
   },
   "zone": {
     "offensive": "Ofensiva",

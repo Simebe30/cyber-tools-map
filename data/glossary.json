@@ -467,5 +467,495 @@
       "es": "Modelo de actualización continua en el que el sistema se mantiene al día sin versiones mayores separadas.",
       "en": "Continuous-update model where the system stays current without separate major versions."
     }
+  },
+  {
+    "term": "credenciales",
+    "i18n": {
+      "es": "Datos para identificarte ante un sistema, normalmente usuario y contraseña (o claves y tokens).",
+      "en": "Data used to prove your identity to a system, usually a username and password (or keys and tokens)."
+    }
+  },
+  {
+    "term": "credential",
+    "i18n": {
+      "es": "Datos para identificarte ante un sistema, normalmente usuario y contraseña (o claves y tokens).",
+      "en": "Data used to prove your identity to a system, usually a username and password (or keys and tokens)."
+    }
+  },
+  {
+    "term": "Active Directory",
+    "i18n": {
+      "es": "Servicio de Microsoft que centraliza usuarios, equipos y permisos de una red Windows.",
+      "en": "Microsoft service that centralises the users, computers and permissions of a Windows network."
+    }
+  },
+  {
+    "term": "ticket",
+    "i18n": {
+      "es": "En Kerberos, comprobante cifrado que demuestra quién eres para acceder a un servicio sin reenviar la contraseña.",
+      "en": "In Kerberos, an encrypted proof of who you are, used to access a service without resending your password."
+    }
+  },
+  {
+    "term": "enumeración",
+    "i18n": {
+      "es": "Fase de reconocimiento en la que se listan de forma sistemática los recursos de un objetivo (usuarios, servicios, carpetas...).",
+      "en": "A reconnaissance phase that systematically lists a target's resources (users, services, folders...)."
+    }
+  },
+  {
+    "term": "enumeration",
+    "i18n": {
+      "es": "Fase de reconocimiento en la que se listan de forma sistemática los recursos de un objetivo (usuarios, servicios, carpetas...).",
+      "en": "A reconnaissance phase that systematically lists a target's resources (users, services, folders...)."
+    }
+  },
+  {
+    "term": "privilege escalation",
+    "i18n": {
+      "es": "Conseguir más permisos de los que te corresponden en un sistema (por ejemplo, de usuario normal a administrador).",
+      "en": "Gaining more permissions than you should have on a system (for example, from a normal user to administrator)."
+    }
+  },
+  {
+    "term": "exploit",
+    "i18n": {
+      "es": "Código o técnica que aprovecha una vulnerabilidad concreta para hacer que un sistema haga algo no previsto.",
+      "en": "Code or technique that abuses a specific vulnerability to make a system do something unintended."
+    }
+  },
+  {
+    "term": "shell",
+    "i18n": {
+      "es": "Acceso a la línea de comandos de un sistema; en un ataque, poder ejecutar órdenes en la máquina objetivo.",
+      "en": "Command-line access to a system; in an attack, the ability to run commands on the target machine."
+    }
+  },
+  {
+    "term": "fuerza bruta",
+    "i18n": {
+      "es": "Probar muchas combinaciones (contraseñas, claves) hasta dar con la correcta.",
+      "en": "Trying many combinations (passwords, keys) until the right one is found."
+    }
+  },
+  {
+    "term": "brute force",
+    "i18n": {
+      "es": "Probar muchas combinaciones (contraseñas, claves) hasta dar con la correcta.",
+      "en": "Trying many combinations (passwords, keys) until the right one is found."
+    }
+  },
+  {
+    "term": "spoofing",
+    "i18n": {
+      "es": "Hacerse pasar por otro en la red falsificando una identidad (IP, MAC, dominio, remitente...).",
+      "en": "Impersonating someone on the network by faking an identity (IP, MAC, domain, sender...)."
+    }
+  },
+  {
+    "term": "man-in-the-middle",
+    "i18n": {
+      "es": "Ataque en el que alguien se interpone en una comunicación para leerla o alterarla sin que las partes lo noten.",
+      "en": "An attack where someone sits in the middle of a communication to read or alter it without the parties noticing."
+    }
+  },
+  {
+    "term": "implant",
+    "i18n": {
+      "es": "Software que un atacante deja instalado en un sistema para mantener el acceso de forma persistente.",
+      "en": "Software an attacker leaves installed on a system to keep persistent access."
+    }
+  },
+  {
+    "term": "beacon",
+    "i18n": {
+      "es": "Señal periódica que un equipo comprometido envía a su servidor de control para recibir órdenes.",
+      "en": "A periodic signal a compromised host sends to its control server to receive commands."
+    }
+  },
+  {
+    "term": "proxy",
+    "i18n": {
+      "es": "Intermediario por el que pasa el tráfico de red y que puede filtrarlo, registrarlo o modificarlo.",
+      "en": "An intermediary that network traffic passes through and that can filter, log or modify it."
+    }
+  },
+  {
+    "term": "firewall",
+    "i18n": {
+      "es": "Barrera que permite o bloquea tráfico de red según unas reglas.",
+      "en": "A barrier that allows or blocks network traffic according to rules."
+    }
+  },
+  {
+    "term": "TLS",
+    "i18n": {
+      "es": "Protocolo que cifra las comunicaciones en internet (la 'S' de HTTPS).",
+      "en": "Protocol that encrypts internet communications (the 'S' in HTTPS)."
+    }
+  },
+  {
+    "term": "Telnet",
+    "i18n": {
+      "es": "Protocolo antiguo para controlar equipos en remoto que envía todo sin cifrar.",
+      "en": "An old protocol to control machines remotely that sends everything unencrypted."
+    }
+  },
+  {
+    "term": "API",
+    "i18n": {
+      "es": "Interfaz que permite que dos programas se comuniquen e intercambien datos.",
+      "en": "An interface that lets two programs talk to each other and exchange data."
+    }
+  },
+  {
+    "term": "WAF",
+    "i18n": {
+      "es": "Firewall específico para webs: filtra peticiones maliciosas antes de que lleguen a la aplicación.",
+      "en": "A web-specific firewall that filters malicious requests before they reach the application."
+    }
+  },
+  {
+    "term": "endpoint",
+    "i18n": {
+      "es": "Dispositivo final conectado a la red (portátil, móvil, servidor); también, una dirección concreta de una API.",
+      "en": "An end device connected to the network (laptop, phone, server); also a specific API address."
+    }
+  },
+  {
+    "term": "subdominio",
+    "i18n": {
+      "es": "Una división de un dominio (por ejemplo, correo.ejemplo.com dentro de ejemplo.com).",
+      "en": "A subdivision of a domain (for example, mail.example.com within example.com)."
+    }
+  },
+  {
+    "term": "subdomain",
+    "i18n": {
+      "es": "Una división de un dominio (por ejemplo, correo.ejemplo.com dentro de ejemplo.com).",
+      "en": "A subdivision of a domain (for example, mail.example.com within example.com)."
+    }
+  },
+  {
+    "term": "monitor mode",
+    "i18n": {
+      "es": "Modo de una tarjeta wifi que le permite capturar todo el tráfico inalámbrico del aire, no solo el suyo.",
+      "en": "A Wi-Fi card mode that lets it capture all the wireless traffic in the air, not only its own."
+    }
+  },
+  {
+    "term": "WPA",
+    "i18n": {
+      "es": "Estándar de seguridad para proteger el acceso a redes wifi (WPA2, WPA3).",
+      "en": "A security standard that protects access to Wi-Fi networks (WPA2, WPA3)."
+    }
+  },
+  {
+    "term": "PMKID",
+    "i18n": {
+      "es": "Dato del saludo inicial de una red wifi que, si se captura, permite intentar descifrar su contraseña.",
+      "en": "A value from a Wi-Fi network's initial handshake that, if captured, allows attempts to crack its password."
+    }
+  },
+  {
+    "term": "SIEM",
+    "i18n": {
+      "es": "Sistema que centraliza los registros de toda la infraestructura y alerta de actividad sospechosa.",
+      "en": "A system that centralises logs from the whole infrastructure and alerts on suspicious activity."
+    }
+  },
+  {
+    "term": "IPS",
+    "i18n": {
+      "es": "Sistema que detecta y además bloquea automáticamente ataques en la red (a diferencia del IDS, que solo avisa).",
+      "en": "A system that detects and also automatically blocks network attacks (unlike an IDS, which only alerts)."
+    }
+  },
+  {
+    "term": "honeypot",
+    "i18n": {
+      "es": "Señuelo que imita un sistema real para atraer atacantes y estudiar lo que hacen.",
+      "en": "A decoy that mimics a real system to lure attackers and study what they do."
+    }
+  },
+  {
+    "term": "Sigma",
+    "i18n": {
+      "es": "Formato abierto para escribir reglas de detección sobre registros, portable entre distintas herramientas.",
+      "en": "An open format for writing detection rules over logs, portable across different tools."
+    }
+  },
+  {
+    "term": "EVTX",
+    "i18n": {
+      "es": "Formato de los archivos de registro de eventos de Windows.",
+      "en": "The file format of Windows event logs."
+    }
+  },
+  {
+    "term": "bastionado",
+    "i18n": {
+      "es": "Reforzar la configuración de un sistema para reducir su superficie de ataque.",
+      "en": "Strengthening a system's configuration to reduce its attack surface."
+    }
+  },
+  {
+    "term": "hardening",
+    "i18n": {
+      "es": "Reforzar la configuración de un sistema para reducir su superficie de ataque.",
+      "en": "Strengthening a system's configuration to reduce its attack surface."
+    }
+  },
+  {
+    "term": "benchmark",
+    "i18n": {
+      "es": "Guía de referencia con ajustes de seguridad recomendados para un sistema (por ejemplo, los CIS Benchmarks).",
+      "en": "A reference guide of recommended security settings for a system (for example, the CIS Benchmarks)."
+    }
+  },
+  {
+    "term": "SCAP",
+    "i18n": {
+      "es": "Conjunto de estándares para automatizar la comprobación de seguridad y cumplimiento de los sistemas.",
+      "en": "A set of standards to automate the security and compliance checking of systems."
+    }
+  },
+  {
+    "term": "STIG",
+    "i18n": {
+      "es": "Guías de bastionado del Departamento de Defensa de EE. UU. para configurar sistemas de forma segura.",
+      "en": "US Department of Defense hardening guides for configuring systems securely."
+    }
+  },
+  {
+    "term": "telemetría",
+    "i18n": {
+      "es": "Datos de funcionamiento que un programa o dispositivo envía de forma automática (actividad, errores, uso).",
+      "en": "Operational data a program or device sends automatically (activity, errors, usage)."
+    }
+  },
+  {
+    "term": "telemetry",
+    "i18n": {
+      "es": "Datos de funcionamiento que un programa o dispositivo envía de forma automática (actividad, errores, uso).",
+      "en": "Operational data a program or device sends automatically (activity, errors, usage)."
+    }
+  },
+  {
+    "term": "disassembler",
+    "i18n": {
+      "es": "Herramienta que traduce un programa ya compilado de vuelta a instrucciones en ensamblador para estudiarlo.",
+      "en": "A tool that translates a compiled program back into assembly instructions so it can be studied."
+    }
+  },
+  {
+    "term": "decompiler",
+    "i18n": {
+      "es": "Herramienta que reconstruye un programa compilado en un pseudocódigo parecido al lenguaje original, más legible que el ensamblador.",
+      "en": "A tool that reconstructs a compiled program into pseudo-code close to the original language, more readable than assembly."
+    }
+  },
+  {
+    "term": "debugger",
+    "i18n": {
+      "es": "Herramienta que ejecuta un programa paso a paso para ver qué hace por dentro y encontrar errores.",
+      "en": "A tool that runs a program step by step to see what it does inside and find bugs."
+    }
+  },
+  {
+    "term": "depurador",
+    "i18n": {
+      "es": "Herramienta que ejecuta un programa paso a paso para ver qué hace por dentro y encontrar errores.",
+      "en": "A tool that runs a program step by step to see what it does inside and find bugs."
+    }
+  },
+  {
+    "term": "NFAT",
+    "i18n": {
+      "es": "Herramienta de análisis forense de red: reconstruye lo ocurrido a partir del tráfico capturado.",
+      "en": "A network forensic analysis tool that reconstructs what happened from captured traffic."
+    }
+  },
+  {
+    "term": "PE",
+    "i18n": {
+      "es": "Formato de los ejecutables de Windows (.exe, .dll).",
+      "en": "The format of Windows executables (.exe, .dll)."
+    }
+  },
+  {
+    "term": "packer",
+    "i18n": {
+      "es": "Programa que comprime o cifra un ejecutable para dificultar su análisis; el malware lo usa para esconderse.",
+      "en": "A program that compresses or encrypts an executable to hinder analysis; malware uses it to hide."
+    }
+  },
+  {
+    "term": "unpacking",
+    "i18n": {
+      "es": "Revertir el empaquetado de un ejecutable para poder analizar su código real.",
+      "en": "Reversing an executable's packing in order to analyse its real code."
+    }
+  },
+  {
+    "term": "ofuscación",
+    "i18n": {
+      "es": "Transformar código o datos para que sigan funcionando pero sean difíciles de leer o analizar.",
+      "en": "Transforming code or data so it still works but is hard to read or analyse."
+    }
+  },
+  {
+    "term": "obfuscation",
+    "i18n": {
+      "es": "Transformar código o datos para que sigan funcionando pero sean difíciles de leer o analizar.",
+      "en": "Transforming code or data so it still works but is hard to read or analyse."
+    }
+  },
+  {
+    "term": "entropía",
+    "i18n": {
+      "es": "Medida de lo 'desordenados' que están unos datos; una entropía alta suele indicar cifrado o compresión.",
+      "en": "A measure of how 'random' data is; high entropy often indicates encryption or compression."
+    }
+  },
+  {
+    "term": "entropy",
+    "i18n": {
+      "es": "Medida de lo 'desordenados' que están unos datos; una entropía alta suele indicar cifrado o compresión.",
+      "en": "A measure of how 'random' data is; high entropy often indicates encryption or compression."
+    }
+  },
+  {
+    "term": "YARA",
+    "i18n": {
+      "es": "Lenguaje de reglas para identificar y clasificar malware por patrones en los ficheros.",
+      "en": "A rule language to identify and classify malware by patterns in files."
+    }
+  },
+  {
+    "term": "OSINT",
+    "i18n": {
+      "es": "Inteligencia de fuentes abiertas: investigar usando solo información pública (webs, redes sociales, registros...).",
+      "en": "Open-source intelligence: investigating using only public information (websites, social media, records...)."
+    }
+  },
+  {
+    "term": "framework",
+    "i18n": {
+      "es": "Estructura o conjunto de herramientas que sirve de base para construir o automatizar un trabajo.",
+      "en": "A structure or set of tools that serves as a base to build or automate a job."
+    }
+  },
+  {
+    "term": "huella",
+    "i18n": {
+      "es": "El rastro de información que una persona u organización deja expuesto en internet.",
+      "en": "The trail of information a person or organisation leaves exposed on the internet."
+    }
+  },
+  {
+    "term": "footprint",
+    "i18n": {
+      "es": "El rastro de información que una persona u organización deja expuesto en internet.",
+      "en": "The trail of information a person or organisation leaves exposed on the internet."
+    }
+  },
+  {
+    "term": "metadata",
+    "i18n": {
+      "es": "Datos sobre otros datos: información oculta en un fichero (autor, fecha, ubicación, software...).",
+      "en": "Data about data: hidden information in a file (author, date, location, software...)."
+    }
+  },
+  {
+    "term": "metadatos",
+    "i18n": {
+      "es": "Datos sobre otros datos: información oculta en un fichero (autor, fecha, ubicación, software...).",
+      "en": "Data about data: hidden information in a file (author, date, location, software...)."
+    }
+  },
+  {
+    "term": "transform",
+    "i18n": {
+      "es": "En Maltego, acción que consulta una fuente y expande el grafo con nuevas entidades relacionadas.",
+      "en": "In Maltego, an action that queries a source and expands the graph with new related entities."
+    }
+  },
+  {
+    "term": "certificate transparency",
+    "i18n": {
+      "es": "Registros públicos donde quedan apuntados todos los certificados TLS emitidos; útiles para descubrir dominios.",
+      "en": "Public logs where every issued TLS certificate is recorded, useful to discover domains."
+    }
+  },
+  {
+    "term": "Tor",
+    "i18n": {
+      "es": "Red que anonimiza tu navegación haciendo pasar el tráfico por varios nodos cifrados.",
+      "en": "A network that anonymises your browsing by routing traffic through several encrypted relays."
+    }
+  },
+  {
+    "term": "VPN",
+    "i18n": {
+      "es": "Túnel cifrado que protege tu tráfico y oculta tu IP real al salir a internet.",
+      "en": "An encrypted tunnel that protects your traffic and hides your real IP when going online."
+    }
+  },
+  {
+    "term": "anonimato",
+    "i18n": {
+      "es": "Navegar o actuar en internet sin que la actividad pueda vincularse con tu identidad real.",
+      "en": "Browsing or acting online without the activity being linkable to your real identity."
+    }
+  },
+  {
+    "term": "anonymity",
+    "i18n": {
+      "es": "Navegar o actuar en internet sin que la actividad pueda vincularse con tu identidad real.",
+      "en": "Browsing or acting online without the activity being linkable to your real identity."
+    }
+  },
+  {
+    "term": "cifrado",
+    "i18n": {
+      "es": "Transformar datos con una clave para que solo quien tenga la clave pueda leerlos.",
+      "en": "Transforming data with a key so that only someone with the key can read it."
+    }
+  },
+  {
+    "term": "encryption",
+    "i18n": {
+      "es": "Transformar datos con una clave para que solo quien tenga la clave pueda leerlos.",
+      "en": "Transforming data with a key so that only someone with the key can read it."
+    }
+  },
+  {
+    "term": "OpenPGP",
+    "i18n": {
+      "es": "Estándar abierto para cifrar y firmar datos y correo con criptografía de clave pública.",
+      "en": "An open standard to encrypt and sign data and email with public-key cryptography."
+    }
+  },
+  {
+    "term": "clave pública",
+    "i18n": {
+      "es": "Sistema con dos claves: una pública (que compartes, para cifrar o verificar) y una privada (secreta, para descifrar o firmar).",
+      "en": "A system with two keys: a public one (shared, to encrypt or verify) and a private one (secret, to decrypt or sign)."
+    }
+  },
+  {
+    "term": "public-key",
+    "i18n": {
+      "es": "Sistema con dos claves: una pública (que compartes, para cifrar o verificar) y una privada (secreta, para descifrar o firmar).",
+      "en": "A system with two keys: a public one (shared, to encrypt or verify) and a private one (secret, to decrypt or sign)."
+    }
+  },
+  {
+    "term": "vault",
+    "i18n": {
+      "es": "Contenedor cifrado donde se guardan ficheros o secretos, protegidos por una contraseña o clave.",
+      "en": "An encrypted container where files or secrets are stored, protected by a password or key."
+    }
   }
 ]
