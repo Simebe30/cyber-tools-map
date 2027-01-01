@@ -252,6 +252,9 @@
     "map": "Map",
     "hint": "Click a category to see its subcategories and tools.",
     "categories": "categories",
-    "toggle": "View"
+    "toggle": "View",
+    "back": "Back",
+    "backMap": "Back to the map",
+    "noResults": "No tool matches the filters."
   }
 }

@@ -398,3 +398,13 @@ a { color: var(--link); }
   #tree { display: block !important; }
   .view-toggle { display: none; }
 }
+
+/* ---- Map drill-down: back button, breadcrumb, node count ---- */
+.map-back {
+  display: inline-flex; align-items: center; gap: 6px; margin-bottom: var(--space-3);
+  background: transparent; border: 1px solid var(--border); border-radius: 8px;
+  padding: 6px 12px; color: var(--text-muted); font: inherit; font-size: 13px; cursor: pointer;
+}
+.map-back:hover { border-color: var(--text-muted); color: var(--text); }
+.map-crumb { margin: 0 0 var(--space-4); color: var(--text-muted); font-size: 12.5px; }
+.map-node__count { fill: var(--text-muted); font-size: 12px; }
