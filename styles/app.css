@@ -149,6 +149,10 @@ a { color: var(--link); }
   font-size: 12px; font-weight: 600; color: var(--text-muted);
   text-transform: uppercase; letter-spacing: 0.06em;
 }
+.callout--free { border-color: color-mix(in srgb, #2BBE8E 45%, var(--border-soft)); }
+.callout--free .callout__label { color: #2BBE8E; }
+.callout--security { border-color: color-mix(in srgb, #E0952B 55%, var(--border-soft)); background: color-mix(in srgb, #E0952B 7%, var(--bg)); }
+.callout--security .callout__label { color: #C27A12; }
 .meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); font-size: 13px; }
 .meta dt { color: var(--text-muted); }
 .meta dd { margin: var(--space-1) 0 0; }

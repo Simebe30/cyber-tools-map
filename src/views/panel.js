@@ -64,11 +64,27 @@ export function renderPanel(store, data) {
       <p style="margin:var(--space-2) 0 0">${annotate(data.glossary, text.legitimateUse, locale)}</p>
     </div>
 
+    <!-- Free-version block: for paid / freemium tools that offer a free tier -->
+    ${text.freeVersion
+      ? `<div class="callout callout--free">
+           <span class="callout__label">${t(locale, "app.freeVersionTitle")}</span>
+           <p style="margin:var(--space-2) 0 0">${annotate(data.glossary, text.freeVersion, locale)}</p>
+         </div>`
+      : ""}
+
     <!-- Price block only exists for freemium / paid tools -->
     ${text.price
       ? `<div class="callout">
            <span class="callout__label">${t(locale, "app.pricingTitle")}</span>
            <p style="margin:var(--space-2) 0 0">${annotate(data.glossary, text.price, locale)}</p>
+         </div>`
+      : ""}
+
+    <!-- Security notice: only for tools with a current advisory worth flagging -->
+    ${text.security
+      ? `<div class="callout callout--security" role="note">
+           <span class="callout__label">${t(locale, "app.securityTitle")}</span>
+           <p style="margin:var(--space-2) 0 0">${annotate(data.glossary, text.security, locale)}</p>
          </div>`
       : ""}
 

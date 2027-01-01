@@ -77,12 +77,14 @@
       "es": {
         "summary": "Es un buscador de dispositivos conectados a internet: servidores, cámaras, routers o sistemas industriales. Rastrea direcciones IP, apunta qué puertos tienen abiertos y qué programa responde en cada uno, y te deja buscar por esos criterios; por ejemplo, todas las cámaras de un modelo concreto expuestas en un país.",
         "legitimateUse": "Comprobar qué servicios de tu propia empresa están expuestos a internet y que un atacante podría aprovechar.",
-        "price": "Hay cuenta gratuita con resultados limitados; las funciones avanzadas requieren pago (consultar precios en shodan.io, hay descuento académico)."
+        "price": "Hay cuenta gratuita con resultados limitados; las funciones avanzadas requieren pago (consultar precios en shodan.io, hay descuento académico).",
+        "freeVersion": "Cuenta gratuita con búsquedas y resultados limitados; más resultados, filtros y exportación requieren membresía de pago."
       },
       "en": {
         "summary": "A search engine for internet-connected devices: servers, cameras, routers or industrial systems. It scans IP addresses, notes which ports are open and what software answers on each, and lets you search by those criteria; for example, every camera of a given model exposed in a country.",
         "legitimateUse": "Check which of your own company's services are exposed to the internet and could be abused by an attacker.",
-        "price": "There is a free account with limited results; advanced features require payment (check prices at shodan.io; an academic discount is available)."
+        "price": "There is a free account with limited results; advanced features require payment (check prices at shodan.io; an academic discount is available).",
+        "freeVersion": "Free account with limited searches and results; more results, filters and export require a paid membership."
       }
     }
   },
@@ -860,12 +862,14 @@
       "es": {
         "summary": "Es un buscador de 'cubos' (buckets) de almacenamiento en la nube que han quedado abiertos al público por error, sobre todo de Amazon S3. Mantiene una base de datos ya rastreada, así que buscas por palabra clave o tipo de archivo y te muestra al instante los archivos expuestos que nadie protege. Pone en evidencia un fallo de configuración muy común.",
         "legitimateUse": "Buscar el nombre o las palabras clave de tu propia organización para comprobar que no tienes ningún bucket de S3 abierto filtrando archivos.",
-        "price": "Búsqueda básica de archivos gratis; buscar por bucket requiere cuenta gratuita (con email) y el acceso completo es de pago (consultar precios en la web oficial, nov 2026)."
+        "price": "Búsqueda básica de archivos gratis; buscar por bucket requiere cuenta gratuita (con email) y el acceso completo es de pago (consultar precios en la web oficial, nov 2026).",
+        "freeVersion": "Nivel gratuito con búsqueda limitada de ficheros y buckets públicos; más resultados y funciones con plan de pago."
       },
       "en": {
         "summary": "A search engine for cloud storage 'buckets' that have been left open to the public by mistake, mostly on Amazon S3. It keeps a pre-crawled database, so you search by keyword or file type and it instantly shows the exposed files nobody is protecting. It highlights a very common misconfiguration.",
         "legitimateUse": "Search your own organization's name or keywords to confirm you have no open S3 bucket leaking files.",
-        "price": "Basic file search is free; searching by bucket needs a free account (email), and full access is paid (check prices on the official site, Nov 2026)."
+        "price": "Basic file search is free; searching by bucket needs a free account (email), and full access is paid (check prices on the official site, Nov 2026).",
+        "freeVersion": "Free tier with limited search of public files and buckets; more results and features with a paid plan."
       }
     }
   },
@@ -903,12 +907,14 @@
       "es": {
         "summary": "Es la herramienta de referencia para probar la seguridad de una web. Se coloca entre tu navegador y el servidor como proxy, así que puedes ver, parar y modificar cada petición HTTP antes de que llegue. Alrededor de esa idea añade un repetidor de peticiones, un fuzzer y, en la versión de pago, un escáner automático de vulnerabilidades.",
         "legitimateUse": "Interceptar las peticiones de una web propia o de un laboratorio autorizado para ver cómo maneja los datos y encontrar fallos antes que un atacante.",
-        "price": "Community gratis (proxy y herramientas manuales, Intruder limitado, sin guardar proyectos); Professional de pago, unos 449–499 USD/usuario/año (consultar precio oficial en portswigger.net, nov 2026); edición Enterprise/DAST aparte."
+        "price": "Community gratis (proxy y herramientas manuales, Intruder limitado, sin guardar proyectos); Professional de pago, unos 449–499 USD/usuario/año (consultar precio oficial en portswigger.net, nov 2026); edición Enterprise/DAST aparte.",
+        "freeVersion": "Community Edition, gratuita: incluye las herramientas manuales (proxy, repeater, intruder limitado), pero sin el escáner automático ni las funciones avanzadas de la edición Professional."
       },
       "en": {
         "summary": "The reference tool for testing a website's security. It sits between your browser and the server as a proxy, so you can see, pause and modify every HTTP request before it is sent. Around that idea it adds a request repeater, a fuzzer and, in the paid version, an automatic vulnerability scanner.",
         "legitimateUse": "Intercept the requests of your own site or an authorized lab to see how it handles data and find flaws before an attacker does.",
-        "price": "Community free (proxy and manual tools, limited Intruder, no saved projects); Professional is paid, around USD 449–499/user/year (check the official price at portswigger.net, Nov 2026); separate Enterprise/DAST edition."
+        "price": "Community free (proxy and manual tools, limited Intruder, no saved projects); Professional is paid, around USD 449–499/user/year (check the official price at portswigger.net, Nov 2026); separate Enterprise/DAST edition.",
+        "freeVersion": "Community Edition, free: includes the manual tools (proxy, repeater, limited intruder) but not the automated scanner or the advanced features of the Professional edition."
       }
     }
   },
@@ -1283,12 +1289,14 @@
       "es": {
         "summary": "Es el escáner de referencia para webs hechas con WordPress. Detecta la versión del núcleo, los plugins y los temas instalados, y los compara con una base de datos de vulnerabilidades conocidas para decirte qué es explotable. También puede enumerar usuarios y probar contraseñas.",
         "legitimateUse": "Revisar tu propio WordPress para encontrar plugins o temas desactualizados con vulnerabilidades conocidas y actualizarlos antes de que los exploten.",
-        "price": "La herramienta de línea de comandos es gratuita; consultar la base de datos de vulnerabilidades necesita un token de API (plan gratuito de 25 peticiones al día, planes de pago para más y licencia comercial para uso comercial — consultar wpscan.com, nov 2026)."
+        "price": "La herramienta de línea de comandos es gratuita; consultar la base de datos de vulnerabilidades necesita un token de API (plan gratuito de 25 peticiones al día, planes de pago para más y licencia comercial para uso comercial — consultar wpscan.com, nov 2026).",
+        "freeVersion": "La herramienta es gratuita y de código abierto; su API de datos de vulnerabilidades ofrece un cupo diario gratuito, con planes de pago para cupos mayores."
       },
       "en": {
         "summary": "The reference scanner for WordPress sites. It detects the core version and the installed plugins and themes, and compares them against a database of known vulnerabilities to tell you what is exploitable. It can also enumerate users and test passwords.",
         "legitimateUse": "Check your own WordPress to find outdated plugins or themes with known vulnerabilities and update them before they are exploited.",
-        "price": "The command-line tool is free; querying the vulnerability database needs an API token (free plan of 25 requests/day, paid plans for more and a commercial license for commercial use — check wpscan.com, Nov 2026)."
+        "price": "The command-line tool is free; querying the vulnerability database needs an API token (free plan of 25 requests/day, paid plans for more and a commercial license for commercial use — check wpscan.com, Nov 2026).",
+        "freeVersion": "The tool is free and open source; its vulnerability-data API offers a free daily quota, with paid plans for higher quotas."
       }
     }
   },
@@ -1369,12 +1377,14 @@
       "es": {
         "summary": "Es un mapa en tiempo casi real de los barcos del mundo. Se apoya en el sistema AIS que los buques emiten para posicionarse y muestra dónde está cada barco, su rumbo, su velocidad y sus datos (nombre, identificadores, tipo). Permite seguir un barco concreto o ver el tráfico de una zona o un puerto.",
         "legitimateUse": "En una investigación OSINT, corroborar dónde estaba un barco en una fecha para verificar o desmentir una afirmación.",
-        "price": "Mapa básico gratuito tras registro; el seguimiento por satélite, el histórico y las funciones avanzadas son de pago (consultar precios en marinetraffic.com, nov 2026)."
+        "price": "Mapa básico gratuito tras registro; el seguimiento por satélite, el histórico y las funciones avanzadas son de pago (consultar precios en marinetraffic.com, nov 2026).",
+        "freeVersion": "Cuenta gratuita con consulta básica de posiciones en el mapa; histórico, más detalle y API con suscripción de pago."
       },
       "en": {
         "summary": "A near-real-time map of the world's ships. It relies on the AIS signals vessels broadcast to position themselves and shows where each ship is, its course, speed and details (name, identifiers, type). You can follow a specific ship or see the traffic in an area or a port.",
         "legitimateUse": "In an OSINT investigation, corroborate where a ship was on a given date to verify or disprove a claim.",
-        "price": "Basic map free after sign-up; satellite tracking, history and advanced features are paid (check pricing at marinetraffic.com, Nov 2026)."
+        "price": "Basic map free after sign-up; satellite tracking, history and advanced features are paid (check pricing at marinetraffic.com, Nov 2026).",
+        "freeVersion": "Free account with basic position lookups on the map; history, more detail and API with a paid subscription."
       }
     }
   },
@@ -1453,12 +1463,14 @@
       "es": {
         "summary": "Es un mapa comunitario de aviones en vuelo que muestra el tráfico aéreo sin filtrar. A diferencia de otros servicios, no oculta aviones militares ni privados, porque se nutre de una red de receptores de aficionados. Permite ver qué aeronave está dónde, su ruta y su altitud en tiempo real.",
         "legitimateUse": "En periodismo o investigación, documentar el movimiento de una aeronave de interés público a partir de datos que otros servicios filtran.",
-        "price": "El mapa en vivo es gratuito; el acceso a datos históricos y a la API, y el uso comercial, son de pago (consultar adsbexchange.com, nov 2026)."
+        "price": "El mapa en vivo es gratuito; el acceso a datos históricos y a la API, y el uso comercial, son de pago (consultar adsbexchange.com, nov 2026).",
+        "freeVersion": "Datos de vuelos consultables gratis en su web; el acceso por API y a granel tiene planes de pago."
       },
       "en": {
         "summary": "A community map of aircraft in flight that shows air traffic unfiltered. Unlike other services, it does not hide military or private aircraft, because it is fed by a network of hobbyist receivers. You can see which aircraft is where, its route and altitude in real time.",
         "legitimateUse": "In journalism or research, document the movement of an aircraft of public interest from data other services filter out.",
-        "price": "The live map is free; access to historical data and the API, and commercial use, are paid (check adsbexchange.com, Nov 2026)."
+        "price": "The live map is free; access to historical data and the API, and commercial use, are paid (check adsbexchange.com, Nov 2026).",
+        "freeVersion": "Flight data viewable for free on their site; API and bulk access have paid plans."
       }
     }
   },
@@ -1780,12 +1792,14 @@
       "es": {
         "summary": "Es una plataforma comercial para recoger, indexar y analizar enormes volúmenes de registros y datos de máquina. Su capa de seguridad (Enterprise Security) es uno de los SIEM de referencia en empresas: busca, correla y alerta sobre eventos para detectar y responder a amenazas. Potente, pero de pago.",
         "legitimateUse": "En una empresa, centralizar y analizar los registros de toda la infraestructura para que el equipo de seguridad detecte y responda a incidentes.",
-        "price": "De pago, por presupuesto según el volumen de datos. Hay una edición gratuita limitada (500 MB/día, sin funciones de seguridad) y una prueba de 60 días; Enterprise Security se cotiza aparte (consultar splunk.com, nov 2026)."
+        "price": "De pago, por presupuesto según el volumen de datos. Hay una edición gratuita limitada (500 MB/día, sin funciones de seguridad) y una prueba de 60 días; Enterprise Security se cotiza aparte (consultar splunk.com, nov 2026).",
+        "freeVersion": "Splunk Free: versión gratuita con un límite diario de datos indexados y sin autenticación de usuarios ni alertas; para más volumen y funciones, las ediciones de pago."
       },
       "en": {
         "summary": "A commercial platform to collect, index and analyze huge volumes of logs and machine data. Its security layer (Enterprise Security) is one of the reference enterprise SIEMs: it searches, correlates and alerts on events to detect and respond to threats. Powerful, but paid.",
         "legitimateUse": "In a company, centralize and analyze logs from the whole infrastructure so the security team can detect and respond to incidents.",
-        "price": "Paid, quote-based by data volume. There is a limited free edition (500 MB/day, no security features) and a 60-day trial; Enterprise Security is quoted separately (check splunk.com, Nov 2026)."
+        "price": "Paid, quote-based by data volume. There is a limited free edition (500 MB/day, no security features) and a 60-day trial; Enterprise Security is quoted separately (check splunk.com, Nov 2026).",
+        "freeVersion": "Splunk Free: a free edition with a daily limit on indexed data and no user authentication or alerting; for more volume and features, the paid editions."
       }
     }
   },
@@ -1823,12 +1837,14 @@
       "es": {
         "summary": "Es la capa de seguridad (SIEM + protección de endpoints) construida sobre el stack de Elastic (Elasticsearch y Kibana). Recoge y busca registros a gran escala y trae un motor de detección con reglas listas para cazar amenazas. Tiene un nivel básico gratuito bastante completo y funciones avanzadas de pago.",
         "legitimateUse": "Montar un SIEM sobre Elastic para centralizar los registros de tu organización y detectar amenazas con las reglas incluidas.",
-        "price": "Nivel Basic gratuito con SIEM y detección; las funciones avanzadas (Gold/Platinum/Enterprise) son de pago (consultar elastic.co, nov 2026). Licencia Elastic License 2.0 / SSPL (y AGPLv3 desde 2024)."
+        "price": "Nivel Basic gratuito con SIEM y detección; las funciones avanzadas (Gold/Platinum/Enterprise) son de pago (consultar elastic.co, nov 2026). Licencia Elastic License 2.0 / SSPL (y AGPLv3 desde 2024).",
+        "freeVersion": "Incluye funciones gratuitas de SIEM y detección (niveles open/basic); las capacidades avanzadas están en las suscripciones de pago."
       },
       "en": {
         "summary": "The security layer (SIEM + endpoint protection) built on the Elastic stack (Elasticsearch and Kibana). It collects and searches logs at scale and ships a detection engine with ready-made rules for threat hunting. It has a fairly complete free Basic tier and paid advanced features.",
         "legitimateUse": "Set up a SIEM on Elastic to centralize your organization's logs and detect threats with the included rules.",
-        "price": "Free Basic tier with SIEM and detection; advanced features (Gold/Platinum/Enterprise) are paid (check elastic.co, Nov 2026). Elastic License 2.0 / SSPL (and AGPLv3 since 2024)."
+        "price": "Free Basic tier with SIEM and detection; advanced features (Gold/Platinum/Enterprise) are paid (check elastic.co, Nov 2026). Elastic License 2.0 / SSPL (and AGPLv3 since 2024).",
+        "freeVersion": "Includes free SIEM and detection features (open/basic tiers); advanced capabilities are in the paid subscriptions."
       }
     }
   },
@@ -2666,12 +2682,14 @@
       "es": {
         "summary": "Sirve para no dar tu correo real al registrarte en sitios web. Crea alias —direcciones que reenvían todo a tu buzón de siempre— y, cuando un alias empieza a recibir spam o se filtra en una brecha, lo desactivas sin tocar tu dirección principal. Puedes responder desde el alias, así que el destinatario nunca ve tu correo real.",
         "legitimateUse": "Usar un alias distinto por servicio para que, si uno aparece en una brecha de datos, sepas qué empresa te filtró y puedas cortarlo sin cambiar de correo.",
-        "price": "Plan gratuito con 10 alias y un buzón; plan Premium de pago con alias ilimitados y dominios propios. Consulta precios en la web oficial (consultado 19-11-2026)."
+        "price": "Plan gratuito con 10 alias y un buzón; plan Premium de pago con alias ilimitados y dominios propios. Consulta precios en la web oficial (consultado 19-11-2026).",
+        "freeVersion": "Plan gratuito con un número limitado de alias de correo; alias ilimitados y dominios propios en el plan de pago."
       },
       "en": {
         "summary": "Keeps you from handing out your real email when signing up for websites. It creates aliases — addresses that forward everything to your usual inbox — and when an alias starts getting spam or shows up in a breach, you disable it without touching your main address. You can reply from the alias, so the recipient never sees your real email.",
         "legitimateUse": "Use a different alias per service so that, if one turns up in a data breach, you know which company leaked it and can cut it off without changing your email.",
-        "price": "Free plan with 10 aliases and one mailbox; paid Premium plan with unlimited aliases and custom domains. Check prices on the official site (checked 2026-11-19)."
+        "price": "Free plan with 10 aliases and one mailbox; paid Premium plan with unlimited aliases and custom domains. Check prices on the official site (checked 2026-11-19).",
+        "freeVersion": "Free plan with a limited number of email aliases; unlimited aliases and custom domains in the paid plan."
       }
     }
   },
@@ -3265,12 +3283,14 @@
       "es": {
         "summary": "Es uno de los escáneres de vulnerabilidades comerciales más extendidos: evalúa equipos y servicios con una enorme biblioteca de comprobaciones (plugins) que se actualiza constantemente, e informa de vulnerabilidades, fallos de configuración y problemas de cumplimiento con su gravedad. Se maneja desde una interfaz web y es habitual verlo como estándar en auditorías profesionales.",
         "legitimateUse": "Auditar tus propios equipos (hasta el límite de la edición gratuita) para detectar vulnerabilidades y malas configuraciones y priorizar su corrección.",
-        "price": "Nessus Essentials es gratis para hasta 16 direcciones IP; Essentials Plus cuesta unos 199 USD/año (uso personal o educativo) y Nessus Professional unos 4.790 USD/año. Precios oficiales en tenable.com, consultado 19-11-2026."
+        "price": "Nessus Essentials es gratis para hasta 16 direcciones IP; Essentials Plus cuesta unos 199 USD/año (uso personal o educativo) y Nessus Professional unos 4.790 USD/año. Precios oficiales en tenable.com, consultado 19-11-2026.",
+        "freeVersion": "Nessus Essentials, gratuita: escaneo de vulnerabilidades para un número reducido de IPs, pensada para uso personal y aprendizaje; las ediciones Professional/Expert son de pago."
       },
       "en": {
         "summary": "One of the most widely used commercial vulnerability scanners: it assesses hosts and services with a huge, constantly updated library of checks (plugins) and reports vulnerabilities, misconfigurations and compliance issues with their severity. It is driven from a web interface and is commonly treated as a standard in professional audits.",
         "legitimateUse": "Audit your own hosts (up to the free edition's limit) to find vulnerabilities and misconfigurations and prioritize fixing them.",
-        "price": "Nessus Essentials is free for up to 16 IP addresses; Essentials Plus is about US$199/year (personal or educational use) and Nessus Professional about US$4,790/year. Official prices at tenable.com, checked 2026-11-19."
+        "price": "Nessus Essentials is free for up to 16 IP addresses; Essentials Plus is about US$199/year (personal or educational use) and Nessus Professional about US$4,790/year. Official prices at tenable.com, checked 2026-11-19.",
+        "freeVersion": "Nessus Essentials, free: vulnerability scanning for a small number of IPs, aimed at personal and learning use; the Professional/Expert editions are paid."
       }
     }
   },
@@ -3870,12 +3890,14 @@
       "es": {
         "summary": "Es una herramienta de adquisición y previsualización de evidencias: crea copias bit a bit (imágenes) de discos, unidades USB o memoria, calculando hashes para demostrar que la copia es idéntica al original y no se ha alterado. También deja previsualizar el contenido y montar imágenes en solo lectura, por lo que suele ser el primer paso de una investigación: capturar la evidencia sin modificarla.",
         "legitimateUse": "Crear una imagen forense de un disco tuyo preservando su integridad con hashes, antes de analizarlo con otra herramienta, para no trabajar nunca sobre el original.",
-        "price": "La versión estándar de FTK Imager es gratuita; existe FTK Imager Pro de pago (suscripción anual ≈499 USD/usuario) con funciones añadidas (móvil, descifrado). Precios oficiales en exterro.com, consultado 19-11-2026."
+        "price": "La versión estándar de FTK Imager es gratuita; existe FTK Imager Pro de pago (suscripción anual ≈499 USD/usuario) con funciones añadidas (móvil, descifrado). Precios oficiales en exterro.com, consultado 19-11-2026.",
+        "freeVersion": "Herramienta gratuita para adquirir y previsualizar imágenes forenses; se integra en el ecosistema comercial FTK, que es de pago."
       },
       "en": {
         "summary": "An evidence acquisition and preview tool: it creates bit-for-bit copies (images) of disks, USB drives or memory, computing hashes to prove the copy is identical to the original and has not been altered. It also previews content and mounts images read-only, so it is usually the first step of an investigation: capturing the evidence without changing it.",
         "legitimateUse": "Create a forensic image of one of your own disks, preserving its integrity with hashes, before analyzing it with another tool, so you never work on the original.",
-        "price": "The standard FTK Imager is free; a paid FTK Imager Pro exists (annual subscription ≈US$499/user) with added features (mobile, decryption). Official prices at exterro.com, checked 2026-11-19."
+        "price": "The standard FTK Imager is free; a paid FTK Imager Pro exists (annual subscription ≈US$499/user) with added features (mobile, decryption). Official prices at exterro.com, checked 2026-11-19.",
+        "freeVersion": "Free tool to acquire and preview forensic images; it integrates into the commercial FTK ecosystem, which is paid."
       }
     }
   },
@@ -3995,12 +4017,14 @@
       "es": {
         "summary": "Es una herramienta de triaje forense que recopila y procesa en minutos los artefactos más relevantes de un sistema Windows: en vez de imaginar el disco entero, apunta a las ubicaciones clave (registro, logs de eventos, MFT, rastros de ejecución…), las copia y las parsea con módulos (muchos basados en las Eric Zimmerman's Tools). Pensada para los primeros minutos de un incidente, cuando la velocidad importa.",
         "legitimateUse": "Recoger rápido los artefactos clave de un equipo tuyo al inicio de un incidente para empezar a investigar sin esperar a una imagen completa del disco.",
-        "price": "Gratuita (edición Solo) para uso personal, educativo, de investigación, gubernamental o interno de una empresa; el uso comercial o en encargos de pago requiere la licencia Enterprise (de pago). La política cambió el 1 de enero de 2026. Detalles oficiales en kroll.com, consultado 19-11-2026."
+        "price": "Gratuita (edición Solo) para uso personal, educativo, de investigación, gubernamental o interno de una empresa; el uso comercial o en encargos de pago requiere la licencia Enterprise (de pago). La política cambió el 1 de enero de 2026. Detalles oficiales en kroll.com, consultado 19-11-2026.",
+        "freeVersion": "Gratuito para uso individual y no comercial; el uso comercial requiere una licencia de pago."
       },
       "en": {
         "summary": "A forensic triage tool that collects and processes a Windows system's most relevant artifacts in minutes: instead of imaging the whole disk, it targets the key locations (registry, event logs, MFT, execution traces…), copies them and parses them with modules (many based on the Eric Zimmerman's Tools). Built for the first minutes of an incident, when speed matters.",
         "legitimateUse": "Quickly collect the key artifacts of one of your own machines at the start of an incident so you can begin investigating without waiting for a full disk image.",
-        "price": "Free (Solo edition) for personal, educational, research, government or internal company use; commercial use or paid engagements require the (paid) Enterprise license. The policy changed on 2026-01-01. Official details at kroll.com, checked 2026-11-19."
+        "price": "Free (Solo edition) for personal, educational, research, government or internal company use; commercial use or paid engagements require the (paid) Enterprise license. The policy changed on 2026-01-01. Official details at kroll.com, checked 2026-11-19.",
+        "freeVersion": "Free for individual, non-commercial use; commercial use requires a paid license."
       }
     }
   },
@@ -4358,12 +4382,14 @@
       "es": {
         "summary": "Es un servicio de Mozilla que vigila si tu correo aparece en filtraciones y te avisa cuando ocurre, usando la base de datos de brechas de Have I Been Pwned. Además hace un escaneo de sitios de 'data brokers' (empresas que recopilan y venden tus datos personales) para mostrarte dónde estás expuesto. Es una forma cómoda de monitorizar tu exposición de forma continua.",
         "legitimateUse": "Monitorizar de forma continua si tus datos personales aparecen en nuevas filtraciones o en sitios que los venden, para ir reduciéndolos.",
-        "price": "El servicio básico (escaneo y aviso de brechas, y un barrido inicial de data brokers) es gratuito; el plan Monitor Plus, de pago (unos 8,99 USD/mes en plan anual, solo EE. UU. por ahora), elimina de forma automática tus datos de más de 190 sitios de data brokers. Precios oficiales en mozilla.org, consultado 19-11-2026."
+        "price": "El servicio básico (escaneo y aviso de brechas, y un barrido inicial de data brokers) es gratuito; el plan Monitor Plus, de pago (unos 8,99 USD/mes en plan anual, solo EE. UU. por ahora), elimina de forma automática tus datos de más de 190 sitios de data brokers. Precios oficiales en mozilla.org, consultado 19-11-2026.",
+        "freeVersion": "Servicio gratuito para comprobar si tu correo aparece en filtraciones conocidas; un plan de pago añade monitorización continua y ayuda para eliminar tus datos."
       },
       "en": {
         "summary": "A Mozilla service that watches whether your email appears in breaches and alerts you when it does, using Have I Been Pwned's breach database. It also scans 'data broker' sites (companies that collect and sell your personal data) to show you where you are exposed. It is a convenient way to monitor your exposure continuously.",
         "legitimateUse": "Continuously monitor whether your personal data shows up in new breaches or on sites that sell it, so you can gradually reduce it.",
-        "price": "The basic service (breach scan and alerts, plus an initial data-broker sweep) is free; the paid Monitor Plus plan (about US$8.99/month on the annual plan, US only for now) automatically removes your data from 190+ data-broker sites. Official prices at mozilla.org, checked 2026-11-19."
+        "price": "The basic service (breach scan and alerts, plus an initial data-broker sweep) is free; the paid Monitor Plus plan (about US$8.99/month on the annual plan, US only for now) automatically removes your data from 190+ data-broker sites. Official prices at mozilla.org, checked 2026-11-19.",
+        "freeVersion": "Free service to check whether your email appears in known breaches; a paid plan adds continuous monitoring and help removing your data."
       }
     }
   },
@@ -4764,12 +4790,14 @@
       "es": {
         "summary": "Es un buscador de inteligencia de vulnerabilidades: agrega en una sola base consultable datos de cientos de fuentes (CVE, avisos de fabricantes, exploits, parches, puntuaciones de riesgo) y permite buscarlos como en un motor web, por producto, versión o CVE. Enlaza cada vulnerabilidad con sus exploits y contexto, útil tanto para priorizar parches como para investigar.",
         "legitimateUse": "Consultar el contexto completo de una vulnerabilidad que te afecta (gravedad, exploits disponibles, parches) para decidir qué corregir primero.",
-        "price": "La consulta en la web y un nivel gratuito de API (100 créditos al mes) son gratis; los planes de pago (Basic/Pro, desde unos 600 USD/mes) amplían el acceso a la API y a colecciones premium. Precios oficiales en vulners.com, consultado 20-11-2026."
+        "price": "La consulta en la web y un nivel gratuito de API (100 créditos al mes) son gratis; los planes de pago (Basic/Pro, desde unos 600 USD/mes) amplían el acceso a la API y a colecciones premium. Precios oficiales en vulners.com, consultado 20-11-2026.",
+        "freeVersion": "Nivel gratuito con acceso y API limitados a su base de vulnerabilidades; cupos y funciones mayores en los planes de pago."
       },
       "en": {
         "summary": "A vulnerability intelligence search engine: it aggregates data from hundreds of sources (CVEs, vendor advisories, exploits, patches, risk scores) into a single queryable database and lets you search it like a web engine, by product, version or CVE. It links each vulnerability to its exploits and context, useful both for prioritizing patches and for research.",
         "legitimateUse": "Look up the full context of a vulnerability affecting you (severity, available exploits, patches) to decide what to fix first.",
-        "price": "Web search and a free API tier (100 credits/month) are free; paid plans (Basic/Pro, from about US$600/month) expand API access and premium collections. Official prices at vulners.com, checked 2026-11-20."
+        "price": "Web search and a free API tier (100 credits/month) are free; paid plans (Basic/Pro, from about US$600/month) expand API access and premium collections. Official prices at vulners.com, checked 2026-11-20.",
+        "freeVersion": "Free tier with limited access and API to its vulnerability database; higher quotas and features in the paid plans."
       }
     }
   },
@@ -6505,12 +6533,14 @@
       "es": {
         "summary": "Es una plataforma online de práctica ofensiva donde resuelves máquinas y retos deliberadamente vulnerables que aloja la propia plataforma. Te conectas a esas máquinas (por VPN o desde una caja de ataque en la nube) y las vas comprometiendo para capturar 'flags', con dificultad creciente y rankings. Cubre pentesting, web, Active Directory, forense y más, y suma itinerarios de aprendizaje y certificaciones propias.",
         "legitimateUse": "Practicar técnicas ofensivas de forma legal solo en los laboratorios que la propia plataforma te autoriza, para formarte y preparar certificaciones sin tocar sistemas de terceros.",
-        "price": "Cuenta gratuita con máquinas y retos limitados; suscripciones de pago (VIP y HTB Academy) para contenido retirado, write-ups y la caja en la nube. Consultado el 01/01/2027 en https://www.hackthebox.com/hacker/pricing"
+        "price": "Cuenta gratuita con máquinas y retos limitados; suscripciones de pago (VIP y HTB Academy) para contenido retirado, write-ups y la caja en la nube. Consultado el 01/01/2027 en https://www.hackthebox.com/hacker/pricing",
+        "freeVersion": "Cuenta gratuita con un número limitado de máquinas y retos activos; VIP y HTB Academy de pago para contenido retirado, write-ups y la caja en la nube."
       },
       "en": {
         "summary": "An online offensive-practice platform where you solve deliberately vulnerable machines and challenges hosted by the platform itself. You connect to those machines (over VPN or from a cloud attack box) and compromise them to capture 'flags', with increasing difficulty and rankings. It covers pentesting, web, Active Directory, forensics and more, and adds its own learning paths and certifications.",
         "legitimateUse": "Legally practise offensive techniques only in the labs the platform authorises, to train and prepare for certifications without touching third-party systems.",
-        "price": "Free account with a limited set of machines and challenges; paid subscriptions (VIP and HTB Academy) for retired content, write-ups and the cloud box. Checked 2027-01-01 at https://www.hackthebox.com/hacker/pricing"
+        "price": "Free account with a limited set of machines and challenges; paid subscriptions (VIP and HTB Academy) for retired content, write-ups and the cloud box. Checked 2027-01-01 at https://www.hackthebox.com/hacker/pricing",
+        "freeVersion": "Free account with a limited set of active machines and challenges; paid VIP and HTB Academy for retired content, write-ups and the cloud box."
       }
     }
   },
@@ -6548,12 +6578,14 @@
       "es": {
         "summary": "Es una plataforma online para aprender ciberseguridad con ejercicios guiados directamente en el navegador. Organiza el contenido en 'rooms' (salas) temáticas e itinerarios por rol (SOC, pentester junior, red team…), e incluye una máquina de ataque en la nube para que no tengas que montar nada. Está muy orientada a empezar desde cero y avanzar paso a paso.",
         "legitimateUse": "Aprender y practicar de forma legal en las salas y laboratorios que la plataforma te proporciona; ideal para construir una base sólida antes de pasar a entornos más abiertos.",
-        "price": "Plan gratuito (cientos de salas y 1 h/día de máquina de ataque, sin tarjeta ni caducidad); planes de pago Premium y MAX para itinerarios completos y contenido avanzado. Consultado el 01/01/2027 en https://tryhackme.com/pricing"
+        "price": "Plan gratuito (cientos de salas y 1 h/día de máquina de ataque, sin tarjeta ni caducidad); planes de pago Premium y MAX para itinerarios completos y contenido avanzado. Consultado el 01/01/2027 en https://tryhackme.com/pricing",
+        "freeVersion": "Plan gratuito con cientos de salas y 1 h/día de máquina de ataque, sin tarjeta ni caducidad; Premium y MAX de pago para itinerarios completos y contenido avanzado."
       },
       "en": {
         "summary": "An online platform to learn cybersecurity through guided exercises right in the browser. It organises content into themed 'rooms' and role-based learning paths (SOC, junior pentester, red team…), and includes a cloud attack machine so you don't have to set anything up. It is strongly geared to starting from scratch and progressing step by step.",
         "legitimateUse": "Legally learn and practise in the rooms and labs the platform provides; ideal for building a solid base before moving to more open environments.",
-        "price": "Free plan (hundreds of rooms and 1 hr/day of attack machine, no card, no expiry); paid Premium and MAX plans for full learning paths and advanced content. Checked 2027-01-01 at https://tryhackme.com/pricing"
+        "price": "Free plan (hundreds of rooms and 1 hr/day of attack machine, no card, no expiry); paid Premium and MAX plans for full learning paths and advanced content. Checked 2027-01-01 at https://tryhackme.com/pricing",
+        "freeVersion": "Free plan with hundreds of rooms and 1 hr/day of attack machine, no card and no expiry; paid Premium and MAX for full learning paths and advanced content."
       }
     }
   },
@@ -6712,12 +6744,1770 @@
       "es": {
         "summary": "Es una plataforma online con cientos de retos de ciberseguridad de todos los niveles, mantenida por una asociación sin ánimo de lucro. Cubre web, criptografía, forense, redes, esteganografía y más, con entornos virtuales donde practicar y una comunidad que comparte soluciones. Es de las bibliotecas de retos más grandes y variadas.",
         "legitimateUse": "Resolver de forma legal los retos y entornos que la propia plataforma ofrece para aprender, cubriendo muchas áreas de la ciberseguridad.",
-        "price": "Acceso gratuito a la mayoría de retos; suscripción Premium (y Root-Me PRO para organizaciones) para contenido y entornos adicionales. Consultado el 01/01/2027 en https://www.root-me.org"
+        "price": "Acceso gratuito a la mayoría de retos; suscripción Premium (y Root-Me PRO para organizaciones) para contenido y entornos adicionales. Consultado el 01/01/2027 en https://www.root-me.org",
+        "freeVersion": "Acceso gratuito a la mayoría de retos; suscripción Premium (y Root-Me PRO para organizaciones) de pago para contenido y entornos adicionales."
       },
       "en": {
         "summary": "An online platform with hundreds of cybersecurity challenges of all levels, maintained by a non-profit association. It covers web, cryptography, forensics, networking, steganography and more, with virtual environments to practise in and a community that shares solutions. It is one of the largest and most varied challenge libraries.",
         "legitimateUse": "Legally solve the challenges and environments the platform itself offers for learning, covering many areas of cybersecurity.",
-        "price": "Free access to most challenges; Premium subscription (and Root-Me PRO for organisations) for extra content and environments. Checked 2027-01-01 at https://www.root-me.org"
+        "price": "Free access to most challenges; Premium subscription (and Root-Me PRO for organisations) for extra content and environments. Checked 2027-01-01 at https://www.root-me.org",
+        "freeVersion": "Free access to most challenges; paid Premium subscription (and Root-Me PRO for organisations) for extra content and environments."
+      }
+    }
+  },
+  {
+    "id": "netexec",
+    "category": "scanning",
+    "subcategory": "service-enum",
+    "name": "NetExec (nxc)",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/Pennyw0rth/NetExec",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "enum4linux-ng",
+      "smbmap",
+      "impacket"
+    ],
+    "tags": [
+      "ad",
+      "smb",
+      "ldap",
+      "lateral-movement",
+      "enumeration"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es la herramienta de referencia para evaluar redes Windows y Active Directory a gran escala, sucesora de CrackMapExec. Desde una sola línea de comandos pruebas credenciales y ejecutas acciones sobre muchos equipos a la vez usando protocolos como SMB, LDAP, WinRM, MSSQL o SSH, y trae módulos para enumerar, volcar credenciales o detectar configuraciones peligrosas.",
+        "legitimateUse": "Auditar con permiso la exposición de tu propia red Windows/AD: comprobar credenciales reutilizadas, recursos compartidos abiertos y configuraciones débiles para corregirlas."
+      },
+      "en": {
+        "summary": "The reference tool for assessing Windows and Active Directory networks at scale, the successor to CrackMapExec. From a single command line you test credentials and run actions across many hosts at once over protocols like SMB, LDAP, WinRM, MSSQL or SSH, with modules to enumerate, dump credentials or spot dangerous misconfigurations.",
+        "legitimateUse": "Audit your own Windows/AD network's exposure with permission: check reused credentials, open shares and weak settings so you can fix them."
+      }
+    }
+  },
+  {
+    "id": "certipy",
+    "category": "active-directory",
+    "subcategory": "ad-enum",
+    "name": "Certipy",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/ly4k/Certipy",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "bloodhound-ce",
+      "rubeus"
+    ],
+    "tags": [
+      "ad",
+      "adcs",
+      "pki",
+      "privilege-escalation",
+      "esc"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es el kit de referencia para enumerar y abusar de los Servicios de Certificados de Active Directory (AD CS), una de las vías de escalada de privilegios más explotadas hoy en Windows. Localiza plantillas y autoridades de certificación mal configuradas (las familias de fallos ESC) y permite solicitar, falsificar o reutilizar certificados para autenticarse como otros usuarios.",
+        "legitimateUse": "Auditar tu propia infraestructura de AD CS para encontrar plantillas y permisos mal configurados y corregirlos antes de que alguien los aproveche."
+      },
+      "en": {
+        "summary": "The reference toolkit to enumerate and abuse Active Directory Certificate Services (AD CS), one of the most exploited privilege-escalation paths in modern Windows. It finds misconfigured templates and certificate authorities (the ESC families of flaws) and lets you request, forge or reuse certificates to authenticate as other users.",
+        "legitimateUse": "Audit your own AD CS infrastructure to find misconfigured templates and permissions and fix them before someone abuses them."
+      }
+    }
+  },
+  {
+    "id": "powerview",
+    "category": "active-directory",
+    "subcategory": "ad-enum",
+    "name": "PowerView",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/PowerShellMafia/PowerSploit",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "bloodhound-ce",
+      "sharphound"
+    ],
+    "tags": [
+      "ad",
+      "powershell",
+      "recon",
+      "enumeration"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un módulo de PowerShell clásico para reconocimiento de Active Directory: sin instalar nada extra, consulta usuarios, grupos, equipos, relaciones de confianza, permisos (ACLs) y sesiones del dominio para dibujar su estructura y encontrar rutas de ataque. Forma parte del conjunto PowerSploit.",
+        "legitimateUse": "Mapear con permiso tu propio dominio para entender su estructura y detectar permisos excesivos o relaciones peligrosas que conviene endurecer."
+      },
+      "en": {
+        "summary": "A classic PowerShell module for Active Directory reconnaissance: with nothing extra to install, it queries users, groups, computers, trusts, permissions (ACLs) and sessions to map the domain and find attack paths. It is part of the PowerSploit suite.",
+        "legitimateUse": "Map your own domain with permission to understand its structure and spot excessive permissions or risky relationships worth hardening."
+      }
+    }
+  },
+  {
+    "id": "proxychains-ng",
+    "category": "post-exploitation",
+    "subcategory": "pivoting",
+    "name": "proxychains-ng",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/rofl0r/proxychains-ng",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "chisel",
+      "ligolo-ng",
+      "sshuttle"
+    ],
+    "tags": [
+      "pivoting",
+      "proxy",
+      "socks",
+      "tunneling"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una utilidad que fuerza a que las conexiones de cualquier programa pasen por uno o varios proxies (SOCKS/HTTP) encadenados. En post-explotación se usa para que tus herramientas salgan a través de un equipo ya comprometido y así alcanzar redes internas que de otro modo no serían accesibles.",
+        "legitimateUse": "Encaminar tus herramientas de auditoría a través de un punto de pivote autorizado para alcanzar segmentos internos durante una prueba con permiso."
+      },
+      "en": {
+        "summary": "A utility that forces any program's connections through one or more chained proxies (SOCKS/HTTP). In post-exploitation it is used to route your tools through an already-compromised host to reach internal networks that would otherwise be unreachable.",
+        "legitimateUse": "Route your assessment tools through an authorised pivot point to reach internal segments during an engagement you have permission for."
+      }
+    }
+  },
+  {
+    "id": "hcxdumptool",
+    "category": "wireless",
+    "subcategory": "wifi",
+    "name": "hcxdumptool",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/ZerBea/hcxdumptool",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "aircrack-ng",
+      "hashcat"
+    ],
+    "tags": [
+      "wifi",
+      "wpa",
+      "pmkid",
+      "capture"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta para capturar material de autenticación de redes Wi-Fi (WPA/WPA2), en especial el PMKID, que permite intentar recuperar la contraseña sin necesidad de que haya un cliente conectado a la red. Trabaja con la tarjeta en modo monitor y suele combinarse con las hcxtools para preparar el material para el crackeo.",
+        "legitimateUse": "Comprobar la robustez de la contraseña de tu propia red Wi-Fi capturando su material de autenticación y sometiéndolo a un crackeo offline controlado."
+      },
+      "en": {
+        "summary": "A tool to capture Wi-Fi (WPA/WPA2) authentication material, especially the PMKID, which allows attempting to recover the password without any client being connected to the network. It works with the card in monitor mode and is usually combined with hcxtools to prepare the material for cracking.",
+        "legitimateUse": "Test how strong your own Wi-Fi password is by capturing its authentication material and running a controlled offline crack."
+      }
+    }
+  },
+  {
+    "id": "cobalt-strike",
+    "category": "exploitation",
+    "subcategory": "frameworks",
+    "name": "Cobalt Strike",
+    "license": "paid",
+    "github": false,
+    "appliesTo": [
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.cobaltstrike.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "metasploit",
+      "sliver",
+      "mythic"
+    ],
+    "tags": [
+      "c2",
+      "red-team",
+      "adversary-simulation",
+      "post-exploitation"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es la plataforma comercial de command and control (C2) de referencia para ejercicios de red team y simulación de adversarios. Su agente 'Beacon' se despliega en los equipos comprometidos y permite controlarlos, moverse por la red y ejecutar acciones de post-explotación imitando las tácticas de atacantes reales. Su venta está restringida a compradores verificados.",
+        "legitimateUse": "Simular de forma controlada y con autorización las tácticas de un atacante avanzado para medir y mejorar la capacidad de detección y respuesta de tu organización.",
+        "price": "De pago: licencia por usuario y año (alrededor de 3.540 USD en bundle con Core Impact y unos 5.900 USD por separado; precio final bajo consulta). La venta se limita a compradores verificados. Consultado el 01/01/2027 en cobaltstrike.com."
+      },
+      "en": {
+        "summary": "The reference commercial command-and-control (C2) platform for red-team exercises and adversary simulation. Its 'Beacon' agent is deployed on compromised hosts and lets you control them, move through the network and run post-exploitation actions, imitating real attacker tradecraft. Sales are restricted to vetted buyers.",
+        "legitimateUse": "Safely and with authorisation simulate an advanced attacker's tradecraft to measure and improve your organisation's detection and response.",
+        "price": "Paid: per-user annual license (around 3,540 USD when bundled with Core Impact and about 5,900 USD standalone; final price on request). Sales are limited to vetted buyers. Checked 2027-01-01 at cobaltstrike.com."
+      }
+    }
+  },
+  {
+    "id": "mythic",
+    "category": "exploitation",
+    "subcategory": "frameworks",
+    "name": "Mythic",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/its-a-feature/Mythic",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "metasploit",
+      "sliver",
+      "cobalt-strike"
+    ],
+    "tags": [
+      "c2",
+      "red-team",
+      "open-source",
+      "post-exploitation"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un framework de command and control (C2) de código abierto y modular, pensado para ejercicios de red team. Se gestiona desde una interfaz web y separa el servidor de los 'agentes', de modo que puedes elegir o desarrollar distintos agentes y canales de comunicación según el escenario. Es una alternativa abierta a las plataformas comerciales.",
+        "legitimateUse": "Montar un laboratorio o ejercicio autorizado de red team para simular el control remoto de equipos y evaluar la detección, sin tocar sistemas de terceros."
+      },
+      "en": {
+        "summary": "An open-source, modular command-and-control (C2) framework for red-team exercises. It is managed from a web interface and separates the server from the 'agents', so you can pick or develop different agents and communication channels per scenario. It is an open alternative to commercial platforms.",
+        "legitimateUse": "Set up an authorised red-team lab or exercise to simulate remote control of hosts and evaluate detection, without touching third-party systems."
+      }
+    }
+  },
+  {
+    "id": "social-engineer-toolkit",
+    "category": "social-engineering",
+    "subcategory": "awareness",
+    "name": "SET (Social-Engineer Toolkit)",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/trustedsec/social-engineer-toolkit",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "gophish",
+      "king-phisher"
+    ],
+    "tags": [
+      "social-engineering",
+      "phishing",
+      "awareness",
+      "training"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un conjunto de herramientas clásico, orientado a automatizar ataques de ingeniería social con fines de concienciación y pruebas. Permite montar escenarios como páginas de acceso clonadas o campañas de correo para demostrar, en un entorno controlado, cómo se engaña a las personas y por qué la formación es clave.",
+        "legitimateUse": "Preparar, con permiso, simulaciones de ingeniería social para tu propia organización y así medir y formar a tu gente frente a este tipo de engaños."
+      },
+      "en": {
+        "summary": "A classic toolkit focused on automating social-engineering attacks for awareness and testing. It lets you build scenarios such as cloned login pages or email campaigns to show, in a controlled setting, how people are tricked and why training matters.",
+        "legitimateUse": "Prepare authorised social-engineering simulations for your own organisation, to measure and train your people against these tricks."
+      }
+    }
+  },
+  {
+    "id": "modlishka",
+    "category": "social-engineering",
+    "subcategory": "mfa-phishing",
+    "name": "Modlishka",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/drk1wi/Modlishka",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "evilginx"
+    ],
+    "tags": [
+      "phishing",
+      "aitm",
+      "mfa",
+      "reverse-proxy"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un proxy inverso para ataques de phishing de tipo 'adversary-in-the-middle' (AiTM): se coloca entre la víctima y el sitio real, de modo que la persona se autentica de verdad —pasando incluso el segundo factor— mientras la herramienta captura la sesión ya validada. Está en la línea de Evilginx y se usa para demostrar los límites de ciertos MFA.",
+        "legitimateUse": "Demostrar en ejercicios autorizados por qué algunos segundos factores no bastan, para justificar migrar a MFA resistente a phishing, sin atacar a usuarios reales sin permiso."
+      },
+      "en": {
+        "summary": "A reverse proxy for 'adversary-in-the-middle' (AiTM) phishing: it sits between the victim and the real site, so the person authenticates for real —passing even the second factor— while the tool captures the already-validated session. It is in the same vein as Evilginx and is used to show the limits of certain MFA.",
+        "legitimateUse": "Show, in authorised exercises, why some second factors are not enough, to justify moving to phishing-resistant MFA, without attacking real users without permission."
+      }
+    }
+  },
+  {
+    "id": "wafw00f",
+    "category": "web",
+    "subcategory": "web-scanners",
+    "name": "wafw00f",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/EnableSecurity/wafw00f",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "whatweb",
+      "nikto"
+    ],
+    "tags": [
+      "web",
+      "waf",
+      "fingerprinting",
+      "recon"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una utilidad que identifica si un sitio web está protegido por un firewall de aplicaciones web (WAF) y, si lo detecta, de qué producto se trata. Envía peticiones preparadas y analiza las respuestas para deducir la presencia y el tipo de WAF, un paso útil al inicio de una auditoría web.",
+        "legitimateUse": "Comprobar, en una auditoría con permiso de tu propia web, si hay un WAF delante y de qué tipo, para ajustar las pruebas posteriores."
+      },
+      "en": {
+        "summary": "A utility that identifies whether a website is protected by a web application firewall (WAF) and, if so, which product. It sends crafted requests and analyses the responses to infer the presence and type of WAF, a useful step at the start of a web assessment.",
+        "legitimateUse": "Check, in an authorised assessment of your own site, whether a WAF is in front and of what type, to tune your later tests."
+      }
+    }
+  },
+  {
+    "id": "graylog",
+    "category": "defense",
+    "subcategory": "siem",
+    "name": "Graylog",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.graylog.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "wazuh",
+      "elastic-security"
+    ],
+    "tags": [
+      "siem",
+      "logs",
+      "detection",
+      "open-source"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma de código abierto para centralizar, buscar y alertar sobre logs de toda tu infraestructura. Recoge los registros de servidores, aplicaciones y dispositivos, los normaliza y te deja construir búsquedas, paneles y reglas de alerta, funcionando como un SIEM ligero y accesible.",
+        "legitimateUse": "Centralizar los logs de tu propia organización para detectar antes incidentes y tener trazabilidad de lo que ocurre en tus sistemas."
+      },
+      "en": {
+        "summary": "An open-source platform to centralise, search and alert on logs from your whole infrastructure. It collects records from servers, applications and devices, normalises them and lets you build searches, dashboards and alert rules, working as a lightweight, accessible SIEM.",
+        "legitimateUse": "Centralise your own organisation's logs to detect incidents sooner and keep traceability of what happens in your systems."
+      }
+    }
+  },
+  {
+    "id": "microsoft-sentinel",
+    "category": "defense",
+    "subcategory": "siem",
+    "name": "Microsoft Sentinel",
+    "license": "paid",
+    "github": false,
+    "appliesTo": [
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://azure.microsoft.com/products/microsoft-sentinel",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "splunk",
+      "elastic-security"
+    ],
+    "tags": [
+      "siem",
+      "soar",
+      "cloud",
+      "detection"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es el SIEM y SOAR en la nube de Microsoft (sobre Azure). Ingiere registros de tus sistemas y servicios cloud, aplica analítica y reglas para detectar amenazas y permite automatizar la respuesta. Es una referencia en entornos empresariales, especialmente si ya usas el ecosistema Microsoft.",
+        "legitimateUse": "Vigilar de forma centralizada la seguridad de tu organización en la nube, detectando y respondiendo a amenazas sobre tus propios datos y sistemas.",
+        "price": "De pago, modelo por consumo (según volumen de datos ingeridos/analizados, con niveles y compromisos); parte de los datos de ciertas fuentes pueden estar exentos. Consultado el 01/01/2027 en azure.microsoft.com/products/microsoft-sentinel."
+      },
+      "en": {
+        "summary": "Microsoft's cloud-native SIEM and SOAR (on Azure). It ingests logs from your systems and cloud services, applies analytics and rules to detect threats, and lets you automate response. It is a reference in enterprise environments, especially if you already use the Microsoft ecosystem.",
+        "legitimateUse": "Centrally monitor your organisation's security in the cloud, detecting and responding to threats across your own data and systems.",
+        "price": "Paid, consumption-based (by volume of data ingested/analysed, with tiers and commitments); some data from certain sources may be exempt. Checked 2027-01-01 at azure.microsoft.com/products/microsoft-sentinel."
+      }
+    }
+  },
+  {
+    "id": "openscap",
+    "category": "defense",
+    "subcategory": "hardening",
+    "name": "OpenSCAP",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.open-scap.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "lynis"
+    ],
+    "tags": [
+      "hardening",
+      "compliance",
+      "scap",
+      "audit"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un conjunto de herramientas de código abierto para auditar el cumplimiento y el bastionado de sistemas siguiendo el estándar SCAP. Comprueba la configuración de un equipo contra guías y perfiles de seguridad (por ejemplo, de CIS o DISA STIG) y genera informes de qué cumple y qué no, con recomendaciones.",
+        "legitimateUse": "Evaluar tus propios sistemas contra guías de bastionado reconocidas para encontrar configuraciones inseguras y corregirlas de forma trazable."
+      },
+      "en": {
+        "summary": "An open-source toolset to audit system compliance and hardening following the SCAP standard. It checks a system's configuration against security guides and profiles (for example CIS or DISA STIG) and reports what passes and what fails, with recommendations.",
+        "legitimateUse": "Assess your own systems against recognised hardening guides to find insecure settings and fix them in a traceable way."
+      }
+    }
+  },
+  {
+    "id": "cis-cat",
+    "category": "defense",
+    "subcategory": "hardening",
+    "name": "CIS-CAT",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.cisecurity.org/cybersecurity-tools/cis-cat-pro",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "openscap",
+      "lynis"
+    ],
+    "tags": [
+      "hardening",
+      "cis-benchmarks",
+      "compliance",
+      "audit"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es la herramienta de evaluación de los CIS Benchmarks, las guías de bastionado de referencia del Center for Internet Security. Analiza la configuración de un sistema y mide su grado de cumplimiento frente al benchmark correspondiente (sistema operativo, navegador, servidor…), con una puntuación e informe de desviaciones.",
+        "legitimateUse": "Medir cómo de bien está bastionado tu propio equipo o servidor frente a un estándar reconocido (CIS) y priorizar qué endurecer.",
+        "freeVersion": "CIS-CAT Lite, gratuita: evalúa un conjunto reducido de benchmarks; la versión Pro, con todos los benchmarks y automatización, requiere membresía SecureSuite de pago."
+      },
+      "en": {
+        "summary": "The assessment tool for the CIS Benchmarks, the reference hardening guides from the Center for Internet Security. It analyses a system's configuration and measures its compliance against the relevant benchmark (operating system, browser, server…), with a score and a report of deviations.",
+        "legitimateUse": "Measure how well your own machine or server is hardened against a recognised standard (CIS) and prioritise what to harden.",
+        "freeVersion": "CIS-CAT Lite, free: assesses a limited set of benchmarks; the Pro version, with all benchmarks and automation, requires a paid SecureSuite membership."
+      }
+    }
+  },
+  {
+    "id": "kube-bench",
+    "category": "defense",
+    "subcategory": "hardening",
+    "name": "kube-bench",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/aquasecurity/kube-bench",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "openscap",
+      "trivy"
+    ],
+    "tags": [
+      "hardening",
+      "kubernetes",
+      "cis-benchmarks",
+      "containers"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta que comprueba si un clúster de Kubernetes está configurado de forma segura según el CIS Kubernetes Benchmark. Ejecuta los controles del benchmark sobre los nodos y componentes y te dice qué comprobaciones pasan, fallan o requieren revisión manual.",
+        "legitimateUse": "Auditar tu propio clúster de Kubernetes contra las buenas prácticas de seguridad para cerrar configuraciones peligrosas."
+      },
+      "en": {
+        "summary": "A tool that checks whether a Kubernetes cluster is configured securely according to the CIS Kubernetes Benchmark. It runs the benchmark checks on nodes and components and tells you which checks pass, fail or need manual review.",
+        "legitimateUse": "Audit your own Kubernetes cluster against security best practices to close down dangerous configurations."
+      }
+    }
+  },
+  {
+    "id": "hardeningkitty",
+    "category": "defense",
+    "subcategory": "hardening",
+    "name": "HardeningKitty",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/scipag/HardeningKitty",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "cis-cat",
+      "lynis"
+    ],
+    "tags": [
+      "hardening",
+      "windows",
+      "audit",
+      "powershell"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un script de PowerShell para auditar y aplicar el bastionado de sistemas Windows. Compara la configuración actual con listas de ajustes recomendados, genera una puntuación de bastionado y, si lo indicas, puede aplicar los ajustes para reducir la superficie de ataque.",
+        "legitimateUse": "Revisar y endurecer con criterio la configuración de tus propios equipos Windows para reducir su exposición."
+      },
+      "en": {
+        "summary": "A PowerShell script to audit and apply Windows hardening. It compares the current configuration with lists of recommended settings, produces a hardening score and, if you choose, can apply the settings to reduce the attack surface.",
+        "legitimateUse": "Review and deliberately harden your own Windows machines' configuration to reduce their exposure."
+      }
+    }
+  },
+  {
+    "id": "t-pot",
+    "category": "defense",
+    "subcategory": "deception",
+    "name": "T-Pot",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/telekom-security/tpotce",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "canarytokens",
+      "cowrie"
+    ],
+    "tags": [
+      "honeypot",
+      "deception",
+      "threat-intel",
+      "docker"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma todo-en-uno que despliega decenas de honeypots distintos en contenedores, junto con paneles para visualizar los ataques. Expone servicios falsos que atraen a los atacantes y registra con detalle cómo interactúan, dándote inteligencia sobre qué se está intentando contra ti.",
+        "legitimateUse": "Desplegar señuelos en tu propia red para detectar actividad maliciosa temprano y estudiar las técnicas que se usan contra tus sistemas."
+      },
+      "en": {
+        "summary": "An all-in-one platform that deploys dozens of different honeypots in containers, along with dashboards to visualise attacks. It exposes fake services that lure attackers and records in detail how they interact, giving you intelligence on what is being tried against you.",
+        "legitimateUse": "Deploy decoys in your own network to detect malicious activity early and study the techniques used against your systems."
+      }
+    }
+  },
+  {
+    "id": "cowrie",
+    "category": "defense",
+    "subcategory": "deception",
+    "name": "Cowrie",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/cowrie/cowrie",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "t-pot",
+      "canarytokens"
+    ],
+    "tags": [
+      "honeypot",
+      "ssh",
+      "deception",
+      "logging"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un honeypot que simula servicios SSH y Telnet para atraer y observar a los atacantes. Deja que el intruso 'entre' en un sistema falso, registra todos los comandos que ejecuta e incluso guarda los ficheros que intenta descargar, sin riesgo para tus equipos reales.",
+        "legitimateUse": "Montar un señuelo SSH/Telnet en tu red para detectar intentos de acceso y aprender qué hacen los atacantes al creer que han entrado."
+      },
+      "en": {
+        "summary": "A honeypot that emulates SSH and Telnet services to lure and observe attackers. It lets the intruder 'log in' to a fake system, records every command they run and even saves the files they try to download, with no risk to your real machines.",
+        "legitimateUse": "Set up an SSH/Telnet decoy in your network to detect access attempts and learn what attackers do when they think they are in."
+      }
+    }
+  },
+  {
+    "id": "opencanary",
+    "category": "defense",
+    "subcategory": "deception",
+    "name": "OpenCanary",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/thinkst/opencanary",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "canarytokens",
+      "t-pot"
+    ],
+    "tags": [
+      "honeypot",
+      "deception",
+      "alerting"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un honeypot ligero que levanta servicios falsos (SSH, FTP, SMB, bases de datos…) y te avisa en cuanto alguien interactúa con ellos. Como nadie legítimo debería tocar esos servicios señuelo, cualquier contacto es una señal temprana y muy fiable de que hay actividad sospechosa en tu red.",
+        "legitimateUse": "Colocar señuelos discretos en tu propia red que den una alerta fiable y con pocos falsos positivos en cuanto alguien husmea donde no debe."
+      },
+      "en": {
+        "summary": "A lightweight honeypot that stands up fake services (SSH, FTP, SMB, databases…) and alerts you as soon as someone interacts with them. Since no legitimate user should touch those decoy services, any contact is an early, high-confidence sign of suspicious activity in your network.",
+        "legitimateUse": "Place discreet decoys in your own network that give a reliable, low-false-positive alert as soon as someone probes where they shouldn't."
+      }
+    }
+  },
+  {
+    "id": "chainsaw",
+    "category": "forensics",
+    "subcategory": "win-artifacts",
+    "name": "Chainsaw",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/WithSecureLabs/chainsaw",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "hayabusa",
+      "eric-zimmermans-tools"
+    ],
+    "tags": [
+      "forensics",
+      "windows",
+      "event-logs",
+      "sigma",
+      "threat-hunting"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta rápida para buscar indicios de ataque en los registros de eventos de Windows (EVTX). Aplica reglas Sigma y detecciones propias sobre grandes volúmenes de logs y te saca una línea de hallazgos, acelerando muchísimo la caza de amenazas y el triaje forense.",
+        "legitimateUse": "Revisar los logs de eventos de tus propios equipos Windows para localizar rápidamente señales de compromiso durante una investigación."
+      },
+      "en": {
+        "summary": "A fast tool to search for signs of attack in Windows event logs (EVTX). It applies Sigma rules and built-in detections over large volumes of logs and produces a line-up of findings, greatly speeding up threat hunting and forensic triage.",
+        "legitimateUse": "Review your own Windows machines' event logs to quickly locate signs of compromise during an investigation."
+      }
+    }
+  },
+  {
+    "id": "hayabusa",
+    "category": "forensics",
+    "subcategory": "win-artifacts",
+    "name": "Hayabusa",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/Yamato-Security/hayabusa",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "chainsaw",
+      "eric-zimmermans-tools"
+    ],
+    "tags": [
+      "forensics",
+      "windows",
+      "event-logs",
+      "sigma",
+      "threat-hunting"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta de caza de amenazas y análisis forense centrada en los registros de eventos de Windows. Convierte montañas de logs en una línea temporal de detecciones ordenada por criticidad, apoyándose en reglas Sigma, para que veas de un vistazo qué es relevante en un incidente.",
+        "legitimateUse": "Analizar los eventos de tus propios sistemas Windows para reconstruir qué pasó y priorizar lo importante en una respuesta a incidentes."
+      },
+      "en": {
+        "summary": "A threat-hunting and forensic tool focused on Windows event logs. It turns mountains of logs into a timeline of detections sorted by severity, backed by Sigma rules, so you can see at a glance what matters in an incident.",
+        "legitimateUse": "Analyse your own Windows systems' events to reconstruct what happened and prioritise what matters in an incident response."
+      }
+    }
+  },
+  {
+    "id": "timesketch",
+    "category": "forensics",
+    "subcategory": "forensic-analysis",
+    "name": "Timesketch",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/google/timesketch",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "plaso",
+      "velociraptor"
+    ],
+    "tags": [
+      "forensics",
+      "timeline",
+      "dfir",
+      "collaboration"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta de análisis forense de líneas temporales pensada para trabajar en equipo. Importa cronologías (por ejemplo, las que genera Plaso) y permite buscar, etiquetar, anotar y correlacionar eventos entre varias personas, de modo que una investigación compleja se organiza y comparte con facilidad.",
+        "legitimateUse": "Organizar y analizar en equipo la línea temporal de un incidente en tus propios sistemas para entender la secuencia de los hechos."
+      },
+      "en": {
+        "summary": "A forensic timeline-analysis tool designed for teamwork. It imports timelines (for example those produced by Plaso) and lets several people search, tag, annotate and correlate events, so a complex investigation is easy to organise and share.",
+        "legitimateUse": "Organise and analyse, as a team, the timeline of an incident in your own systems to understand the sequence of events."
+      }
+    }
+  },
+  {
+    "id": "misp",
+    "category": "forensics",
+    "subcategory": "forensic-analysis",
+    "name": "MISP",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.misp-project.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "thehive",
+      "velociraptor"
+    ],
+    "tags": [
+      "threat-intel",
+      "ioc",
+      "sharing",
+      "dfir"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma de código abierto para almacenar y compartir inteligencia de amenazas. Recoge indicadores de compromiso (IPs, dominios, hashes, firmas) y contexto sobre campañas, y permite correlacionarlos y distribuirlos entre equipos y comunidades, de forma que la información de un ataque ayude a detectar y prevenir otros.",
+        "legitimateUse": "Gestionar y compartir de forma estructurada los indicadores de amenazas de tu organización para mejorar tu detección y la de tu comunidad."
+      },
+      "en": {
+        "summary": "An open-source platform to store and share threat intelligence. It gathers indicators of compromise (IPs, domains, hashes, signatures) and context about campaigns, and lets you correlate and distribute them across teams and communities, so information from one attack helps detect and prevent others.",
+        "legitimateUse": "Manage and share your organisation's threat indicators in a structured way to improve your detection and your community's."
+      }
+    }
+  },
+  {
+    "id": "thehive",
+    "category": "forensics",
+    "subcategory": "forensic-analysis",
+    "name": "TheHive",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/TheHive-Project/TheHive",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "misp",
+      "velociraptor"
+    ],
+    "tags": [
+      "dfir",
+      "incident-response",
+      "case-management",
+      "soc"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma de código abierto para gestionar la respuesta a incidentes de seguridad. Permite a un equipo (SOC/CSIRT) registrar casos y alertas, repartir tareas, adjuntar observables y coordinar la investigación en un único sitio, y se integra con MISP y otras herramientas de análisis.",
+        "legitimateUse": "Coordinar en tu propia organización la respuesta a incidentes: centralizar casos, tareas y evidencias para trabajar de forma ordenada."
+      },
+      "en": {
+        "summary": "An open-source platform to manage security incident response. It lets a team (SOC/CSIRT) record cases and alerts, assign tasks, attach observables and coordinate the investigation in one place, and it integrates with MISP and other analysis tools.",
+        "legitimateUse": "Coordinate incident response in your own organisation: centralise cases, tasks and evidence to work in an orderly way."
+      }
+    }
+  },
+  {
+    "id": "ida",
+    "category": "reversing",
+    "subcategory": "disassemblers",
+    "name": "IDA",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://hex-rays.com/ida-pro",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "ghidra",
+      "radare2",
+      "x64dbg"
+    ],
+    "tags": [
+      "reversing",
+      "disassembler",
+      "decompiler",
+      "debugger"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es el desensamblador, decompilador y depurador de referencia en ingeniería inversa, con 25 años de desarrollo. Carga un binario, reconstruye su código en ensamblador (y, con el decompilador, en pseudo-C) y te deja navegar, anotar y depurar para entender qué hace por dentro, con soporte para multitud de arquitecturas.",
+        "legitimateUse": "Analizar binarios propios o muestras autorizadas para comprender su funcionamiento, detectar comportamientos maliciosos o auditar tu propio software.",
+        "freeVersion": "IDA Free, gratuita para uso no comercial: desensamblador con funciones reducidas respecto a las ediciones de pago (IDA Home/Pro), suficiente para aprender y para muchos análisis.",
+        "price": "De pago por suscripción anual (IDA Home desde ~365 USD/año; IDA Pro, licencias nombradas/flotantes desde ~1.975 USD/año; decompiladores aparte). Consultado el 01/01/2027 en hex-rays.com/pricing."
+      },
+      "en": {
+        "summary": "The reference disassembler, decompiler and debugger in reverse engineering, with 25 years of development. It loads a binary, reconstructs its assembly code (and, with the decompiler, pseudo-C) and lets you navigate, annotate and debug to understand what it does inside, supporting many architectures.",
+        "legitimateUse": "Analyse your own binaries or authorised samples to understand how they work, spot malicious behaviour or audit your own software.",
+        "freeVersion": "IDA Free, free for non-commercial use: a disassembler with reduced features compared with the paid editions (IDA Home/Pro), enough for learning and many analyses.",
+        "price": "Paid, annual subscription (IDA Home from ~365 USD/yr; IDA Pro named/floating licenses from ~1,975 USD/yr; decompilers sold separately). Checked 2027-01-01 at hex-rays.com/pricing."
+      }
+    }
+  },
+  {
+    "id": "cutter",
+    "category": "reversing",
+    "subcategory": "disassemblers",
+    "name": "Cutter",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://cutter.re",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "radare2",
+      "ghidra"
+    ],
+    "tags": [
+      "reversing",
+      "disassembler",
+      "gui",
+      "decompiler"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una interfaz gráfica libre para ingeniería inversa construida sobre el motor de radare2 (rizin). Ofrece una experiencia visual (gráficos de flujo, navegación, decompilador integrado) más accesible que la línea de comandos, lo que la hace una buena puerta de entrada al reversing sin coste.",
+        "legitimateUse": "Analizar binarios propios o autorizados de forma visual para entender su lógica sin depender de herramientas de pago."
+      },
+      "en": {
+        "summary": "A free graphical interface for reverse engineering built on the radare2 (rizin) engine. It offers a visual experience (flow graphs, navigation, integrated decompiler) that is more accessible than the command line, making it a good free entry point to reversing.",
+        "legitimateUse": "Analyse your own or authorised binaries visually to understand their logic without relying on paid tools."
+      }
+    }
+  },
+  {
+    "id": "cape-sandbox",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "CAPE Sandbox",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/kevoreilly/CAPEv2",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "remnux",
+      "flare-vm",
+      "any-run"
+    ],
+    "tags": [
+      "sandbox",
+      "malware-analysis",
+      "automation",
+      "dynamic-analysis"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un sandbox automatizado de análisis de malware, sucesor de Cuckoo. Ejecuta una muestra en una máquina virtual aislada y registra su comportamiento (procesos, red, ficheros, llamadas al sistema), con especial foco en desempaquetar el malware y extraer su configuración, generando un informe completo del análisis.",
+        "legitimateUse": "Detonar muestras de malware en un entorno aislado y controlado para entender su comportamiento sin poner en riesgo tus sistemas."
+      },
+      "en": {
+        "summary": "An automated malware-analysis sandbox, the successor to Cuckoo. It runs a sample in an isolated virtual machine and records its behaviour (processes, network, files, system calls), with a focus on unpacking malware and extracting its configuration, producing a full analysis report.",
+        "legitimateUse": "Detonate malware samples in an isolated, controlled environment to understand their behaviour without putting your systems at risk."
+      }
+    }
+  },
+  {
+    "id": "any-run",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "ANY.RUN",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://any.run",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "cape-sandbox",
+      "remnux"
+    ],
+    "tags": [
+      "sandbox",
+      "malware-analysis",
+      "interactive",
+      "online"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un sandbox de análisis de malware online e interactivo: ejecutas una muestra en una máquina virtual en la nube y puedes interactuar con ella en tiempo real (clicar, abrir ficheros) mientras observas su comportamiento. Es muy útil para analizar malware y campañas de phishing sin montar un laboratorio propio.",
+        "legitimateUse": "Analizar de forma interactiva una muestra o un enlace sospechoso en un entorno aislado en la nube, sin exponer tus equipos.",
+        "freeVersion": "Plan Community, gratuito: análisis interactivo con entornos y funciones limitados (por ejemplo, tiempo de VM y tamaño de fichero reducidos, sin modo privado); los planes de pago (Hunter, Enterprise) amplían funciones y privacidad."
+      },
+      "en": {
+        "summary": "An online, interactive malware-analysis sandbox: you run a sample in a cloud virtual machine and can interact with it in real time (click, open files) while watching its behaviour. It is very useful for analysing malware and phishing campaigns without setting up your own lab.",
+        "legitimateUse": "Interactively analyse a suspicious sample or link in an isolated cloud environment, without exposing your own machines.",
+        "freeVersion": "Community plan, free: interactive analysis with limited environments and features (e.g. reduced VM time and file size, no private mode); paid plans (Hunter, Enterprise) expand features and privacy."
+      }
+    }
+  },
+  {
+    "id": "detect-it-easy",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "Detect It Easy (DIE)",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/horsicq/Detect-It-Easy",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "flare-vm",
+      "remnux"
+    ],
+    "tags": [
+      "malware-analysis",
+      "pe",
+      "packer",
+      "static-analysis"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta para identificar con qué se ha construido o empaquetado un fichero ejecutable. Analiza la estructura del binario (cabeceras, firmas, entropía) para decir el compilador, empaquetador o protector usado, un primer paso habitual antes de analizar malware para saber a qué te enfrentas.",
+        "legitimateUse": "Identificar el tipo y el empaquetado de un binario sospechoso en tu laboratorio antes de analizarlo más a fondo."
+      },
+      "en": {
+        "summary": "A tool to identify what an executable was built or packed with. It analyses the binary's structure (headers, signatures, entropy) to report the compiler, packer or protector used, a common first step before analysing malware to know what you are facing.",
+        "legitimateUse": "Identify the type and packing of a suspicious binary in your lab before analysing it further."
+      }
+    }
+  },
+  {
+    "id": "pestudio",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "PEStudio",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.winitor.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "detect-it-easy",
+      "flare-vm"
+    ],
+    "tags": [
+      "malware-analysis",
+      "pe",
+      "static-analysis",
+      "triage"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta de análisis estático de ejecutables de Windows (PE) para triaje rápido de malware. Sin ejecutar el fichero, muestra sus indicadores sospechosos: librerías y funciones importadas, cadenas, recursos, firmas y señales de empaquetado, y los resalta para que detectes a simple vista lo potencialmente malicioso.",
+        "legitimateUse": "Examinar sin ejecutarlo un binario sospechoso de tu entorno para decidir rápidamente si merece un análisis más profundo.",
+        "freeVersion": "Gratuito para uso privado/personal; el uso comercial requiere una licencia de pago."
+      },
+      "en": {
+        "summary": "A static-analysis tool for Windows executables (PE) for fast malware triage. Without running the file, it shows its suspicious indicators: imported libraries and functions, strings, resources, signatures and packing signs, highlighting them so you can spot the potentially malicious at a glance.",
+        "legitimateUse": "Examine a suspicious binary from your environment without running it, to quickly decide whether it deserves deeper analysis.",
+        "freeVersion": "Free for private/personal use; commercial use requires a paid license."
+      }
+    }
+  },
+  {
+    "id": "censys",
+    "category": "osint",
+    "subcategory": "domains",
+    "name": "Censys",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "organization",
+      "individual"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://censys.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "shodan",
+      "amass"
+    ],
+    "tags": [
+      "osint",
+      "attack-surface",
+      "recon",
+      "certificates",
+      "internet-scan"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un buscador que rastrea y cataloga de forma continua todo lo que está expuesto en internet: hosts, servicios, puertos abiertos, certificados TLS y dominios. Lanzas consultas sobre ese índice para ver qué equipos y servicios existen en una organización y cómo están configurados, una referencia junto a Shodan.",
+        "legitimateUse": "Ver qué activos de tu propia organización o dominio están expuestos en internet para reducir tu superficie de ataque.",
+        "freeVersion": "Cuenta Free (0 USD) con créditos mensuales limitados y acceso a datos básicos de hosts, servicios y certificados; suficiente para investigaciones puntuales y aprender.",
+        "price": "De pago por suscripción para uso intensivo (planes autoservicio Starter/Starter Pro y niveles Enterprise por venta). Censys cambió su modelo de precios y créditos a finales de 2026; consultado el 01/01/2027 en censys.com, confirma en la web antes de contratar."
+      },
+      "en": {
+        "summary": "A search engine that continuously scans and catalogues everything exposed on the internet: hosts, services, open ports, TLS certificates and domains. You run queries against that index to see which machines and services an organisation has and how they are configured, a reference alongside Shodan.",
+        "legitimateUse": "See which of your own organisation's or domain's assets are exposed on the internet to reduce your attack surface.",
+        "freeVersion": "Free account (USD 0) with limited monthly credits and access to basic host, service and certificate data; enough for one-off investigations and learning.",
+        "price": "Paid subscription for heavy use (self-serve Starter/Starter Pro plans and Enterprise tiers via sales). Censys changed its pricing and credit model in late 2026; checked 2027-01-01 at censys.com, confirm on the site before buying."
+      }
+    }
+  },
+  {
+    "id": "crt-sh",
+    "category": "osint",
+    "subcategory": "domains",
+    "name": "crt.sh",
+    "license": "free",
+    "github": false,
+    "appliesTo": [
+      "organization",
+      "individual"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://crt.sh",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "censys",
+      "subfinder",
+      "amass"
+    ],
+    "tags": [
+      "osint",
+      "certificate-transparency",
+      "subdomains",
+      "recon"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un servicio web que consulta los registros de Certificate Transparency, donde quedan apuntados públicamente todos los certificados TLS que se emiten. Buscando un dominio obtienes la lista de certificados emitidos para él y, con ellos, subdominios que quizá no sabías que estaban publicados.",
+        "legitimateUse": "Descubrir subdominios y certificados de tu propio dominio para tener un inventario completo de lo que expones."
+      },
+      "en": {
+        "summary": "A web service that queries the Certificate Transparency logs, where every TLS certificate issued is publicly recorded. Searching a domain returns the certificates issued for it and, with them, subdomains you may not have known were published.",
+        "legitimateUse": "Discover subdomains and certificates of your own domain to get a complete inventory of what you expose."
+      }
+    }
+  },
+  {
+    "id": "networkminer",
+    "category": "network-analysis",
+    "subcategory": "capture",
+    "name": "NetworkMiner",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.netresec.com/?page=NetworkMiner",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "wireshark",
+      "tcpdump"
+    ],
+    "tags": [
+      "network-forensics",
+      "pcap",
+      "nfat",
+      "passive-analysis"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta de análisis forense de red (NFAT) que trabaja de forma pasiva sobre una captura. Abres un fichero .pcap y reconstruye automáticamente los hosts que aparecían, las sesiones, los ficheros e imágenes transferidos e incluso credenciales, presentándolo todo ordenado por host en lugar de paquete a paquete.",
+        "legitimateUse": "Analizar capturas de tu propia red para investigar un incidente y comprobar qué información viaja sin cifrar.",
+        "freeVersion": "Edición libre y de código abierto: analiza capturas .pcap/.pcapng con algunas limitaciones frente a la versión Professional (geolocalización, identificación de protocolo independiente del puerto, scripting, etc.).",
+        "price": "NetworkMiner Professional, pago único (en torno a 1.300 USD por licencia). Consultado el 01/01/2027 en netresec.com/?page=BuyNetworkMiner."
+      },
+      "en": {
+        "summary": "A network forensic analysis tool (NFAT) that works passively on a capture. You open a .pcap file and it automatically reconstructs the hosts that appeared, the sessions, the transferred files and images and even credentials, presenting everything organised by host rather than packet by packet.",
+        "legitimateUse": "Analyse captures from your own network to investigate an incident and check what information travels unencrypted.",
+        "freeVersion": "Free and open-source edition: analyses .pcap/.pcapng captures with some limits versus the Professional version (geolocation, port-independent protocol identification, scripting, etc.).",
+        "price": "NetworkMiner Professional, one-off purchase (around USD 1,300 per license). Checked 2027-01-01 at netresec.com/?page=BuyNetworkMiner."
+      }
+    }
+  },
+  {
+    "id": "arkime",
+    "category": "network-analysis",
+    "subcategory": "capture",
+    "name": "Arkime",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "organization",
+      "individual"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://arkime.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "wireshark",
+      "zeek"
+    ],
+    "tags": [
+      "full-packet-capture",
+      "network-forensics",
+      "indexing",
+      "nsm"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un sistema de captura completa de paquetes a gran escala (antes Moloch). Registra todo el tráfico de red, lo indexa y lo almacena, y ofrece una interfaz web para buscar y examinar ese histórico después, de modo que puedes volver sobre conexiones pasadas durante una investigación.",
+        "legitimateUse": "Tener captura y retención del tráfico de tu propia red para investigar incidentes y hacer búsquedas retrospectivas con permiso."
+      },
+      "en": {
+        "summary": "A large-scale full packet capture system (formerly Moloch). It records all network traffic, indexes and stores it, and offers a web interface to search and examine that history later, so you can go back over past connections during an investigation.",
+        "legitimateUse": "Keep capture and retention of your own network's traffic to investigate incidents and run retrospective searches, with authorisation."
+      }
+    }
+  },
+  {
+    "id": "hping3",
+    "category": "network-analysis",
+    "subcategory": "packet-crafting",
+    "name": "hping3",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/antirez/hping",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "scapy",
+      "nmap"
+    ],
+    "tags": [
+      "packet-crafting",
+      "tcp-ip",
+      "firewall-testing",
+      "network"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un ensamblador y analizador de paquetes TCP/IP por línea de comandos. Te deja construir y enviar paquetes a medida (con las banderas, puertos y tamaños que elijas) y observar las respuestas, lo que sirve para sondear reglas de firewall, descubrir rutas y estudiar cómo reacciona una pila de red.",
+        "legitimateUse": "Probar el firewall y la pila de red de tus propios sistemas enviando paquetes personalizados en un laboratorio o con permiso."
+      },
+      "en": {
+        "summary": "A command-line TCP/IP packet assembler and analyser. It lets you build and send custom packets (with the flags, ports and sizes you choose) and watch the responses, useful for probing firewall rules, discovering routes and studying how a network stack reacts.",
+        "legitimateUse": "Test the firewall and network stack of your own systems by sending custom packets in a lab or with permission."
+      }
+    }
+  },
+  {
+    "id": "gnupg",
+    "category": "privacy",
+    "subcategory": "encryption",
+    "name": "GnuPG (GPG)",
+    "license": "free",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://gnupg.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "keepassxc",
+      "veracrypt"
+    ],
+    "tags": [
+      "encryption",
+      "openpgp",
+      "signing",
+      "public-key"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es la implementación libre de referencia del estándar OpenPGP. Con criptografía de clave pública te permite cifrar y descifrar ficheros y mensajes y firmar digitalmente datos o software; cada persona tiene una clave pública (que comparte) y una privada (que guarda), base de buena parte del cifrado de correo y la verificación de paquetes.",
+        "legitimateUse": "Cifrar tus propios ficheros y correos y firmar tu software para garantizar su confidencialidad e integridad."
+      },
+      "en": {
+        "summary": "The reference free implementation of the OpenPGP standard. Using public-key cryptography it lets you encrypt and decrypt files and messages and digitally sign data or software; each person has a public key (shared) and a private key (kept), the basis of much email encryption and package verification.",
+        "legitimateUse": "Encrypt your own files and emails and sign your software to guarantee its confidentiality and integrity."
+      }
+    }
+  },
+  {
+    "id": "cryptomator",
+    "category": "privacy",
+    "subcategory": "encryption",
+    "name": "Cryptomator",
+    "license": "freemium",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop",
+      "mobile"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://cryptomator.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "veracrypt",
+      "gnupg"
+    ],
+    "tags": [
+      "encryption",
+      "cloud",
+      "client-side",
+      "vaults"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta que crea 'bóvedas' cifradas para tus ficheros antes de que lleguen a la nube. Cifra cada archivo de forma individual y transparente, de modo que en tu Drive, Dropbox u OneDrive solo se almacena contenido cifrado mientras tú trabajas con los ficheros como en una carpeta normal.",
+        "legitimateUse": "Proteger tus propios datos en servicios de nube de terceros manteniendo tú el control de las claves.",
+        "freeVersion": "Las apps de escritorio (Windows, macOS, Linux) son libres y gratuitas (GPL); en móvil el modelo es freemium: gratis en solo-lectura y desbloqueo de escritura mediante compra única.",
+        "price": "En móvil (iOS/Android), desbloqueo de escritura de pago (compra única, el importe varía por plataforma y región). Consultado el 01/01/2027 en cryptomator.org/pricing."
+      },
+      "en": {
+        "summary": "A tool that creates encrypted 'vaults' for your files before they reach the cloud. It encrypts each file individually and transparently, so your Drive, Dropbox or OneDrive only stores encrypted content while you work with the files as in a normal folder.",
+        "legitimateUse": "Protect your own data in third-party cloud services while keeping control of the keys yourself.",
+        "freeVersion": "The desktop apps (Windows, macOS, Linux) are free and open source (GPL); on mobile the model is freemium: free in read-only, with write access unlocked via a one-off purchase.",
+        "price": "On mobile (iOS/Android), paid write unlock (one-off purchase; amount varies by platform and region). Checked 2027-01-01 at cryptomator.org/pricing."
+      }
+    }
+  },
+  {
+    "id": "whonix",
+    "category": "privacy",
+    "subcategory": "anonymity",
+    "name": "Whonix",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.whonix.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "tor",
+      "tails"
+    ],
+    "tags": [
+      "anonymity",
+      "tor",
+      "operating-system",
+      "isolation"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un sistema operativo orientado al anonimato que se ejecuta como dos máquinas virtuales: una pasarela que enruta todo por Tor y una estación de trabajo aislada sin acceso directo a la red. Gracias a esa separación, aunque una aplicación esté comprometida no puede conocer tu IP real ni saltarse Tor.",
+        "legitimateUse": "Proteger tu propio anonimato y el de trabajo sensible frente a fugas de tu IP real."
+      },
+      "en": {
+        "summary": "An anonymity-focused operating system that runs as two virtual machines: a gateway that routes everything through Tor and an isolated workstation with no direct network access. Thanks to that separation, even if an application is compromised it cannot learn your real IP or bypass Tor.",
+        "legitimateUse": "Protect your own anonymity and that of sensitive work against leaks of your real IP."
+      }
+    }
+  },
+  {
+    "id": "mullvad-browser",
+    "category": "privacy",
+    "subcategory": "browser",
+    "name": "Mullvad Browser",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://mullvad.net/browser",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "tor",
+      "ublock-origin"
+    ],
+    "tags": [
+      "privacy",
+      "anti-fingerprinting",
+      "browser",
+      "no-telemetry"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un navegador de escritorio centrado en la privacidad, desarrollado por Mullvad junto al Tor Project. Reduce el fingerprinting haciendo que todos los usuarios presenten una huella lo más parecida posible y viene sin telemetría ni rastreadores; es como el navegador de Tor pero pensado para usarse con una VPN (o sin ella) en lugar de con la red Tor.",
+        "legitimateUse": "Reducir tu propio rastro y tu exposición al rastreo al navegar, sin depender de la red Tor."
+      },
+      "en": {
+        "summary": "A privacy-focused desktop browser developed by Mullvad together with the Tor Project. It reduces fingerprinting by making all users present as similar a fingerprint as possible and ships with no telemetry or trackers; it is like the Tor Browser but meant to be used with a VPN (or none) instead of the Tor network.",
+        "legitimateUse": "Reduce your own footprint and tracking exposure while browsing, without relying on the Tor network."
+      }
+    }
+  },
+  {
+    "id": "maltego",
+    "category": "osint",
+    "subcategory": "frameworks",
+    "name": "Maltego",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "organization",
+      "individual"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.maltego.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "spiderfoot",
+      "recon-ng",
+      "theharvester"
+    ],
+    "tags": [
+      "osint",
+      "link-analysis",
+      "graph",
+      "framework",
+      "transforms"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es la plataforma de referencia para el análisis de enlaces en investigaciones OSINT. Representa en un grafo las relaciones entre entidades (dominios, correos, IPs, infraestructura, perfiles) y, mediante 'transforms' que consultan fuentes de datos, va expandiendo ese grafo de forma automática, de modo que puedes ver conexiones que en una lista de texto pasarían desapercibidas.",
+        "legitimateUse": "Mapear la infraestructura y las relaciones expuestas de tu propia organización (dominios, subdominios, servidores, correos) en investigaciones autorizadas para entender y reducir tu superficie de ataque.",
+        "freeVersion": "Community Edition (plan Basic), gratuita con registro: permite crear grafos y ejecutar transforms con límites en el número de resultados y en el acceso a datos comerciales; suficiente para aprender análisis de enlaces.",
+        "price": "Planes de pago para uso intensivo y comercial: Professional (del orden de 5.000 €/año por usuario, la cifra varía según la fuente y el revendedor) y Organization a medida. Consultado el 01/01/2027 en maltego.com/pricing.",
+        "security": "Consultado el 01/01/2027. El instalador para Windows de Maltego se ha visto afectado por fallos que permiten ejecución de código. Por un lado, una vulnerabilidad propia del instalador (CVE-2026-107090, en la versión 4.13.0 del instalador de Windows): permite a un atacante local ejecutar código por la lógica de resolución de ejecutables, y afecta solo al instalador, no a las instalaciones ya hechas salvo que se vuelva a ejecutar. Por otro, a raíz del fallo de Java “Java4Shell” (CVE-2026-114938), Maltego retiró temporalmente el instalador de Windows de Maltego Graph Desktop mientras preparaba una versión parcheada (los servicios en la nube quedaron mitigados). Descarga siempre desde maltego.com y verifica la versión antes de (re)ejecutar el instalador."
+      },
+      "en": {
+        "summary": "The reference platform for link analysis in OSINT investigations. It represents the relationships between entities (domains, emails, IPs, infrastructure, profiles) in a graph and, through 'transforms' that query data sources, expands that graph automatically, so you can see connections that would go unnoticed in a text list.",
+        "legitimateUse": "Map your own organisation's exposed infrastructure and relationships (domains, subdomains, servers, emails) in authorised investigations to understand and reduce your attack surface.",
+        "freeVersion": "Community Edition (Basic plan), free with registration: lets you build graphs and run transforms with limits on the number of results and on commercial-data access; enough to learn link analysis.",
+        "price": "Paid plans for heavy and commercial use: Professional (around EUR 5,000/yr per user, the figure varies by source and reseller) and Organization (custom). Checked 2027-01-01 at maltego.com/pricing.",
+        "security": "Checked 2027-01-01. Maltego's Windows installer has been affected by code-execution flaws. First, an installer-specific vulnerability (CVE-2026-107090, in Windows installer version 4.13.0): it lets a local attacker run code via the installer's executable-resolution logic, and affects only the installer, not already-installed instances unless it is re-run. Second, following the Java “Java4Shell” flaw (CVE-2026-114938), Maltego temporarily withdrew the Windows installer of Maltego Graph Desktop while preparing a patched release (its cloud services were mitigated). Always download from maltego.com and check the version before (re)running the installer."
+      }
+    }
+  },
+  {
+    "id": "maigret",
+    "category": "osint",
+    "subcategory": "social",
+    "name": "Maigret",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/soxoj/maigret",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "sherlock",
+      "holehe",
+      "spiderfoot"
+    ],
+    "tags": [
+      "osint",
+      "username",
+      "accounts",
+      "social",
+      "footprint"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta que, a partir de un nombre de usuario, comprueba en miles de sitios web si existe una cuenta con ese nombre y recopila la información pública asociada. Sobre cada coincidencia extrae datos del perfil y genera un informe, de modo que reúne en un solo sitio la huella pública ligada a ese alias. Es el sucesor más potente de Sherlock.",
+        "legitimateUse": "Comprobar en qué servicios existe tu propio nombre de usuario y qué información pública tuya queda expuesta, para cerrar o limpiar cuentas que no recordabas."
+      },
+      "en": {
+        "summary": "A tool that, from a username, checks thousands of websites for an account with that name and collects the associated public information. For each match it extracts profile data and builds a report, gathering in one place the public footprint tied to that alias. It is the more powerful successor to Sherlock.",
+        "legitimateUse": "Check which services your own username exists on and what public information about you is exposed, so you can close or clean up accounts you had forgotten."
+      }
+    }
+  },
+  {
+    "id": "foca",
+    "category": "osint",
+    "subcategory": "metadata",
+    "name": "FOCA",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "organization",
+      "individual"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "historical",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/ElevenPaths/FOCA",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "exiftool"
+    ],
+    "tags": [
+      "metadata",
+      "documents",
+      "fingerprinting",
+      "osint"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta para encontrar metadatos e información oculta en los documentos que una organización publica en su web (PDF, ficheros de Office, etc.). Localiza y descarga esos documentos, les extrae datos como nombres de usuario, rutas internas, software o servidores, y con ello ayuda a dibujar un mapa de la infraestructura de la organización. Hoy está sin mantenimiento (última versión de 2022) y funciona solo en Windows.",
+        "legitimateUse": "Analizar los documentos que tu propia organización ha publicado en internet para ver qué metadatos estáis filtrando sin querer y limpiarlos antes de que los aproveche un atacante."
+      },
+      "en": {
+        "summary": "A tool to find metadata and hidden information in the documents an organisation publishes on its website (PDFs, Office files, etc.). It locates and downloads those documents, extracts data such as usernames, internal paths, software or servers, and thereby helps map the organisation's infrastructure. It is now unmaintained (last release in 2022) and runs only on Windows.",
+        "legitimateUse": "Analyse the documents your own organisation has published online to see what metadata you are leaking unintentionally and clean it before an attacker uses it."
       }
     }
   }
