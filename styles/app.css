@@ -477,3 +477,12 @@ a { color: var(--link); }
   margin: 5px 0 0; padding: var(--space-3); font-size: 11px; color: var(--text-muted);
   border-top: 1px solid var(--border-soft);
 }
+
+/* ---- Map overview: coloured category pills (reference layout) ---- */
+.map-node__ico { color: var(--zone); }
+.map-node--pill .map-node__label { font-weight: 600; }
+.map-link--bus { stroke: color-mix(in srgb, var(--text) 42%, transparent); opacity: 0.8; stroke-width: 1.8; }
+.map-hub--root { cursor: default; }
+.map-hub--root .map-hub__box { stroke: url(#hubStroke); stroke-width: 2; transition: fill 0.12s; }
+.map-hub--root:hover .map-hub__box { fill: color-mix(in srgb, var(--text) 6%, var(--surface-2)); }
+.map-node:hover .map-node__box { stroke-width: 2.2; }
