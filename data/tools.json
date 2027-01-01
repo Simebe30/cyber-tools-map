@@ -6720,5 +6720,419 @@
         "price": "Free access to most challenges; Premium subscription (and Root-Me PRO for organisations) for extra content and environments. Checked 2027-01-01 at https://www.root-me.org"
       }
     }
+  },
+  {
+    "id": "netexec",
+    "category": "scanning",
+    "subcategory": "service-enum",
+    "name": "NetExec (nxc)",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/Pennyw0rth/NetExec",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "enum4linux-ng",
+      "smbmap",
+      "impacket"
+    ],
+    "tags": [
+      "ad",
+      "smb",
+      "ldap",
+      "lateral-movement",
+      "enumeration"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es la herramienta de referencia para evaluar redes Windows y Active Directory a gran escala, sucesora de CrackMapExec. Desde una sola línea de comandos pruebas credenciales y ejecutas acciones sobre muchos equipos a la vez usando protocolos como SMB, LDAP, WinRM, MSSQL o SSH, y trae módulos para enumerar, volcar credenciales o detectar configuraciones peligrosas.",
+        "legitimateUse": "Auditar con permiso la exposición de tu propia red Windows/AD: comprobar credenciales reutilizadas, recursos compartidos abiertos y configuraciones débiles para corregirlas."
+      },
+      "en": {
+        "summary": "The reference tool for assessing Windows and Active Directory networks at scale, the successor to CrackMapExec. From a single command line you test credentials and run actions across many hosts at once over protocols like SMB, LDAP, WinRM, MSSQL or SSH, with modules to enumerate, dump credentials or spot dangerous misconfigurations.",
+        "legitimateUse": "Audit your own Windows/AD network's exposure with permission: check reused credentials, open shares and weak settings so you can fix them."
+      }
+    }
+  },
+  {
+    "id": "certipy",
+    "category": "active-directory",
+    "subcategory": "ad-enum",
+    "name": "Certipy",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/ly4k/Certipy",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "bloodhound-ce",
+      "rubeus"
+    ],
+    "tags": [
+      "ad",
+      "adcs",
+      "pki",
+      "privilege-escalation",
+      "esc"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es el kit de referencia para enumerar y abusar de los Servicios de Certificados de Active Directory (AD CS), una de las vías de escalada de privilegios más explotadas hoy en Windows. Localiza plantillas y autoridades de certificación mal configuradas (las familias de fallos ESC) y permite solicitar, falsificar o reutilizar certificados para autenticarse como otros usuarios.",
+        "legitimateUse": "Auditar tu propia infraestructura de AD CS para encontrar plantillas y permisos mal configurados y corregirlos antes de que alguien los aproveche."
+      },
+      "en": {
+        "summary": "The reference toolkit to enumerate and abuse Active Directory Certificate Services (AD CS), one of the most exploited privilege-escalation paths in modern Windows. It finds misconfigured templates and certificate authorities (the ESC families of flaws) and lets you request, forge or reuse certificates to authenticate as other users.",
+        "legitimateUse": "Audit your own AD CS infrastructure to find misconfigured templates and permissions and fix them before someone abuses them."
+      }
+    }
+  },
+  {
+    "id": "powerview",
+    "category": "active-directory",
+    "subcategory": "ad-enum",
+    "name": "PowerView",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/PowerShellMafia/PowerSploit",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "bloodhound-ce",
+      "sharphound"
+    ],
+    "tags": [
+      "ad",
+      "powershell",
+      "recon",
+      "enumeration"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un módulo de PowerShell clásico para reconocimiento de Active Directory: sin instalar nada extra, consulta usuarios, grupos, equipos, relaciones de confianza, permisos (ACLs) y sesiones del dominio para dibujar su estructura y encontrar rutas de ataque. Forma parte del conjunto PowerSploit.",
+        "legitimateUse": "Mapear con permiso tu propio dominio para entender su estructura y detectar permisos excesivos o relaciones peligrosas que conviene endurecer."
+      },
+      "en": {
+        "summary": "A classic PowerShell module for Active Directory reconnaissance: with nothing extra to install, it queries users, groups, computers, trusts, permissions (ACLs) and sessions to map the domain and find attack paths. It is part of the PowerSploit suite.",
+        "legitimateUse": "Map your own domain with permission to understand its structure and spot excessive permissions or risky relationships worth hardening."
+      }
+    }
+  },
+  {
+    "id": "proxychains-ng",
+    "category": "post-exploitation",
+    "subcategory": "pivoting",
+    "name": "proxychains-ng",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/rofl0r/proxychains-ng",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "chisel",
+      "ligolo-ng",
+      "sshuttle"
+    ],
+    "tags": [
+      "pivoting",
+      "proxy",
+      "socks",
+      "tunneling"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una utilidad que fuerza a que las conexiones de cualquier programa pasen por uno o varios proxies (SOCKS/HTTP) encadenados. En post-explotación se usa para que tus herramientas salgan a través de un equipo ya comprometido y así alcanzar redes internas que de otro modo no serían accesibles.",
+        "legitimateUse": "Encaminar tus herramientas de auditoría a través de un punto de pivote autorizado para alcanzar segmentos internos durante una prueba con permiso."
+      },
+      "en": {
+        "summary": "A utility that forces any program's connections through one or more chained proxies (SOCKS/HTTP). In post-exploitation it is used to route your tools through an already-compromised host to reach internal networks that would otherwise be unreachable.",
+        "legitimateUse": "Route your assessment tools through an authorised pivot point to reach internal segments during an engagement you have permission for."
+      }
+    }
+  },
+  {
+    "id": "hcxdumptool",
+    "category": "wireless",
+    "subcategory": "wifi",
+    "name": "hcxdumptool",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/ZerBea/hcxdumptool",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "aircrack-ng",
+      "hashcat"
+    ],
+    "tags": [
+      "wifi",
+      "wpa",
+      "pmkid",
+      "capture"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta para capturar material de autenticación de redes Wi-Fi (WPA/WPA2), en especial el PMKID, que permite intentar recuperar la contraseña sin necesidad de que haya un cliente conectado a la red. Trabaja con la tarjeta en modo monitor y suele combinarse con las hcxtools para preparar el material para el crackeo.",
+        "legitimateUse": "Comprobar la robustez de la contraseña de tu propia red Wi-Fi capturando su material de autenticación y sometiéndolo a un crackeo offline controlado."
+      },
+      "en": {
+        "summary": "A tool to capture Wi-Fi (WPA/WPA2) authentication material, especially the PMKID, which allows attempting to recover the password without any client being connected to the network. It works with the card in monitor mode and is usually combined with hcxtools to prepare the material for cracking.",
+        "legitimateUse": "Test how strong your own Wi-Fi password is by capturing its authentication material and running a controlled offline crack."
+      }
+    }
+  },
+  {
+    "id": "cobalt-strike",
+    "category": "exploitation",
+    "subcategory": "frameworks",
+    "name": "Cobalt Strike",
+    "license": "paid",
+    "github": false,
+    "appliesTo": [
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.cobaltstrike.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "metasploit",
+      "sliver",
+      "mythic"
+    ],
+    "tags": [
+      "c2",
+      "red-team",
+      "adversary-simulation",
+      "post-exploitation"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es la plataforma comercial de command and control (C2) de referencia para ejercicios de red team y simulación de adversarios. Su agente 'Beacon' se despliega en los equipos comprometidos y permite controlarlos, moverse por la red y ejecutar acciones de post-explotación imitando las tácticas de atacantes reales. Su venta está restringida a compradores verificados.",
+        "legitimateUse": "Simular de forma controlada y con autorización las tácticas de un atacante avanzado para medir y mejorar la capacidad de detección y respuesta de tu organización.",
+        "price": "De pago: licencia por usuario y año (alrededor de 3.540 USD en bundle con Core Impact y unos 5.900 USD por separado; precio final bajo consulta). La venta se limita a compradores verificados. Consultado el 01/01/2027 en cobaltstrike.com."
+      },
+      "en": {
+        "summary": "The reference commercial command-and-control (C2) platform for red-team exercises and adversary simulation. Its 'Beacon' agent is deployed on compromised hosts and lets you control them, move through the network and run post-exploitation actions, imitating real attacker tradecraft. Sales are restricted to vetted buyers.",
+        "legitimateUse": "Safely and with authorisation simulate an advanced attacker's tradecraft to measure and improve your organisation's detection and response.",
+        "price": "Paid: per-user annual license (around 3,540 USD when bundled with Core Impact and about 5,900 USD standalone; final price on request). Sales are limited to vetted buyers. Checked 2027-01-01 at cobaltstrike.com."
+      }
+    }
+  },
+  {
+    "id": "mythic",
+    "category": "exploitation",
+    "subcategory": "frameworks",
+    "name": "Mythic",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/its-a-feature/Mythic",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "metasploit",
+      "sliver",
+      "cobalt-strike"
+    ],
+    "tags": [
+      "c2",
+      "red-team",
+      "open-source",
+      "post-exploitation"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un framework de command and control (C2) de código abierto y modular, pensado para ejercicios de red team. Se gestiona desde una interfaz web y separa el servidor de los 'agentes', de modo que puedes elegir o desarrollar distintos agentes y canales de comunicación según el escenario. Es una alternativa abierta a las plataformas comerciales.",
+        "legitimateUse": "Montar un laboratorio o ejercicio autorizado de red team para simular el control remoto de equipos y evaluar la detección, sin tocar sistemas de terceros."
+      },
+      "en": {
+        "summary": "An open-source, modular command-and-control (C2) framework for red-team exercises. It is managed from a web interface and separates the server from the 'agents', so you can pick or develop different agents and communication channels per scenario. It is an open alternative to commercial platforms.",
+        "legitimateUse": "Set up an authorised red-team lab or exercise to simulate remote control of hosts and evaluate detection, without touching third-party systems."
+      }
+    }
+  },
+  {
+    "id": "social-engineer-toolkit",
+    "category": "social-engineering",
+    "subcategory": "awareness",
+    "name": "SET (Social-Engineer Toolkit)",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/trustedsec/social-engineer-toolkit",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "gophish",
+      "king-phisher"
+    ],
+    "tags": [
+      "social-engineering",
+      "phishing",
+      "awareness",
+      "training"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un conjunto de herramientas clásico, orientado a automatizar ataques de ingeniería social con fines de concienciación y pruebas. Permite montar escenarios como páginas de acceso clonadas o campañas de correo para demostrar, en un entorno controlado, cómo se engaña a las personas y por qué la formación es clave.",
+        "legitimateUse": "Preparar, con permiso, simulaciones de ingeniería social para tu propia organización y así medir y formar a tu gente frente a este tipo de engaños."
+      },
+      "en": {
+        "summary": "A classic toolkit focused on automating social-engineering attacks for awareness and testing. It lets you build scenarios such as cloned login pages or email campaigns to show, in a controlled setting, how people are tricked and why training matters.",
+        "legitimateUse": "Prepare authorised social-engineering simulations for your own organisation, to measure and train your people against these tricks."
+      }
+    }
+  },
+  {
+    "id": "modlishka",
+    "category": "social-engineering",
+    "subcategory": "mfa-phishing",
+    "name": "Modlishka",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/drk1wi/Modlishka",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "evilginx"
+    ],
+    "tags": [
+      "phishing",
+      "aitm",
+      "mfa",
+      "reverse-proxy"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un proxy inverso para ataques de phishing de tipo 'adversary-in-the-middle' (AiTM): se coloca entre la víctima y el sitio real, de modo que la persona se autentica de verdad —pasando incluso el segundo factor— mientras la herramienta captura la sesión ya validada. Está en la línea de Evilginx y se usa para demostrar los límites de ciertos MFA.",
+        "legitimateUse": "Demostrar en ejercicios autorizados por qué algunos segundos factores no bastan, para justificar migrar a MFA resistente a phishing, sin atacar a usuarios reales sin permiso."
+      },
+      "en": {
+        "summary": "A reverse proxy for 'adversary-in-the-middle' (AiTM) phishing: it sits between the victim and the real site, so the person authenticates for real —passing even the second factor— while the tool captures the already-validated session. It is in the same vein as Evilginx and is used to show the limits of certain MFA.",
+        "legitimateUse": "Show, in authorised exercises, why some second factors are not enough, to justify moving to phishing-resistant MFA, without attacking real users without permission."
+      }
+    }
+  },
+  {
+    "id": "wafw00f",
+    "category": "web",
+    "subcategory": "web-scanners",
+    "name": "wafw00f",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/EnableSecurity/wafw00f",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "whatweb",
+      "nikto"
+    ],
+    "tags": [
+      "web",
+      "waf",
+      "fingerprinting",
+      "recon"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una utilidad que identifica si un sitio web está protegido por un firewall de aplicaciones web (WAF) y, si lo detecta, de qué producto se trata. Envía peticiones preparadas y analiza las respuestas para deducir la presencia y el tipo de WAF, un paso útil al inicio de una auditoría web.",
+        "legitimateUse": "Comprobar, en una auditoría con permiso de tu propia web, si hay un WAF delante y de qué tipo, para ajustar las pruebas posteriores."
+      },
+      "en": {
+        "summary": "A utility that identifies whether a website is protected by a web application firewall (WAF) and, if so, which product. It sends crafted requests and analyses the responses to infer the presence and type of WAF, a useful step at the start of a web assessment.",
+        "legitimateUse": "Check, in an authorised assessment of your own site, whether a WAF is in front and of what type, to tune your later tests."
+      }
+    }
   }
 ]
