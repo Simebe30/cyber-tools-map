@@ -208,6 +208,9 @@ function selectResult(store, data, id) {
     selectedToolId: id,
     openCategories: openCats,
     openSubcategories: openSubs,
+    // Drive the map to the tool's location too, so either view lands on it.
+    mapCategory: tool.category,
+    mapSubcategory: tool.subcategory,
     query: "",
   });
 }
@@ -217,7 +220,14 @@ function selectSubcat(store, catId, subId) {
   const openCats =
     branchMode === "single" ? new Set([catId]) : new Set(openCategories).add(catId);
   const openSubs = new Set(openSubcategories).add(subKey(catId, subId));
-  store.set({ openCategories: openCats, openSubcategories: openSubs, query: "" });
+  store.set({
+    openCategories: openCats,
+    openSubcategories: openSubs,
+    mapCategory: catId,
+    mapSubcategory: subId,
+    selectedToolId: null,
+    query: "",
+  });
 }
 
 /** Open or close every branch at once (leaves the single/multi mode untouched). */
