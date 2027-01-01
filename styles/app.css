@@ -348,3 +348,9 @@ a { color: var(--link); }
   background: color-mix(in srgb, var(--zone) 4%, transparent);
   padding-right: var(--space-3);
 }
+
+/* ---- Hover states ---- */
+.field:hover { border-color: var(--text-muted); }
+.subcategory__head:hover { background: var(--surface-2); }
+.subcategory[data-open="true"] .subcategory__head:hover { background: color-mix(in srgb, var(--zone) 18%, transparent); }
+.segmented__btn:not([aria-pressed="true"]):hover { background: var(--surface-2); }
