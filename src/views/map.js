@@ -22,8 +22,10 @@ const escapeHtml = (s) =>
   s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
 export function renderMap(store, data) {
-  const { mapCategory } = store.get();
-  return mapCategory ? renderCategoryLevel(store, data) : renderOverview(store, data);
+  const { mapCategory, filters } = store.get();
+  if (mapCategory) return renderCategoryLevel(store, data);
+  if (anyActive(filters)) return renderFilteredExpanded(store, data);
+  return renderOverview(store, data);
 }
 
 /* ---- overview ---- */
@@ -202,6 +204,116 @@ function renderCategoryLevel(store, data) {
   );
   el.querySelectorAll("[data-tool]").forEach((g) =>
     activate(g, () => store.set({ selectedToolId: g.dataset.tool }), pz),
+  );
+  return el;
+}
+
+/* ---- filtered: every matching category -> subcategory -> tool at once ---- */
+
+function renderFilteredExpanded(store, data) {
+  const { locale, selectedToolId, filters } = store.get();
+
+  // Gather only what matches the active filters.
+  const groups = [];
+  for (const cat of data.taxonomy.categories) {
+    const subs = [];
+    for (const sub of cat.subcategories) {
+      const tools = (data.toolsBySub.get(subKey(cat.id, sub.id)) ?? []).filter((tl) =>
+        matchesFilters(tl, filters, data.zoneOf),
+      );
+      if (tools.length) subs.push({ sub, tools });
+    }
+    if (subs.length) {
+      groups.push({ cat, subs, count: subs.reduce((n, s) => n + s.tools.length, 0) });
+    }
+  }
+
+  const total = groups.reduce((n, g) => n + g.count, 0);
+
+  // layout
+  const MW = 1180;
+  const RH = 38;
+  const NH = 30;
+  const T = 24;
+  const CAT_X = 30;
+  const CAT_W = 250;
+  const SUB_X = 360;
+  const SUB_W = 300;
+  const TOOL_X = 740;
+  const TOOL_W = 320;
+  const SPINE1 = 335;
+  const SPINE2 = 715;
+  const rowY = (i) => T + i * RH;
+  const midY = (i) => rowY(i) + NH / 2;
+
+  const links = [];
+  const nodes = [];
+  let row = 0;
+
+  for (const { cat, subs, count } of groups) {
+    const accent = data.taxonomy.zones[cat.zone].accent;
+    const catStart = row;
+    const subMids = [];
+
+    for (const { sub, tools } of subs) {
+      const subStart = row;
+      for (const tool of tools) {
+        const y = rowY(row);
+        const on = tool.id === selectedToolId;
+        nodes.push(`<g class="map-node${on ? " map-node--on" : ""}" data-tool="${tool.id}"
+             style="--zone:${accent}" role="button" tabindex="0" aria-label="${escapeHtml(tool.name)}">
+          <rect class="map-node__box" x="${TOOL_X}" y="${y}" width="${TOOL_W}" height="${NH}" rx="8"/>
+          <circle cx="${TOOL_X + 13}" cy="${midY(row)}" r="3.5" fill="${LIC_COLOR[tool.license] || "#888"}"/>
+          <text class="map-node__label map-tool__label" x="${TOOL_X + 24}" y="${midY(row) + 4}">${escapeHtml(tool.name)}${tool.flagship ? " ★" : ""}</text>
+        </g>`);
+        row++;
+      }
+      const subMid = (subStart + row - 1) / 2;
+      subMids.push(subMid);
+      // subcategory node + links to its tools
+      for (let r = subStart; r < row; r++) {
+        links.push(`<path class="map-link" style="stroke:${accent}" d="M${SUB_X + SUB_W} ${midY(subMid)} H${SPINE2} V${midY(r)} H${TOOL_X}"/>`);
+      }
+      nodes.push(`<g style="--zone:${accent}">
+        <rect class="map-node__box" x="${SUB_X}" y="${rowY(subMid)}" width="${SUB_W}" height="${NH}" rx="8"/>
+        <text class="map-node__label" x="${SUB_X + 14}" y="${midY(subMid) + 4}">${escapeHtml(t(locale, `subcategory.${sub.id}`))}</text>
+        <text class="map-node__count" x="${SUB_X + SUB_W - 12}" y="${midY(subMid) + 4}" text-anchor="end">${tools.length}</text>
+      </g>`);
+    }
+
+    const catMid = (catStart + row - 1) / 2;
+    for (const sm of subMids) {
+      links.push(`<path class="map-link" style="stroke:${accent}" d="M${CAT_X + CAT_W} ${midY(catMid)} H${SPINE1} V${midY(sm)} H${SUB_X}"/>`);
+    }
+    nodes.push(`<g class="map-hub--cat" style="--zone:${accent}" role="button" tabindex="0"
+         data-category="${cat.id}" aria-label="${escapeHtml(t(locale, `category.${cat.id}`))}">
+      <rect class="map-node__box" x="${CAT_X}" y="${rowY(catMid) - 6}" width="${CAT_W}" height="${NH + 12}" rx="10" style="stroke-width:2"/>
+      <circle class="map-node__dot" cx="${CAT_X + 16}" cy="${midY(catMid)}" r="4.5"/>
+      <text class="map-hub__title" x="${CAT_X + 30}" y="${midY(catMid) + 4}" style="font-size:14px">${escapeHtml(t(locale, `category.${cat.id}`))}</text>
+      <text class="map-node__count" x="${CAT_X + CAT_W - 12}" y="${midY(catMid) + 4}" text-anchor="end">${count}</text>
+    </g>`);
+
+    row += 1; // gap between categories
+  }
+
+  const H = Math.max(rowY(row), 200) + 20;
+  const svg = `<svg class="map-svg" viewBox="0 0 ${MW} ${H}" xmlns="http://www.w3.org/2000/svg">
+    ${links.join("")}${nodes.join("")}
+  </svg>`;
+
+  const head = `<p class="map-crumb">${t(locale, "filter.title")}: ${total} ${t(locale, "filter.results")}</p>`;
+  const body = groups.length
+    ? `<div class="map-canvas">${svg}</div>`
+    : `<p class="map-hint">${t(locale, "view.noResults")}</p>`;
+
+  const el = wrap(head + body);
+  if (!groups.length) return el;
+  const pz = panZoom(el.querySelector(".map-canvas"));
+  el.querySelectorAll("[data-tool]").forEach((g) =>
+    activate(g, () => store.set({ selectedToolId: g.dataset.tool }), pz),
+  );
+  el.querySelectorAll("[data-category]").forEach((g) =>
+    activate(g, () => store.set({ mapCategory: g.dataset.category, mapSubcategory: null }), pz),
   );
   return el;
 }
