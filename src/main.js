@@ -11,6 +11,7 @@ import { loadLocales, t } from "./i18n.js";
 import { buildIndex } from "./search.js";
 import { buildGlossaryMatcher } from "./glossary.js";
 import { renderControls } from "./views/controls.js";
+import { renderFilters } from "./views/filters.js";
 import { renderTree, subKey } from "./views/tree.js";
 import { renderPanel } from "./views/panel.js";
 
@@ -70,6 +71,14 @@ async function boot() {
     theme: "dark",
     branchMode: "single", // "single" = opening a category closes the others
     query: "",
+    filters: {
+      license: new Set(),
+      platform: new Set(),
+      level: new Set(),
+      zone: new Set(),
+      github: false,
+      flagship: false,
+    },
     openCategories: new Set(),
     openSubcategories: new Set(),
     selectedToolId: null,
@@ -77,6 +86,7 @@ async function boot() {
 
   const mounts = {
     controls: document.getElementById("controls"),
+    filters: document.getElementById("filters"),
     tree: document.getElementById("tree"),
     panel: document.getElementById("panel"),
   };
@@ -124,6 +134,7 @@ function render(store, data, mounts) {
   }
 
   replace(mounts.controls, renderControls(store, data));
+  replace(mounts.filters, renderFilters(store, data));
   replace(mounts.tree, renderTree(store, data));
   replace(mounts.panel, renderPanel(store, data));
 
