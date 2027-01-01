@@ -7996,5 +7996,387 @@
         "freeVersion": "Free for private/personal use; commercial use requires a paid license."
       }
     }
+  },
+  {
+    "id": "censys",
+    "category": "osint",
+    "subcategory": "domains",
+    "name": "Censys",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "organization",
+      "individual"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://censys.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "shodan",
+      "amass"
+    ],
+    "tags": [
+      "osint",
+      "attack-surface",
+      "recon",
+      "certificates",
+      "internet-scan"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un buscador que rastrea y cataloga de forma continua todo lo que está expuesto en internet: hosts, servicios, puertos abiertos, certificados TLS y dominios. Lanzas consultas sobre ese índice para ver qué equipos y servicios existen en una organización y cómo están configurados, una referencia junto a Shodan.",
+        "legitimateUse": "Ver qué activos de tu propia organización o dominio están expuestos en internet para reducir tu superficie de ataque.",
+        "freeVersion": "Cuenta Free (0 USD) con créditos mensuales limitados y acceso a datos básicos de hosts, servicios y certificados; suficiente para investigaciones puntuales y aprender.",
+        "price": "De pago por suscripción para uso intensivo (planes autoservicio Starter/Starter Pro y niveles Enterprise por venta). Censys cambió su modelo de precios y créditos a finales de 2026; consultado el 01/01/2027 en censys.com, confirma en la web antes de contratar."
+      },
+      "en": {
+        "summary": "A search engine that continuously scans and catalogues everything exposed on the internet: hosts, services, open ports, TLS certificates and domains. You run queries against that index to see which machines and services an organisation has and how they are configured, a reference alongside Shodan.",
+        "legitimateUse": "See which of your own organisation's or domain's assets are exposed on the internet to reduce your attack surface.",
+        "freeVersion": "Free account (USD 0) with limited monthly credits and access to basic host, service and certificate data; enough for one-off investigations and learning.",
+        "price": "Paid subscription for heavy use (self-serve Starter/Starter Pro plans and Enterprise tiers via sales). Censys changed its pricing and credit model in late 2026; checked 2027-01-01 at censys.com, confirm on the site before buying."
+      }
+    }
+  },
+  {
+    "id": "crt-sh",
+    "category": "osint",
+    "subcategory": "domains",
+    "name": "crt.sh",
+    "license": "free",
+    "github": false,
+    "appliesTo": [
+      "organization",
+      "individual"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://crt.sh",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "censys",
+      "subfinder",
+      "amass"
+    ],
+    "tags": [
+      "osint",
+      "certificate-transparency",
+      "subdomains",
+      "recon"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un servicio web que consulta los registros de Certificate Transparency, donde quedan apuntados públicamente todos los certificados TLS que se emiten. Buscando un dominio obtienes la lista de certificados emitidos para él y, con ellos, subdominios que quizá no sabías que estaban publicados.",
+        "legitimateUse": "Descubrir subdominios y certificados de tu propio dominio para tener un inventario completo de lo que expones."
+      },
+      "en": {
+        "summary": "A web service that queries the Certificate Transparency logs, where every TLS certificate issued is publicly recorded. Searching a domain returns the certificates issued for it and, with them, subdomains you may not have known were published.",
+        "legitimateUse": "Discover subdomains and certificates of your own domain to get a complete inventory of what you expose."
+      }
+    }
+  },
+  {
+    "id": "networkminer",
+    "category": "network-analysis",
+    "subcategory": "capture",
+    "name": "NetworkMiner",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.netresec.com/?page=NetworkMiner",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "wireshark",
+      "tcpdump"
+    ],
+    "tags": [
+      "network-forensics",
+      "pcap",
+      "nfat",
+      "passive-analysis"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta de análisis forense de red (NFAT) que trabaja de forma pasiva sobre una captura. Abres un fichero .pcap y reconstruye automáticamente los hosts que aparecían, las sesiones, los ficheros e imágenes transferidos e incluso credenciales, presentándolo todo ordenado por host en lugar de paquete a paquete.",
+        "legitimateUse": "Analizar capturas de tu propia red para investigar un incidente y comprobar qué información viaja sin cifrar.",
+        "freeVersion": "Edición libre y de código abierto: analiza capturas .pcap/.pcapng con algunas limitaciones frente a la versión Professional (geolocalización, identificación de protocolo independiente del puerto, scripting, etc.).",
+        "price": "NetworkMiner Professional, pago único (en torno a 1.300 USD por licencia). Consultado el 01/01/2027 en netresec.com/?page=BuyNetworkMiner."
+      },
+      "en": {
+        "summary": "A network forensic analysis tool (NFAT) that works passively on a capture. You open a .pcap file and it automatically reconstructs the hosts that appeared, the sessions, the transferred files and images and even credentials, presenting everything organised by host rather than packet by packet.",
+        "legitimateUse": "Analyse captures from your own network to investigate an incident and check what information travels unencrypted.",
+        "freeVersion": "Free and open-source edition: analyses .pcap/.pcapng captures with some limits versus the Professional version (geolocation, port-independent protocol identification, scripting, etc.).",
+        "price": "NetworkMiner Professional, one-off purchase (around USD 1,300 per license). Checked 2027-01-01 at netresec.com/?page=BuyNetworkMiner."
+      }
+    }
+  },
+  {
+    "id": "arkime",
+    "category": "network-analysis",
+    "subcategory": "capture",
+    "name": "Arkime",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "organization",
+      "individual"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://arkime.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "wireshark",
+      "zeek"
+    ],
+    "tags": [
+      "full-packet-capture",
+      "network-forensics",
+      "indexing",
+      "nsm"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un sistema de captura completa de paquetes a gran escala (antes Moloch). Registra todo el tráfico de red, lo indexa y lo almacena, y ofrece una interfaz web para buscar y examinar ese histórico después, de modo que puedes volver sobre conexiones pasadas durante una investigación.",
+        "legitimateUse": "Tener captura y retención del tráfico de tu propia red para investigar incidentes y hacer búsquedas retrospectivas con permiso."
+      },
+      "en": {
+        "summary": "A large-scale full packet capture system (formerly Moloch). It records all network traffic, indexes and stores it, and offers a web interface to search and examine that history later, so you can go back over past connections during an investigation.",
+        "legitimateUse": "Keep capture and retention of your own network's traffic to investigate incidents and run retrospective searches, with authorisation."
+      }
+    }
+  },
+  {
+    "id": "hping3",
+    "category": "network-analysis",
+    "subcategory": "packet-crafting",
+    "name": "hping3",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/antirez/hping",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "scapy",
+      "nmap"
+    ],
+    "tags": [
+      "packet-crafting",
+      "tcp-ip",
+      "firewall-testing",
+      "network"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un ensamblador y analizador de paquetes TCP/IP por línea de comandos. Te deja construir y enviar paquetes a medida (con las banderas, puertos y tamaños que elijas) y observar las respuestas, lo que sirve para sondear reglas de firewall, descubrir rutas y estudiar cómo reacciona una pila de red.",
+        "legitimateUse": "Probar el firewall y la pila de red de tus propios sistemas enviando paquetes personalizados en un laboratorio o con permiso."
+      },
+      "en": {
+        "summary": "A command-line TCP/IP packet assembler and analyser. It lets you build and send custom packets (with the flags, ports and sizes you choose) and watch the responses, useful for probing firewall rules, discovering routes and studying how a network stack reacts.",
+        "legitimateUse": "Test the firewall and network stack of your own systems by sending custom packets in a lab or with permission."
+      }
+    }
+  },
+  {
+    "id": "gnupg",
+    "category": "privacy",
+    "subcategory": "encryption",
+    "name": "GnuPG (GPG)",
+    "license": "free",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://gnupg.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "keepassxc",
+      "veracrypt"
+    ],
+    "tags": [
+      "encryption",
+      "openpgp",
+      "signing",
+      "public-key"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es la implementación libre de referencia del estándar OpenPGP. Con criptografía de clave pública te permite cifrar y descifrar ficheros y mensajes y firmar digitalmente datos o software; cada persona tiene una clave pública (que comparte) y una privada (que guarda), base de buena parte del cifrado de correo y la verificación de paquetes.",
+        "legitimateUse": "Cifrar tus propios ficheros y correos y firmar tu software para garantizar su confidencialidad e integridad."
+      },
+      "en": {
+        "summary": "The reference free implementation of the OpenPGP standard. Using public-key cryptography it lets you encrypt and decrypt files and messages and digitally sign data or software; each person has a public key (shared) and a private key (kept), the basis of much email encryption and package verification.",
+        "legitimateUse": "Encrypt your own files and emails and sign your software to guarantee its confidentiality and integrity."
+      }
+    }
+  },
+  {
+    "id": "cryptomator",
+    "category": "privacy",
+    "subcategory": "encryption",
+    "name": "Cryptomator",
+    "license": "freemium",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop",
+      "mobile"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://cryptomator.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "veracrypt",
+      "gnupg"
+    ],
+    "tags": [
+      "encryption",
+      "cloud",
+      "client-side",
+      "vaults"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta que crea 'bóvedas' cifradas para tus ficheros antes de que lleguen a la nube. Cifra cada archivo de forma individual y transparente, de modo que en tu Drive, Dropbox u OneDrive solo se almacena contenido cifrado mientras tú trabajas con los ficheros como en una carpeta normal.",
+        "legitimateUse": "Proteger tus propios datos en servicios de nube de terceros manteniendo tú el control de las claves.",
+        "freeVersion": "Las apps de escritorio (Windows, macOS, Linux) son libres y gratuitas (GPL); en móvil el modelo es freemium: gratis en solo-lectura y desbloqueo de escritura mediante compra única.",
+        "price": "En móvil (iOS/Android), desbloqueo de escritura de pago (compra única, el importe varía por plataforma y región). Consultado el 01/01/2027 en cryptomator.org/pricing."
+      },
+      "en": {
+        "summary": "A tool that creates encrypted 'vaults' for your files before they reach the cloud. It encrypts each file individually and transparently, so your Drive, Dropbox or OneDrive only stores encrypted content while you work with the files as in a normal folder.",
+        "legitimateUse": "Protect your own data in third-party cloud services while keeping control of the keys yourself.",
+        "freeVersion": "The desktop apps (Windows, macOS, Linux) are free and open source (GPL); on mobile the model is freemium: free in read-only, with write access unlocked via a one-off purchase.",
+        "price": "On mobile (iOS/Android), paid write unlock (one-off purchase; amount varies by platform and region). Checked 2027-01-01 at cryptomator.org/pricing."
+      }
+    }
+  },
+  {
+    "id": "whonix",
+    "category": "privacy",
+    "subcategory": "anonymity",
+    "name": "Whonix",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.whonix.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "tor",
+      "tails"
+    ],
+    "tags": [
+      "anonymity",
+      "tor",
+      "operating-system",
+      "isolation"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un sistema operativo orientado al anonimato que se ejecuta como dos máquinas virtuales: una pasarela que enruta todo por Tor y una estación de trabajo aislada sin acceso directo a la red. Gracias a esa separación, aunque una aplicación esté comprometida no puede conocer tu IP real ni saltarse Tor.",
+        "legitimateUse": "Proteger tu propio anonimato y el de trabajo sensible frente a fugas de tu IP real."
+      },
+      "en": {
+        "summary": "An anonymity-focused operating system that runs as two virtual machines: a gateway that routes everything through Tor and an isolated workstation with no direct network access. Thanks to that separation, even if an application is compromised it cannot learn your real IP or bypass Tor.",
+        "legitimateUse": "Protect your own anonymity and that of sensitive work against leaks of your real IP."
+      }
+    }
+  },
+  {
+    "id": "mullvad-browser",
+    "category": "privacy",
+    "subcategory": "browser",
+    "name": "Mullvad Browser",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://mullvad.net/browser",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "tor",
+      "ublock-origin"
+    ],
+    "tags": [
+      "privacy",
+      "anti-fingerprinting",
+      "browser",
+      "no-telemetry"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un navegador de escritorio centrado en la privacidad, desarrollado por Mullvad junto al Tor Project. Reduce el fingerprinting haciendo que todos los usuarios presenten una huella lo más parecida posible y viene sin telemetría ni rastreadores; es como el navegador de Tor pero pensado para usarse con una VPN (o sin ella) en lugar de con la red Tor.",
+        "legitimateUse": "Reducir tu propio rastro y tu exposición al rastreo al navegar, sin depender de la red Tor."
+      },
+      "en": {
+        "summary": "A privacy-focused desktop browser developed by Mullvad together with the Tor Project. It reduces fingerprinting by making all users present as similar a fingerprint as possible and ships with no telemetry or trackers; it is like the Tor Browser but meant to be used with a VPN (or none) instead of the Tor network.",
+        "legitimateUse": "Reduce your own footprint and tracking exposure while browsing, without relying on the Tor network."
+      }
+    }
   }
 ]
