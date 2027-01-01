@@ -52,7 +52,7 @@ export function renderHeaderControls(store) {
  * and the two segmented view controls (open/close all, single/multi).
  */
 export function renderToolbar(store, data) {
-  const { locale, branchMode, query, filters, filtersOpen } = store.get();
+  const { locale, view, branchMode, query, filters, filtersOpen, mapFocus } = store.get();
 
   const q = query.trim();
   const tools = q ? search(data.index, query).slice(0, 14) : [];
@@ -81,6 +81,15 @@ export function renderToolbar(store, data) {
            stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 5 L7 9 L11 5"/></svg>
     </button>
 
+    ${
+      view === "map"
+        ? `<button type="button" class="filters-btn focus-btn" data-focus-toggle aria-pressed="${mapFocus}">
+      <svg class="icon"><use href="#icon-${mapFocus ? "compress" : "expand"}"></use></svg>
+      <span>${t(locale, mapFocus ? "view.focusOff" : "view.focusOn")}</span>
+    </button>`
+        : ""
+    }
+
     <div class="toolbar__views">
       <div class="segmented" role="group" aria-label="${t(locale, "controls.treeActions")}">
         <button type="button" class="segmented__btn" data-tree="expand">${t(locale, "controls.expandAll")}</button>
@@ -107,6 +116,9 @@ export function renderToolbar(store, data) {
   );
   el.querySelector("[data-filters-toggle]").addEventListener("click", () =>
     store.set({ filtersOpen: !filtersOpen }),
+  );
+  el.querySelector("[data-focus-toggle]")?.addEventListener("click", () =>
+    store.set({ mapFocus: !mapFocus }),
   );
   el.querySelectorAll("[data-tree]").forEach((btn) =>
     btn.addEventListener("click", () => setAll(store, data, btn.dataset.tree === "expand")),

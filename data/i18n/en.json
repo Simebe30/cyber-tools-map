@@ -258,6 +258,8 @@
     "backMap": "Back to the map",
     "noResults": "No tool matches the filters.",
     "root": "Tools",
-    "subcategories": "subcategories"
+    "subcategories": "subcategories",
+    "focusOn": "Expand map",
+    "focusOff": "Exit"
   }
 }
