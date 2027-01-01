@@ -8,8 +8,7 @@ licence and platforms, and a link to the official site.
 Built as an educational portfolio project. Only use the listed tools on your own
 systems or with explicit authorization.
 
-<!-- Add a screenshot or a short GIF of the map here, e.g.:
-![Cyber Tools Map](assets/screenshot.png) -->
+![Cyber Tools Map — map overview](assets/screenshot.png)
 
 ## Features
 
