@@ -22,6 +22,14 @@ const LIC_COLOR = { free: "#2BBE8E", freemium: "#E0952B", paid: "#D6409F" };
 const nodeWidth = (label, { lead = 42, min = 170 } = {}) =>
   Math.max(min, Math.round(lead + (label ? label.length : 0) * 8.8 + 16));
 
+/** The map frame: the three zone colours, or a single zone when one is open. */
+const zoneGradient = (data) => {
+  const z = data.taxonomy.zones;
+  return `linear-gradient(90deg, ${z.transversal.accent}, ${z.defensive.accent}, ${z.offensive.accent})`;
+};
+const frameWrap = (frame, inner) =>
+  `<div class="map-frame" style="--frame:${frame}"><div class="map-canvas">${inner}</div></div>`;
+
 const escapeHtml = (s) =>
   s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
@@ -103,7 +111,7 @@ function renderOverview(store, data) {
     ${right.map((c, i) => node(c, i, "right")).join("")}
   </svg>`;
 
-  const el = wrap(`<div class="map-canvas">${svg}</div>
+  const el = wrap(`${frameWrap(zoneGradient(data), svg)}
     <p class="map-hint">${t(locale, "view.hint")}</p>`);
   const pz = panZoom(el.querySelector(".map-canvas"));
   el.querySelectorAll("[data-category]").forEach((g) =>
@@ -240,7 +248,7 @@ function renderCategoryLevel(store, data) {
       ${mapSubcategory ? `<span class="map-crumbs__sep">›</span><span class="map-crumbs__cur">${escapeHtml(t(locale, `subcategory.${mapSubcategory}`))}</span>` : ""}
     </nav>`;
 
-  const el = wrap(`${crumb}<div class="map-canvas">${svg}</div>`);
+  const el = wrap(`${crumb}${frameWrap(accent, svg)}`);
   el.querySelector('[data-crumb="overview"]').addEventListener("click", () =>
     store.set({ mapCategory: null, mapSubcategory: null }),
   );
@@ -371,7 +379,7 @@ function renderFilteredExpanded(store, data) {
 
   const head = `<p class="map-crumb">${t(locale, "filter.title")}: ${total} ${t(locale, "filter.results")}</p>`;
   const body = groups.length
-    ? `<div class="map-canvas">${svg}</div>`
+    ? frameWrap(zoneGradient(data), svg)
     : `<p class="map-hint">${t(locale, "view.noResults")}</p>`;
 
   const el = wrap(head + body);

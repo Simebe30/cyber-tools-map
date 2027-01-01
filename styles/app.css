@@ -577,3 +577,16 @@ a { color: var(--link); }
 }
 @keyframes sheet-up { from { transform: translateY(100%); } to { transform: translateY(0); } }
 @media (prefers-reduced-motion: reduce) { #panel .panel { animation: none; } }
+
+/* ---- Map frame: three-zone colours, or the open zone's colour ---- */
+.map-frame { padding: 3px; border-radius: 16px; background: var(--frame, var(--border)); }
+.map-frame .map-canvas { border-radius: 13px; }
+
+/* ---- Tree: apply the identity (top accent bar + mono labels) ---- */
+#tree::before {
+  content: ""; display: block; height: 3px; border-radius: 2px; margin-bottom: var(--space-3);
+  background: linear-gradient(90deg, #9333EA, #2563EB, #EA580C);
+}
+.category__head, .category__count, .subcategory__name, .subcategory__count {
+  font-family: var(--font-mono);
+}
