@@ -137,7 +137,8 @@
     "anti-facial": "Anti facial-recognition",
     "guides": "Guides",
     "vulnerable-apps": "Vulnerable apps & machines",
-    "distros-vms": "Distros & VMs"
+    "distros-vms": "Distros & VMs",
+    "platforms": "Practice platforms"
   },
   "applies": {
     "organization": "Organization",
@@ -158,7 +159,7 @@
     "defense": "Monitor and harden systems: SIEM, intrusion detection, hardening and deception.",
     "reversing": "Understand a binary or malware from the inside: disassemblers, debuggers and analysis environments.",
     "privacy": "Protect your identity and data: encryption, anonymity, communications and anti-forensics.",
-    "labs": "Deliberately vulnerable environments to practise legally.",
+    "labs": "Environments and platforms to practise legally.",
     "work-environments": "Ready-to-use systems and distributions for security work."
   },
   "subcategoryDesc": {
@@ -220,6 +221,7 @@
     "anti-facial": "Protect yourself from facial recognition.",
     "guides": "Privacy guides and resources.",
     "vulnerable-apps": "Vulnerable applications and machines to practise on.",
-    "distros-vms": "Security distributions and virtual machines."
+    "distros-vms": "Security distributions and virtual machines.",
+    "platforms": "Hosted online platforms to practise on: machines, challenges and learning paths."
   }
 }

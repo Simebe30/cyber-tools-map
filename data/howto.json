@@ -1047,10 +1047,10 @@
     ]
   },
   "vulnerable-apps": {
-    "icons": [
-      "hi-box",
-      "hi-bug",
-      "hi-check"
+    "scenes": [
+      "sc-vulnapp-1",
+      "sc-vulnapp-2",
+      "sc-vulnapp-3"
     ],
     "es": [
       "Despliegas la app o máquina vulnerable",
@@ -1064,10 +1064,10 @@
     ]
   },
   "distros-vms": {
-    "icons": [
-      "hi-box",
-      "hi-terminal",
-      "hi-check"
+    "scenes": [
+      "sc-distro-1",
+      "sc-distro-2",
+      "sc-distro-3"
     ],
     "es": [
       "Descargas la distro o VM",
@@ -1078,6 +1078,23 @@
       "You download the distro or VM",
       "You boot it with everything preinstalled",
       "You work with the tools ready"
+    ]
+  },
+  "platforms": {
+    "scenes": [
+      "sc-platf-1",
+      "sc-platf-2",
+      "sc-platf-3"
+    ],
+    "es": [
+      "Eliges una máquina o reto",
+      "Te conectas al laboratorio (VPN o caja en la nube)",
+      "La comprometes y capturas la flag"
+    ],
+    "en": [
+      "You pick a machine or challenge",
+      "You connect to the lab (VPN or cloud box)",
+      "You compromise it and capture the flag"
     ]
   }
 }
