@@ -122,6 +122,8 @@ function renderSubcategory(store, data, cat, sub, accent) {
     btn.type = "button";
     btn.className = "tool-link";
     btn.innerHTML = `
+      <span class="tool-link__dot tool-link__dot--${tool.license}"
+            title="${t(locale, `license.${tool.license}`)}" aria-hidden="true"></span>
       <span class="tool-link__name">${tool.name}</span>
       ${tool.flagship ? '<span class="tool-link__flag">★</span>' : ""}`;
     btn.addEventListener("click", () => store.set({ selectedToolId: tool.id }));
