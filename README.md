@@ -10,11 +10,6 @@ systems or with explicit authorization.
 
 ![Cyber Tools Map — map overview](assets/screenshot.png)
 
-<p align="center">
-  <img src="assets/screenshot-detail.png" alt="A category drilled in, with a tool card open" width="49%" />
-  <img src="assets/screenshot-tree.png" alt="Tree view" width="49%" />
-</p>
-
 ## Features
 
 - **Map view** — a pannable, zoomable canvas: a central hub branches to the 16
@@ -35,6 +30,17 @@ systems or with explicit authorization.
 
 Content: 207 verified tools, a 165-term glossary, and original "how it works"
 illustrations for every subcategory.
+
+## Screenshots
+
+|  |  |
+| --- | --- |
+| **Category drill-down** — subcategories, an illustrated "how it works" and a tool card | **Tree view** — the same content as an accordion |
+| ![Category drill-down](assets/screenshot-detail.png) | ![Tree view](assets/screenshot-tree.png) |
+| **Search** — grouped, colour-coded results that jump to the tool on the map | **Filters** — by licence, platform, level, zone, GitHub and flagship |
+| ![Search](assets/shot-search.png) | ![Filters](assets/shot-filters.png) |
+| **Focus mode** — just the search and an enlarged map | **Mobile** — the tool card opens as a bottom sheet |
+| ![Focus mode](assets/shot-focus.png) | ![Mobile](assets/shot-mobile.png) |
 
 ## Stack
 
