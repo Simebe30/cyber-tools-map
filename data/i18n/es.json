@@ -255,6 +255,8 @@
     "toggle": "Vista",
     "back": "Volver",
     "backMap": "Volver al mapa",
-    "noResults": "Ninguna herramienta cumple los filtros."
+    "noResults": "Ninguna herramienta cumple los filtros.",
+    "root": "Herramientas",
+    "subcategories": "subcategorías"
   }
 }
