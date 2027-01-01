@@ -501,7 +501,7 @@ a { color: var(--link); }
 
 /* ---- Map: merged category card (hub + description) ---- */
 .map-catcard {
-  box-sizing: border-box; height: 100%; padding: 12px 14px;
+  box-sizing: border-box; padding: 12px 14px;
   border: 1.5px solid var(--zone); border-radius: 14px;
   background: color-mix(in srgb, var(--zone) 10%, var(--surface-2));
 }

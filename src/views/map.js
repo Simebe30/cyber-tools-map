@@ -145,7 +145,7 @@ function renderCategoryLevel(store, data) {
   const BOX_H = 152;
   const MID = NH / 2;
   const catDesc = t(locale, `categoryDesc.${cat.id}`);
-  const catCardH = Math.max(120, 58 + Math.ceil(catDesc.length / 30) * 17);
+  const catCardH = Math.max(140, 62 + Math.ceil(catDesc.length / 26) * 18);
   const hubMid = T + catCardH / 2;
 
   // Stack the subcategories; the selected one gets a detail box inserted right
@@ -254,6 +254,25 @@ function renderCategoryLevel(store, data) {
   el.querySelectorAll("[data-tool]").forEach((g) =>
     activate(g, () => store.set({ selectedToolId: g.dataset.tool }), pz),
   );
+
+  // The card height is only an estimate; once it's laid out, measure the real
+  // content height and grow the box (and the canvas) so the text never clips.
+  requestAnimationFrame(() => {
+    const card = el.querySelector(".map-catcard");
+    const fo = card?.closest("foreignObject");
+    const svgEl = el.querySelector(".map-svg");
+    if (!card || !fo || !svgEl) return;
+    const need = Math.ceil(card.scrollHeight) + 2;
+    if (need <= Number(fo.getAttribute("height"))) return;
+    fo.setAttribute("height", String(need));
+    const vb = svgEl.getAttribute("viewBox").split(" ");
+    const bottom = T + need + 24;
+    if (bottom > Number(vb[3])) {
+      vb[3] = String(bottom);
+      svgEl.setAttribute("viewBox", vb.join(" "));
+    }
+  });
+
   return el;
 }
 
