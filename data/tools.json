@@ -7168,5 +7168,833 @@
         "legitimateUse": "Check, in an authorised assessment of your own site, whether a WAF is in front and of what type, to tune your later tests."
       }
     }
+  },
+  {
+    "id": "graylog",
+    "category": "defense",
+    "subcategory": "siem",
+    "name": "Graylog",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.graylog.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "wazuh",
+      "elastic-security"
+    ],
+    "tags": [
+      "siem",
+      "logs",
+      "detection",
+      "open-source"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma de código abierto para centralizar, buscar y alertar sobre logs de toda tu infraestructura. Recoge los registros de servidores, aplicaciones y dispositivos, los normaliza y te deja construir búsquedas, paneles y reglas de alerta, funcionando como un SIEM ligero y accesible.",
+        "legitimateUse": "Centralizar los logs de tu propia organización para detectar antes incidentes y tener trazabilidad de lo que ocurre en tus sistemas."
+      },
+      "en": {
+        "summary": "An open-source platform to centralise, search and alert on logs from your whole infrastructure. It collects records from servers, applications and devices, normalises them and lets you build searches, dashboards and alert rules, working as a lightweight, accessible SIEM.",
+        "legitimateUse": "Centralise your own organisation's logs to detect incidents sooner and keep traceability of what happens in your systems."
+      }
+    }
+  },
+  {
+    "id": "microsoft-sentinel",
+    "category": "defense",
+    "subcategory": "siem",
+    "name": "Microsoft Sentinel",
+    "license": "paid",
+    "github": false,
+    "appliesTo": [
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://azure.microsoft.com/products/microsoft-sentinel",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "splunk",
+      "elastic-security"
+    ],
+    "tags": [
+      "siem",
+      "soar",
+      "cloud",
+      "detection"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es el SIEM y SOAR en la nube de Microsoft (sobre Azure). Ingiere registros de tus sistemas y servicios cloud, aplica analítica y reglas para detectar amenazas y permite automatizar la respuesta. Es una referencia en entornos empresariales, especialmente si ya usas el ecosistema Microsoft.",
+        "legitimateUse": "Vigilar de forma centralizada la seguridad de tu organización en la nube, detectando y respondiendo a amenazas sobre tus propios datos y sistemas.",
+        "price": "De pago, modelo por consumo (según volumen de datos ingeridos/analizados, con niveles y compromisos); parte de los datos de ciertas fuentes pueden estar exentos. Consultado el 01/01/2027 en azure.microsoft.com/products/microsoft-sentinel."
+      },
+      "en": {
+        "summary": "Microsoft's cloud-native SIEM and SOAR (on Azure). It ingests logs from your systems and cloud services, applies analytics and rules to detect threats, and lets you automate response. It is a reference in enterprise environments, especially if you already use the Microsoft ecosystem.",
+        "legitimateUse": "Centrally monitor your organisation's security in the cloud, detecting and responding to threats across your own data and systems.",
+        "price": "Paid, consumption-based (by volume of data ingested/analysed, with tiers and commitments); some data from certain sources may be exempt. Checked 2027-01-01 at azure.microsoft.com/products/microsoft-sentinel."
+      }
+    }
+  },
+  {
+    "id": "openscap",
+    "category": "defense",
+    "subcategory": "hardening",
+    "name": "OpenSCAP",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.open-scap.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "lynis"
+    ],
+    "tags": [
+      "hardening",
+      "compliance",
+      "scap",
+      "audit"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un conjunto de herramientas de código abierto para auditar el cumplimiento y el bastionado de sistemas siguiendo el estándar SCAP. Comprueba la configuración de un equipo contra guías y perfiles de seguridad (por ejemplo, de CIS o DISA STIG) y genera informes de qué cumple y qué no, con recomendaciones.",
+        "legitimateUse": "Evaluar tus propios sistemas contra guías de bastionado reconocidas para encontrar configuraciones inseguras y corregirlas de forma trazable."
+      },
+      "en": {
+        "summary": "An open-source toolset to audit system compliance and hardening following the SCAP standard. It checks a system's configuration against security guides and profiles (for example CIS or DISA STIG) and reports what passes and what fails, with recommendations.",
+        "legitimateUse": "Assess your own systems against recognised hardening guides to find insecure settings and fix them in a traceable way."
+      }
+    }
+  },
+  {
+    "id": "cis-cat",
+    "category": "defense",
+    "subcategory": "hardening",
+    "name": "CIS-CAT",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.cisecurity.org/cybersecurity-tools/cis-cat-pro",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "openscap",
+      "lynis"
+    ],
+    "tags": [
+      "hardening",
+      "cis-benchmarks",
+      "compliance",
+      "audit"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es la herramienta de evaluación de los CIS Benchmarks, las guías de bastionado de referencia del Center for Internet Security. Analiza la configuración de un sistema y mide su grado de cumplimiento frente al benchmark correspondiente (sistema operativo, navegador, servidor…), con una puntuación e informe de desviaciones.",
+        "legitimateUse": "Medir cómo de bien está bastionado tu propio equipo o servidor frente a un estándar reconocido (CIS) y priorizar qué endurecer.",
+        "freeVersion": "CIS-CAT Lite, gratuita: evalúa un conjunto reducido de benchmarks; la versión Pro, con todos los benchmarks y automatización, requiere membresía SecureSuite de pago."
+      },
+      "en": {
+        "summary": "The assessment tool for the CIS Benchmarks, the reference hardening guides from the Center for Internet Security. It analyses a system's configuration and measures its compliance against the relevant benchmark (operating system, browser, server…), with a score and a report of deviations.",
+        "legitimateUse": "Measure how well your own machine or server is hardened against a recognised standard (CIS) and prioritise what to harden.",
+        "freeVersion": "CIS-CAT Lite, free: assesses a limited set of benchmarks; the Pro version, with all benchmarks and automation, requires a paid SecureSuite membership."
+      }
+    }
+  },
+  {
+    "id": "kube-bench",
+    "category": "defense",
+    "subcategory": "hardening",
+    "name": "kube-bench",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/aquasecurity/kube-bench",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "openscap",
+      "trivy"
+    ],
+    "tags": [
+      "hardening",
+      "kubernetes",
+      "cis-benchmarks",
+      "containers"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta que comprueba si un clúster de Kubernetes está configurado de forma segura según el CIS Kubernetes Benchmark. Ejecuta los controles del benchmark sobre los nodos y componentes y te dice qué comprobaciones pasan, fallan o requieren revisión manual.",
+        "legitimateUse": "Auditar tu propio clúster de Kubernetes contra las buenas prácticas de seguridad para cerrar configuraciones peligrosas."
+      },
+      "en": {
+        "summary": "A tool that checks whether a Kubernetes cluster is configured securely according to the CIS Kubernetes Benchmark. It runs the benchmark checks on nodes and components and tells you which checks pass, fail or need manual review.",
+        "legitimateUse": "Audit your own Kubernetes cluster against security best practices to close down dangerous configurations."
+      }
+    }
+  },
+  {
+    "id": "hardeningkitty",
+    "category": "defense",
+    "subcategory": "hardening",
+    "name": "HardeningKitty",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/scipag/HardeningKitty",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "cis-cat",
+      "lynis"
+    ],
+    "tags": [
+      "hardening",
+      "windows",
+      "audit",
+      "powershell"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un script de PowerShell para auditar y aplicar el bastionado de sistemas Windows. Compara la configuración actual con listas de ajustes recomendados, genera una puntuación de bastionado y, si lo indicas, puede aplicar los ajustes para reducir la superficie de ataque.",
+        "legitimateUse": "Revisar y endurecer con criterio la configuración de tus propios equipos Windows para reducir su exposición."
+      },
+      "en": {
+        "summary": "A PowerShell script to audit and apply Windows hardening. It compares the current configuration with lists of recommended settings, produces a hardening score and, if you choose, can apply the settings to reduce the attack surface.",
+        "legitimateUse": "Review and deliberately harden your own Windows machines' configuration to reduce their exposure."
+      }
+    }
+  },
+  {
+    "id": "t-pot",
+    "category": "defense",
+    "subcategory": "deception",
+    "name": "T-Pot",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/telekom-security/tpotce",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "canarytokens",
+      "cowrie"
+    ],
+    "tags": [
+      "honeypot",
+      "deception",
+      "threat-intel",
+      "docker"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma todo-en-uno que despliega decenas de honeypots distintos en contenedores, junto con paneles para visualizar los ataques. Expone servicios falsos que atraen a los atacantes y registra con detalle cómo interactúan, dándote inteligencia sobre qué se está intentando contra ti.",
+        "legitimateUse": "Desplegar señuelos en tu propia red para detectar actividad maliciosa temprano y estudiar las técnicas que se usan contra tus sistemas."
+      },
+      "en": {
+        "summary": "An all-in-one platform that deploys dozens of different honeypots in containers, along with dashboards to visualise attacks. It exposes fake services that lure attackers and records in detail how they interact, giving you intelligence on what is being tried against you.",
+        "legitimateUse": "Deploy decoys in your own network to detect malicious activity early and study the techniques used against your systems."
+      }
+    }
+  },
+  {
+    "id": "cowrie",
+    "category": "defense",
+    "subcategory": "deception",
+    "name": "Cowrie",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/cowrie/cowrie",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "t-pot",
+      "canarytokens"
+    ],
+    "tags": [
+      "honeypot",
+      "ssh",
+      "deception",
+      "logging"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un honeypot que simula servicios SSH y Telnet para atraer y observar a los atacantes. Deja que el intruso 'entre' en un sistema falso, registra todos los comandos que ejecuta e incluso guarda los ficheros que intenta descargar, sin riesgo para tus equipos reales.",
+        "legitimateUse": "Montar un señuelo SSH/Telnet en tu red para detectar intentos de acceso y aprender qué hacen los atacantes al creer que han entrado."
+      },
+      "en": {
+        "summary": "A honeypot that emulates SSH and Telnet services to lure and observe attackers. It lets the intruder 'log in' to a fake system, records every command they run and even saves the files they try to download, with no risk to your real machines.",
+        "legitimateUse": "Set up an SSH/Telnet decoy in your network to detect access attempts and learn what attackers do when they think they are in."
+      }
+    }
+  },
+  {
+    "id": "opencanary",
+    "category": "defense",
+    "subcategory": "deception",
+    "name": "OpenCanary",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/thinkst/opencanary",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "canarytokens",
+      "t-pot"
+    ],
+    "tags": [
+      "honeypot",
+      "deception",
+      "alerting"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un honeypot ligero que levanta servicios falsos (SSH, FTP, SMB, bases de datos…) y te avisa en cuanto alguien interactúa con ellos. Como nadie legítimo debería tocar esos servicios señuelo, cualquier contacto es una señal temprana y muy fiable de que hay actividad sospechosa en tu red.",
+        "legitimateUse": "Colocar señuelos discretos en tu propia red que den una alerta fiable y con pocos falsos positivos en cuanto alguien husmea donde no debe."
+      },
+      "en": {
+        "summary": "A lightweight honeypot that stands up fake services (SSH, FTP, SMB, databases…) and alerts you as soon as someone interacts with them. Since no legitimate user should touch those decoy services, any contact is an early, high-confidence sign of suspicious activity in your network.",
+        "legitimateUse": "Place discreet decoys in your own network that give a reliable, low-false-positive alert as soon as someone probes where they shouldn't."
+      }
+    }
+  },
+  {
+    "id": "chainsaw",
+    "category": "forensics",
+    "subcategory": "win-artifacts",
+    "name": "Chainsaw",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/WithSecureLabs/chainsaw",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "hayabusa",
+      "eric-zimmermans-tools"
+    ],
+    "tags": [
+      "forensics",
+      "windows",
+      "event-logs",
+      "sigma",
+      "threat-hunting"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta rápida para buscar indicios de ataque en los registros de eventos de Windows (EVTX). Aplica reglas Sigma y detecciones propias sobre grandes volúmenes de logs y te saca una línea de hallazgos, acelerando muchísimo la caza de amenazas y el triaje forense.",
+        "legitimateUse": "Revisar los logs de eventos de tus propios equipos Windows para localizar rápidamente señales de compromiso durante una investigación."
+      },
+      "en": {
+        "summary": "A fast tool to search for signs of attack in Windows event logs (EVTX). It applies Sigma rules and built-in detections over large volumes of logs and produces a line-up of findings, greatly speeding up threat hunting and forensic triage.",
+        "legitimateUse": "Review your own Windows machines' event logs to quickly locate signs of compromise during an investigation."
+      }
+    }
+  },
+  {
+    "id": "hayabusa",
+    "category": "forensics",
+    "subcategory": "win-artifacts",
+    "name": "Hayabusa",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/Yamato-Security/hayabusa",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "chainsaw",
+      "eric-zimmermans-tools"
+    ],
+    "tags": [
+      "forensics",
+      "windows",
+      "event-logs",
+      "sigma",
+      "threat-hunting"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta de caza de amenazas y análisis forense centrada en los registros de eventos de Windows. Convierte montañas de logs en una línea temporal de detecciones ordenada por criticidad, apoyándose en reglas Sigma, para que veas de un vistazo qué es relevante en un incidente.",
+        "legitimateUse": "Analizar los eventos de tus propios sistemas Windows para reconstruir qué pasó y priorizar lo importante en una respuesta a incidentes."
+      },
+      "en": {
+        "summary": "A threat-hunting and forensic tool focused on Windows event logs. It turns mountains of logs into a timeline of detections sorted by severity, backed by Sigma rules, so you can see at a glance what matters in an incident.",
+        "legitimateUse": "Analyse your own Windows systems' events to reconstruct what happened and prioritise what matters in an incident response."
+      }
+    }
+  },
+  {
+    "id": "timesketch",
+    "category": "forensics",
+    "subcategory": "forensic-analysis",
+    "name": "Timesketch",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/google/timesketch",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "plaso",
+      "velociraptor"
+    ],
+    "tags": [
+      "forensics",
+      "timeline",
+      "dfir",
+      "collaboration"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta de análisis forense de líneas temporales pensada para trabajar en equipo. Importa cronologías (por ejemplo, las que genera Plaso) y permite buscar, etiquetar, anotar y correlacionar eventos entre varias personas, de modo que una investigación compleja se organiza y comparte con facilidad.",
+        "legitimateUse": "Organizar y analizar en equipo la línea temporal de un incidente en tus propios sistemas para entender la secuencia de los hechos."
+      },
+      "en": {
+        "summary": "A forensic timeline-analysis tool designed for teamwork. It imports timelines (for example those produced by Plaso) and lets several people search, tag, annotate and correlate events, so a complex investigation is easy to organise and share.",
+        "legitimateUse": "Organise and analyse, as a team, the timeline of an incident in your own systems to understand the sequence of events."
+      }
+    }
+  },
+  {
+    "id": "misp",
+    "category": "forensics",
+    "subcategory": "forensic-analysis",
+    "name": "MISP",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.misp-project.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "thehive",
+      "velociraptor"
+    ],
+    "tags": [
+      "threat-intel",
+      "ioc",
+      "sharing",
+      "dfir"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma de código abierto para almacenar y compartir inteligencia de amenazas. Recoge indicadores de compromiso (IPs, dominios, hashes, firmas) y contexto sobre campañas, y permite correlacionarlos y distribuirlos entre equipos y comunidades, de forma que la información de un ataque ayude a detectar y prevenir otros.",
+        "legitimateUse": "Gestionar y compartir de forma estructurada los indicadores de amenazas de tu organización para mejorar tu detección y la de tu comunidad."
+      },
+      "en": {
+        "summary": "An open-source platform to store and share threat intelligence. It gathers indicators of compromise (IPs, domains, hashes, signatures) and context about campaigns, and lets you correlate and distribute them across teams and communities, so information from one attack helps detect and prevent others.",
+        "legitimateUse": "Manage and share your organisation's threat indicators in a structured way to improve your detection and your community's."
+      }
+    }
+  },
+  {
+    "id": "thehive",
+    "category": "forensics",
+    "subcategory": "forensic-analysis",
+    "name": "TheHive",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/TheHive-Project/TheHive",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "misp",
+      "velociraptor"
+    ],
+    "tags": [
+      "dfir",
+      "incident-response",
+      "case-management",
+      "soc"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma de código abierto para gestionar la respuesta a incidentes de seguridad. Permite a un equipo (SOC/CSIRT) registrar casos y alertas, repartir tareas, adjuntar observables y coordinar la investigación en un único sitio, y se integra con MISP y otras herramientas de análisis.",
+        "legitimateUse": "Coordinar en tu propia organización la respuesta a incidentes: centralizar casos, tareas y evidencias para trabajar de forma ordenada."
+      },
+      "en": {
+        "summary": "An open-source platform to manage security incident response. It lets a team (SOC/CSIRT) record cases and alerts, assign tasks, attach observables and coordinate the investigation in one place, and it integrates with MISP and other analysis tools.",
+        "legitimateUse": "Coordinate incident response in your own organisation: centralise cases, tasks and evidence to work in an orderly way."
+      }
+    }
+  },
+  {
+    "id": "ida",
+    "category": "reversing",
+    "subcategory": "disassemblers",
+    "name": "IDA",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://hex-rays.com/ida-pro",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "ghidra",
+      "radare2",
+      "x64dbg"
+    ],
+    "tags": [
+      "reversing",
+      "disassembler",
+      "decompiler",
+      "debugger"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es el desensamblador, decompilador y depurador de referencia en ingeniería inversa, con 25 años de desarrollo. Carga un binario, reconstruye su código en ensamblador (y, con el decompilador, en pseudo-C) y te deja navegar, anotar y depurar para entender qué hace por dentro, con soporte para multitud de arquitecturas.",
+        "legitimateUse": "Analizar binarios propios o muestras autorizadas para comprender su funcionamiento, detectar comportamientos maliciosos o auditar tu propio software.",
+        "freeVersion": "IDA Free, gratuita para uso no comercial: desensamblador con funciones reducidas respecto a las ediciones de pago (IDA Home/Pro), suficiente para aprender y para muchos análisis.",
+        "price": "De pago por suscripción anual (IDA Home desde ~365 USD/año; IDA Pro, licencias nombradas/flotantes desde ~1.975 USD/año; decompiladores aparte). Consultado el 01/01/2027 en hex-rays.com/pricing."
+      },
+      "en": {
+        "summary": "The reference disassembler, decompiler and debugger in reverse engineering, with 25 years of development. It loads a binary, reconstructs its assembly code (and, with the decompiler, pseudo-C) and lets you navigate, annotate and debug to understand what it does inside, supporting many architectures.",
+        "legitimateUse": "Analyse your own binaries or authorised samples to understand how they work, spot malicious behaviour or audit your own software.",
+        "freeVersion": "IDA Free, free for non-commercial use: a disassembler with reduced features compared with the paid editions (IDA Home/Pro), enough for learning and many analyses.",
+        "price": "Paid, annual subscription (IDA Home from ~365 USD/yr; IDA Pro named/floating licenses from ~1,975 USD/yr; decompilers sold separately). Checked 2027-01-01 at hex-rays.com/pricing."
+      }
+    }
+  },
+  {
+    "id": "cutter",
+    "category": "reversing",
+    "subcategory": "disassemblers",
+    "name": "Cutter",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://cutter.re",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "radare2",
+      "ghidra"
+    ],
+    "tags": [
+      "reversing",
+      "disassembler",
+      "gui",
+      "decompiler"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una interfaz gráfica libre para ingeniería inversa construida sobre el motor de radare2 (rizin). Ofrece una experiencia visual (gráficos de flujo, navegación, decompilador integrado) más accesible que la línea de comandos, lo que la hace una buena puerta de entrada al reversing sin coste.",
+        "legitimateUse": "Analizar binarios propios o autorizados de forma visual para entender su lógica sin depender de herramientas de pago."
+      },
+      "en": {
+        "summary": "A free graphical interface for reverse engineering built on the radare2 (rizin) engine. It offers a visual experience (flow graphs, navigation, integrated decompiler) that is more accessible than the command line, making it a good free entry point to reversing.",
+        "legitimateUse": "Analyse your own or authorised binaries visually to understand their logic without relying on paid tools."
+      }
+    }
+  },
+  {
+    "id": "cape-sandbox",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "CAPE Sandbox",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "advanced",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/kevoreilly/CAPEv2",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "remnux",
+      "flare-vm",
+      "any-run"
+    ],
+    "tags": [
+      "sandbox",
+      "malware-analysis",
+      "automation",
+      "dynamic-analysis"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un sandbox automatizado de análisis de malware, sucesor de Cuckoo. Ejecuta una muestra en una máquina virtual aislada y registra su comportamiento (procesos, red, ficheros, llamadas al sistema), con especial foco en desempaquetar el malware y extraer su configuración, generando un informe completo del análisis.",
+        "legitimateUse": "Detonar muestras de malware en un entorno aislado y controlado para entender su comportamiento sin poner en riesgo tus sistemas."
+      },
+      "en": {
+        "summary": "An automated malware-analysis sandbox, the successor to Cuckoo. It runs a sample in an isolated virtual machine and records its behaviour (processes, network, files, system calls), with a focus on unpacking malware and extracting its configuration, producing a full analysis report.",
+        "legitimateUse": "Detonate malware samples in an isolated, controlled environment to understand their behaviour without putting your systems at risk."
+      }
+    }
+  },
+  {
+    "id": "any-run",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "ANY.RUN",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://any.run",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "cape-sandbox",
+      "remnux"
+    ],
+    "tags": [
+      "sandbox",
+      "malware-analysis",
+      "interactive",
+      "online"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un sandbox de análisis de malware online e interactivo: ejecutas una muestra en una máquina virtual en la nube y puedes interactuar con ella en tiempo real (clicar, abrir ficheros) mientras observas su comportamiento. Es muy útil para analizar malware y campañas de phishing sin montar un laboratorio propio.",
+        "legitimateUse": "Analizar de forma interactiva una muestra o un enlace sospechoso en un entorno aislado en la nube, sin exponer tus equipos.",
+        "freeVersion": "Plan Community, gratuito: análisis interactivo con entornos y funciones limitados (por ejemplo, tiempo de VM y tamaño de fichero reducidos, sin modo privado); los planes de pago (Hunter, Enterprise) amplían funciones y privacidad."
+      },
+      "en": {
+        "summary": "An online, interactive malware-analysis sandbox: you run a sample in a cloud virtual machine and can interact with it in real time (click, open files) while watching its behaviour. It is very useful for analysing malware and phishing campaigns without setting up your own lab.",
+        "legitimateUse": "Interactively analyse a suspicious sample or link in an isolated cloud environment, without exposing your own machines.",
+        "freeVersion": "Community plan, free: interactive analysis with limited environments and features (e.g. reduced VM time and file size, no private mode); paid plans (Hunter, Enterprise) expand features and privacy."
+      }
+    }
+  },
+  {
+    "id": "detect-it-easy",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "Detect It Easy (DIE)",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/horsicq/Detect-It-Easy",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "flare-vm",
+      "remnux"
+    ],
+    "tags": [
+      "malware-analysis",
+      "pe",
+      "packer",
+      "static-analysis"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta para identificar con qué se ha construido o empaquetado un fichero ejecutable. Analiza la estructura del binario (cabeceras, firmas, entropía) para decir el compilador, empaquetador o protector usado, un primer paso habitual antes de analizar malware para saber a qué te enfrentas.",
+        "legitimateUse": "Identificar el tipo y el empaquetado de un binario sospechoso en tu laboratorio antes de analizarlo más a fondo."
+      },
+      "en": {
+        "summary": "A tool to identify what an executable was built or packed with. It analyses the binary's structure (headers, signatures, entropy) to report the compiler, packer or protector used, a common first step before analysing malware to know what you are facing.",
+        "legitimateUse": "Identify the type and packing of a suspicious binary in your lab before analysing it further."
+      }
+    }
+  },
+  {
+    "id": "pestudio",
+    "category": "reversing",
+    "subcategory": "malware-env",
+    "name": "PEStudio",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.winitor.com",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "detect-it-easy",
+      "flare-vm"
+    ],
+    "tags": [
+      "malware-analysis",
+      "pe",
+      "static-analysis",
+      "triage"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta de análisis estático de ejecutables de Windows (PE) para triaje rápido de malware. Sin ejecutar el fichero, muestra sus indicadores sospechosos: librerías y funciones importadas, cadenas, recursos, firmas y señales de empaquetado, y los resalta para que detectes a simple vista lo potencialmente malicioso.",
+        "legitimateUse": "Examinar sin ejecutarlo un binario sospechoso de tu entorno para decidir rápidamente si merece un análisis más profundo.",
+        "freeVersion": "Gratuito para uso privado/personal; el uso comercial requiere una licencia de pago."
+      },
+      "en": {
+        "summary": "A static-analysis tool for Windows executables (PE) for fast malware triage. Without running the file, it shows its suspicious indicators: imported libraries and functions, strings, resources, signatures and packing signs, highlighting them so you can spot the potentially malicious at a glance.",
+        "legitimateUse": "Examine a suspicious binary from your environment without running it, to quickly decide whether it deserves deeper analysis.",
+        "freeVersion": "Free for private/personal use; commercial use requires a paid license."
+      }
+    }
   }
 ]
