@@ -1,22 +1,20 @@
 import { t } from "../i18n.js";
 
 /**
- * Filter bar. Lets the user narrow the tree by licence, platform, level, zone,
- * and two flags (GitHub, flagship). Filters combine with AND across groups and
- * OR within a group (e.g. "Terminal OR Web"). State lives in store.filters; this
- * view only reads it and dispatches toggles.
+ * Filtering. The filter panel (renderFilters) is toggled from the toolbar and
+ * only rendered when open. The legend row (renderLegend) always shows the
+ * licence colour key and, when filters are active, the active filters as
+ * removable chips. Filters combine AND across groups, OR within a group.
  */
 
-// Set-valued facets and the values each offers. Labels reuse the existing
-// license/platform/level/zone i18n namespaces.
+const PAID = "#D6409F"; // magenta — distinct from the zone colours
 const FACETS = [
-  { key: "license", values: ["free", "freemium", "paid"], dots: { free: "#2BBE8E", freemium: "#E0952B", paid: "#6b7180" } },
+  { key: "license", values: ["free", "freemium", "paid"], dots: { free: "#2BBE8E", freemium: "#E0952B", paid: PAID } },
   { key: "platform", values: ["cli", "web", "desktop", "mobile", "browser"] },
   { key: "level", values: ["beginner", "intermediate", "advanced"] },
   { key: "zone", values: ["offensive", "defensive", "transversal"], zoneDots: true },
 ];
 
-/** True when a tool passes every active filter. */
 export function matchesFilters(tool, f, zoneOf) {
   if (f.license.size && !f.license.has(tool.license)) return false;
   if (f.platform.size && !tool.platforms.some((p) => f.platform.has(p))) return false;
@@ -27,15 +25,28 @@ export function matchesFilters(tool, f, zoneOf) {
   return true;
 }
 
-/** Whether any filter is active (so the tree should hide non-matches). */
 export function anyActive(f) {
   return (
     f.license.size || f.platform.size || f.level.size || f.zone.size || f.github || f.flagship
   );
 }
 
+/** Number of individual filter values currently selected (for the toolbar badge). */
+export function countActive(f) {
+  return (
+    f.license.size +
+    f.platform.size +
+    f.level.size +
+    f.zone.size +
+    (f.github ? 1 : 0) +
+    (f.flagship ? 1 : 0)
+  );
+}
+
+/** The collapsible filter panel. Empty (hidden) unless filtersOpen is true. */
 export function renderFilters(store, data) {
-  const { locale, filters } = store.get();
+  const { locale, filters, filtersOpen } = store.get();
+  if (!filtersOpen) return document.createElement("div");
 
   const allTools = [...data.toolsById.values()];
   const total = allTools.length;
@@ -46,15 +57,13 @@ export function renderFilters(store, data) {
     `${dot ? `<span class="fchip__dot" style="background:${dot}"></span>` : ""}${label}</button>`;
 
   const facetRows = FACETS.map((facet) => {
-    const active = filters[facet.key];
+    const activeSet = filters[facet.key];
     const chips = facet.values
       .map((v) => {
-        const dot = facet.zoneDots
-          ? data.taxonomy.zones[v].accent
-          : facet.dots?.[v];
+        const dot = facet.zoneDots ? data.taxonomy.zones[v].accent : facet.dots?.[v];
         return chip(
           t(locale, `${facet.key}.${v}`),
-          active.has(v),
+          activeSet.has(v),
           `data-facet="${facet.key}" data-value="${v}"`,
           dot,
         );
@@ -71,26 +80,70 @@ export function renderFilters(store, data) {
     </div></div>`;
 
   const el = document.createElement("section");
-  el.className = "filters";
+  el.className = "filters-panel";
   el.setAttribute("aria-label", t(locale, "filter.title"));
   el.innerHTML = `
-    <div class="filters__head">
-      <span class="filters__title">${t(locale, "filter.title")}</span>
-      <span class="filters__count">${shown} ${t(locale, "filter.of")} ${total} ${t(locale, "filter.results")}</span>
-      ${anyActive(filters) ? `<button type="button" class="filters__clear" data-clear>${t(locale, "filter.clear")}</button>` : ""}
+    <div class="filters-panel__head">
+      <span class="filters-panel__count">${shown} ${t(locale, "filter.of")} ${total} ${t(locale, "filter.results")}</span>
+      ${anyActive(filters) ? `<button type="button" class="filters-panel__clear" data-clear>${t(locale, "filter.clear")}</button>` : ""}
     </div>
     ${facetRows}
     ${otherRow}`;
 
-  el.querySelectorAll("[data-facet]").forEach((btn) =>
+  wireToggles(el, store);
+  el.querySelector("[data-clear]")?.addEventListener("click", () => clearFilters(store));
+  return el;
+}
+
+/** Licence legend, plus active-filter chips (removable) when any are active. */
+export function renderLegend(store, data) {
+  const { locale, filters } = store.get();
+
+  const activeChips = [];
+  for (const facet of FACETS) {
+    for (const v of filters[facet.key]) {
+      const dot = facet.zoneDots ? data.taxonomy.zones[v].accent : facet.dots?.[v];
+      activeChips.push(
+        `<button type="button" class="achip" data-facet="${facet.key}" data-value="${v}">` +
+          `${dot ? `<span class="achip__dot" style="background:${dot}"></span>` : ""}` +
+          `${t(locale, `${facet.key}.${v}`)}<span class="achip__x" aria-hidden="true">×</span></button>`,
+      );
+    }
+  }
+  for (const key of ["github", "flagship"]) {
+    if (filters[key]) {
+      activeChips.push(
+        `<button type="button" class="achip" data-bool="${key}">${t(locale, `filter.${key}`)}<span class="achip__x" aria-hidden="true">×</span></button>`,
+      );
+    }
+  }
+
+  const legendItems = ["free", "freemium", "paid"]
+    .map(
+      (l) =>
+        `<span class="legend__item"><span class="tool-link__dot tool-link__dot--${l}"></span>${t(locale, `license.${l}`)}</span>`,
+    )
+    .join("");
+
+  const el = document.createElement("div");
+  el.className = "legend";
+  el.innerHTML = `
+    <div class="legend__active">${activeChips.join("")}</div>
+    <div class="legend__key"><span class="legend__title">${t(locale, "filter.license")}</span>${legendItems}</div>`;
+
+  wireToggles(el, store);
+  return el;
+}
+
+/* ---- intents ---- */
+
+function wireToggles(root, store) {
+  root.querySelectorAll("[data-facet]").forEach((btn) =>
     btn.addEventListener("click", () => toggleFacet(store, btn.dataset.facet, btn.dataset.value)),
   );
-  el.querySelectorAll("[data-bool]").forEach((btn) =>
+  root.querySelectorAll("[data-bool]").forEach((btn) =>
     btn.addEventListener("click", () => toggleBool(store, btn.dataset.bool)),
   );
-  el.querySelector("[data-clear]")?.addEventListener("click", () => clearFilters(store));
-
-  return el;
 }
 
 function toggleFacet(store, facet, value) {

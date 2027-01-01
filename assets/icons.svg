@@ -42,4 +42,7 @@
     <path d="M10.4 3 H16 a1 1 0 0 1 1 1 V9.6 L10 16.6 a1.6 1.6 0 0 1-2.2 0 L3.4 12.2 a1.6 1.6 0 0 1 0-2.2 Z"/>
     <circle cx="13.3" cy="6.7" r="1.1"/>
   </symbol>
+  <symbol id="icon-filter" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 4.5 H16.5 L11.8 10.2 V15.2 L8.2 16.8 V10.2 Z"/>
+  </symbol>
 </svg>

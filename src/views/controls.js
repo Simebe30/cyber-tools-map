@@ -1,25 +1,55 @@
 import { t } from "../i18n.js";
 import { search } from "../search.js";
 import { subKey } from "./tree.js";
+import { countActive } from "./filters.js";
 
 /**
- * Header controls: search box with a live results dropdown, language switch,
- * branch mode and theme toggle.
- *
- * The search reads the same query from the store that the input writes, and
- * resolves it against the precomputed index. Picking a result reveals the tool
- * in the tree (opens its category and subcategory), selects it so the panel
- * shows its card, and clears the query to close the dropdown.
+ * Header controls (top-right of the header): language switch and theme toggle.
+ * The rest of the interactive controls live in the toolbar below the header.
  */
-export function renderControls(store, data) {
-  const { locale, locales, theme, branchMode, query } = store.get();
+export function renderHeaderControls(store) {
+  const { locale, locales, theme } = store.get();
+
+  const el = document.createElement("div");
+  el.className = "header-controls";
+  el.innerHTML = `
+    <div class="segmented" role="group" aria-label="${t(locale, "controls.language")}">
+      ${locales
+        .map(
+          (loc) =>
+            `<button type="button" class="segmented__btn" data-locale="${loc}"
+                     aria-pressed="${loc === locale}">${loc.toUpperCase()}</button>`,
+        )
+        .join("")}
+    </div>
+    <button type="button" class="icon-btn" data-theme-toggle
+            aria-label="${t(locale, theme === "dark" ? "controls.toLight" : "controls.toDark")}">
+      <svg class="icon"><use href="#icon-${theme === "dark" ? "sun" : "moon"}"></use></svg>
+    </button>`;
+
+  el.querySelectorAll("[data-locale]").forEach((btn) =>
+    btn.addEventListener("click", () => store.set({ locale: btn.dataset.locale })),
+  );
+  el.querySelector("[data-theme-toggle]").addEventListener("click", () =>
+    store.set({ theme: theme === "dark" ? "light" : "dark" }),
+  );
+  return el;
+}
+
+/**
+ * Toolbar: search box (with live results dropdown), the Filters toggle button,
+ * and the two segmented view controls (open/close all, single/multi).
+ */
+export function renderToolbar(store, data) {
+  const { locale, branchMode, query, filters, filtersOpen } = store.get();
 
   const q = query.trim();
   const tools = q ? search(data.index, query).slice(0, 10) : [];
   const subcats = q ? searchSubcats(data, q, locale) : [];
+  const active = countActive(filters);
 
   const el = document.createElement("div");
-  el.className = "controls";
+  el.className = "toolbar";
   el.innerHTML = `
     <div class="search-wrap">
       <svg class="search-icon" aria-hidden="true"><use href="#icon-search"></use></svg>
@@ -31,29 +61,28 @@ export function renderControls(store, data) {
              aria-expanded="${q ? "true" : "false"}" />
       ${q ? renderResults(subcats, tools, locale, data) : ""}
     </div>
-    <div class="segmented" role="group" aria-label="${t(locale, "controls.language")}">
-      ${locales
-        .map(
-          (loc) =>
-            `<button type="button" class="segmented__btn" data-locale="${loc}"
-                     aria-pressed="${loc === locale}">${loc.toUpperCase()}</button>`,
-        )
-        .join("")}
-    </div>
-    <div class="segmented" role="group" aria-label="${t(locale, "controls.branchMode")}">
-      <button type="button" class="segmented__btn" data-branch="single"
-              aria-pressed="${branchMode === "single"}">${t(locale, "controls.branchSingle")}</button>
-      <button type="button" class="segmented__btn" data-branch="multi"
-              aria-pressed="${branchMode === "multi"}">${t(locale, "controls.branchMulti")}</button>
-    </div>
-    <div class="segmented" role="group" aria-label="${t(locale, "controls.treeActions")}">
-      <button type="button" class="segmented__btn" data-tree="expand">${t(locale, "controls.expandAll")}</button>
-      <button type="button" class="segmented__btn" data-tree="collapse">${t(locale, "controls.collapseAll")}</button>
-    </div>
-    <button type="button" class="icon-btn" data-theme-toggle
-            aria-label="${t(locale, theme === "dark" ? "controls.toLight" : "controls.toDark")}">
-      <svg class="icon"><use href="#icon-${theme === "dark" ? "sun" : "moon"}"></use></svg>
-    </button>`;
+
+    <button type="button" class="filters-btn${filtersOpen ? " filters-btn--open" : ""}"
+            data-filters-toggle aria-expanded="${filtersOpen ? "true" : "false"}">
+      <svg class="icon"><use href="#icon-filter"></use></svg>
+      <span>${t(locale, "filter.title")}</span>
+      ${active ? `<span class="filters-btn__badge">${active}</span>` : ""}
+      <svg class="icon filters-btn__chev" viewBox="0 0 14 14" fill="none"
+           stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 5 L7 9 L11 5"/></svg>
+    </button>
+
+    <div class="toolbar__views">
+      <div class="segmented" role="group" aria-label="${t(locale, "controls.treeActions")}">
+        <button type="button" class="segmented__btn" data-tree="expand">${t(locale, "controls.expandAll")}</button>
+        <button type="button" class="segmented__btn" data-tree="collapse">${t(locale, "controls.collapseAll")}</button>
+      </div>
+      <div class="segmented" role="group" aria-label="${t(locale, "controls.branchMode")}">
+        <button type="button" class="segmented__btn" data-branch="single"
+                aria-pressed="${branchMode === "single"}">${t(locale, "controls.branchSingle")}</button>
+        <button type="button" class="segmented__btn" data-branch="multi"
+                aria-pressed="${branchMode === "multi"}">${t(locale, "controls.branchMulti")}</button>
+      </div>
+    </div>`;
 
   el.querySelector(".search").addEventListener("input", (e) =>
     store.set({ query: e.target.value }),
@@ -66,35 +95,28 @@ export function renderControls(store, data) {
       selectSubcat(store, btn.dataset.resultCat, btn.dataset.resultSub),
     ),
   );
-  el.querySelectorAll("[data-locale]").forEach((btn) =>
-    btn.addEventListener("click", () => store.set({ locale: btn.dataset.locale })),
+  el.querySelector("[data-filters-toggle]").addEventListener("click", () =>
+    store.set({ filtersOpen: !filtersOpen }),
+  );
+  el.querySelectorAll("[data-tree]").forEach((btn) =>
+    btn.addEventListener("click", () => setAll(store, data, btn.dataset.tree === "expand")),
   );
   el.querySelectorAll("[data-branch]").forEach((btn) =>
     btn.addEventListener("click", () => {
       const mode = btn.dataset.branch;
       const patch = { branchMode: mode };
-      // Switching to "single" takes effect immediately: keep at most one
-      // category open instead of waiting for the next category click.
       if (mode === "single") {
         patch.openCategories = new Set([...store.get().openCategories].slice(0, 1));
       }
       store.set(patch);
     }),
   );
-  el.querySelectorAll("[data-tree]").forEach((btn) =>
-    btn.addEventListener("click", () => setAll(store, data, btn.dataset.tree === "expand")),
-  );
-  el.querySelector("[data-theme-toggle]").addEventListener("click", () =>
-    store.set({ theme: theme === "dark" ? "light" : "dark" }),
-  );
 
   return el;
 }
 
-/**
- * The dropdown: matching subcategories first (jump to a whole branch), then
- * matching tools. Shows an empty-state line when nothing matches.
- */
+/* ---- search dropdown ---- */
+
 function renderResults(subcats, tools, locale, data) {
   if (!subcats.length && !tools.length) {
     return `<div class="results-pop"><p class="results__count">${t(
@@ -140,7 +162,6 @@ function renderResults(subcats, tools, locale, data) {
   return `<div class="results-pop" role="listbox">${subSection}${toolSection}</div>`;
 }
 
-/** Subcategories whose localized label contains the query. */
 function searchSubcats(data, query, locale) {
   const needle = normalize(query);
   const out = [];
@@ -161,37 +182,6 @@ function searchSubcats(data, query, locale) {
   return out.slice(0, 6);
 }
 
-/** Open a subcategory from the search dropdown and close it. */
-function selectSubcat(store, catId, subId) {
-  const { branchMode, openCategories, openSubcategories } = store.get();
-  const openCats =
-    branchMode === "single" ? new Set([catId]) : new Set(openCategories).add(catId);
-  const openSubs = new Set(openSubcategories).add(subKey(catId, subId));
-  store.set({ openCategories: openCats, openSubcategories: openSubs, query: "" });
-}
-
-const normalize = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-
-/**
- * Open or close every branch at once. Expanding opens all categories and
- * subcategories; collapsing clears them. The single/multi mode is left
- * untouched — it only governs what a click on a category head does next.
- */
-function setAll(store, data, open) {
-  if (!open) {
-    store.set({ openCategories: new Set(), openSubcategories: new Set() });
-    return;
-  }
-  const openCats = new Set();
-  const openSubs = new Set();
-  for (const cat of data.taxonomy.categories) {
-    openCats.add(cat.id);
-    for (const sub of cat.subcategories ?? []) openSubs.add(subKey(cat.id, sub.id));
-  }
-  store.set({ openCategories: openCats, openSubcategories: openSubs });
-}
-
-/** Reveal the chosen tool in the tree, select it and close the dropdown. */
 function selectResult(store, data, id) {
   const tool = data.toolsById.get(id);
   if (!tool) return;
@@ -209,7 +199,31 @@ function selectResult(store, data, id) {
   });
 }
 
+function selectSubcat(store, catId, subId) {
+  const { branchMode, openCategories, openSubcategories } = store.get();
+  const openCats =
+    branchMode === "single" ? new Set([catId]) : new Set(openCategories).add(catId);
+  const openSubs = new Set(openSubcategories).add(subKey(catId, subId));
+  store.set({ openCategories: openCats, openSubcategories: openSubs, query: "" });
+}
+
+/** Open or close every branch at once (leaves the single/multi mode untouched). */
+function setAll(store, data, open) {
+  if (!open) {
+    store.set({ openCategories: new Set(), openSubcategories: new Set() });
+    return;
+  }
+  const openCats = new Set();
+  const openSubs = new Set();
+  for (const cat of data.taxonomy.categories) {
+    openCats.add(cat.id);
+    for (const sub of cat.subcategories ?? []) openSubs.add(subKey(cat.id, sub.id));
+  }
+  store.set({ openCategories: openCats, openSubcategories: openSubs });
+}
+
 const truncate = (s, n) => (s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s);
 const escapeAttr = (s) => s.replace(/"/g, "&quot;");
 const escapeHtml = (s) =>
   s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const normalize = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
