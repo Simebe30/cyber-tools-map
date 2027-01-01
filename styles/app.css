@@ -74,6 +74,12 @@ a { color: var(--link); }
 .category__illu { width: 90px; height: 60px; color: var(--zone); flex: none; }
 .category__desc { margin: 0; font-size: 13px; color: var(--text-muted); line-height: 1.5; }
 .subcategory__desc { margin: 0 0 var(--space-1); font-size: 12.5px; color: var(--text-muted); line-height: 1.45; }
+.howto__flag { margin: 0 0 var(--space-1); }
+.howto__pill {
+  display: inline-block; font-size: 10.5px; font-weight: 600; letter-spacing: .02em;
+  color: var(--text-muted); background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 999px; padding: 2px 9px;
+}
 .howto {
   display: flex; align-items: stretch; gap: 6px;
   list-style: none; margin: 0 0 var(--space-2); padding: 0;

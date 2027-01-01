@@ -13,7 +13,8 @@
     "closePanel": "Close panel",
     "emptyPanel": "Pick a tool to see its details.",
     "pricingTitle": "Pricing",
-    "howItWorks": "How it works"
+    "howItWorks": "How it works",
+    "typicalFlow": "typical flow"
   },
   "controls": {
     "branchMode": "Open branches",
