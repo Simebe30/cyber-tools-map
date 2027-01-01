@@ -25,7 +25,10 @@
     "branchMulti": "Several at once",
     "toLight": "Switch to light mode",
     "toDark": "Switch to dark mode",
-    "language": "Language"
+    "language": "Language",
+    "expandAll": "Expand all",
+    "collapseAll": "Collapse all",
+    "treeActions": "Open or close all branches"
   },
   "zone": {
     "offensive": "Offensive",

@@ -25,7 +25,10 @@
     "branchMulti": "Varias a la vez",
     "toLight": "Cambiar a modo claro",
     "toDark": "Cambiar a modo oscuro",
-    "language": "Idioma"
+    "language": "Idioma",
+    "expandAll": "Abrir todo",
+    "collapseAll": "Cerrar todo",
+    "treeActions": "Abrir o cerrar todas las ramas"
   },
   "zone": {
     "offensive": "Ofensiva",

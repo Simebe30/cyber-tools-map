@@ -44,6 +44,10 @@ export function renderControls(store, data) {
       <button type="button" class="segmented__btn" data-branch="multi"
               aria-pressed="${branchMode === "multi"}">${t(locale, "controls.branchMulti")}</button>
     </div>
+    <div class="segmented" role="group" aria-label="${t(locale, "controls.treeActions")}">
+      <button type="button" class="segmented__btn" data-tree="expand">${t(locale, "controls.expandAll")}</button>
+      <button type="button" class="segmented__btn" data-tree="collapse">${t(locale, "controls.collapseAll")}</button>
+    </div>
     <button type="button" class="icon-btn" data-theme-toggle
             aria-label="${t(locale, theme === "dark" ? "controls.toLight" : "controls.toDark")}">
       <svg class="icon"><use href="#icon-${theme === "dark" ? "sun" : "moon"}"></use></svg>
@@ -60,6 +64,9 @@ export function renderControls(store, data) {
   );
   el.querySelectorAll("[data-branch]").forEach((btn) =>
     btn.addEventListener("click", () => store.set({ branchMode: btn.dataset.branch })),
+  );
+  el.querySelectorAll("[data-tree]").forEach((btn) =>
+    btn.addEventListener("click", () => setAll(store, data, btn.dataset.tree === "expand")),
   );
   el.querySelector("[data-theme-toggle]").addEventListener("click", () =>
     store.set({ theme: theme === "dark" ? "light" : "dark" }),
@@ -93,6 +100,25 @@ function renderResults(results, locale) {
       )
       .join("")}
   </ul>`;
+}
+
+/**
+ * Open or close every branch at once. Expanding opens all categories and
+ * subcategories; collapsing clears them. The single/multi mode is left
+ * untouched — it only governs what a click on a category head does next.
+ */
+function setAll(store, data, open) {
+  if (!open) {
+    store.set({ openCategories: new Set(), openSubcategories: new Set() });
+    return;
+  }
+  const openCats = new Set();
+  const openSubs = new Set();
+  for (const cat of data.taxonomy.categories) {
+    openCats.add(cat.id);
+    for (const sub of cat.subcategories ?? []) openSubs.add(subKey(cat.id, sub.id));
+  }
+  store.set({ openCategories: openCats, openSubcategories: openSubs });
 }
 
 /** Reveal the chosen tool in the tree, select it and close the dropdown. */
