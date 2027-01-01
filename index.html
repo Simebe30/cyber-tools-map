@@ -4,6 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Cyber Tools Map</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" />
   <link rel="stylesheet" href="styles/tokens.css" />
   <link rel="stylesheet" href="styles/app.css" />
 </head>
@@ -12,10 +15,20 @@
   <div id="sprite" hidden></div>
 
   <div class="app">
+    <div class="app__accent" aria-hidden="true"><span></span><span></span><span></span></div>
     <header class="app__header">
-      <div class="app__titles">
-        <h1 class="app__title">Cyber Tools Map</h1>
-        <p class="app__subtitle" data-i18n="app.subtitle"></p>
+      <div class="app__brand">
+        <svg class="app__logo" viewBox="0 0 34 34" aria-hidden="true">
+          <line x1="9" y1="17" x2="25" y2="9" stroke="var(--border-strong)" stroke-width="1.4" />
+          <line x1="9" y1="17" x2="25" y2="25" stroke="var(--border-strong)" stroke-width="1.4" />
+          <circle cx="9" cy="17" r="5" fill="#9333EA" />
+          <circle cx="25" cy="9" r="5" fill="#EA580C" />
+          <circle cx="25" cy="25" r="5" fill="#2563EB" />
+        </svg>
+        <div class="app__titles">
+          <h1 class="app__title">cyber-tools-map<span class="app__cursor" aria-hidden="true"></span></h1>
+          <p class="app__subtitle" data-i18n="app.subtitle"></p>
+        </div>
       </div>
       <div id="controls"></div>
     </header>
