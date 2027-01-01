@@ -10,8 +10,8 @@ import { createStore } from "./state.js";
 import { loadLocales, t } from "./i18n.js";
 import { buildIndex } from "./search.js";
 import { buildGlossaryMatcher } from "./glossary.js";
-import { renderControls } from "./views/controls.js";
-import { renderFilters } from "./views/filters.js";
+import { renderHeaderControls, renderToolbar } from "./views/controls.js";
+import { renderFilters, renderLegend } from "./views/filters.js";
 import { renderTree, subKey } from "./views/tree.js";
 import { renderPanel } from "./views/panel.js";
 
@@ -71,6 +71,7 @@ async function boot() {
     theme: "dark",
     branchMode: "single", // "single" = opening a category closes the others
     query: "",
+    filtersOpen: false, // whether the filter panel is expanded
     filters: {
       license: new Set(),
       platform: new Set(),
@@ -86,7 +87,9 @@ async function boot() {
 
   const mounts = {
     controls: document.getElementById("controls"),
+    toolbar: document.getElementById("toolbar"),
     filters: document.getElementById("filters"),
+    legend: document.getElementById("legend"),
     tree: document.getElementById("tree"),
     panel: document.getElementById("panel"),
   };
@@ -120,26 +123,15 @@ function render(store, data, mounts) {
     node.textContent = t(locale, node.dataset.i18n);
   }
 
-  // License colour legend, so the dots next to each tool are self-explanatory.
-  const legend = document.getElementById("legend");
-  if (legend) {
-    legend.innerHTML =
-      `<span class="legend__title">${t(locale, "app.legendTitle")}</span>` +
-      ["free", "freemium", "paid"]
-        .map(
-          (l) =>
-            `<span class="legend__item"><span class="tool-link__dot tool-link__dot--${l}"></span>${t(locale, `license.${l}`)}</span>`,
-        )
-        .join("");
-  }
-
-  replace(mounts.controls, renderControls(store, data));
+  replace(mounts.controls, renderHeaderControls(store));
+  replace(mounts.toolbar, renderToolbar(store, data));
   replace(mounts.filters, renderFilters(store, data));
+  replace(mounts.legend, renderLegend(store, data));
   replace(mounts.tree, renderTree(store, data));
   replace(mounts.panel, renderPanel(store, data));
 
   if (searchWasFocused) {
-    const input = mounts.controls.querySelector(".search");
+    const input = mounts.toolbar.querySelector(".search");
     if (input) {
       input.focus();
       // type="search" rejects setSelectionRange in some browsers; ignore then.
