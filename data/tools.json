@@ -6556,5 +6556,169 @@
         "price": "Free plan (hundreds of rooms and 1 hr/day of attack machine, no card, no expiry); paid Premium and MAX plans for full learning paths and advanced content. Checked 2027-01-01 at https://tryhackme.com/pricing"
       }
     }
+  },
+  {
+    "id": "commando-vm",
+    "category": "work-environments",
+    "subcategory": "distros-vms",
+    "name": "Commando VM",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/mandiant/commando-vm",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "kali-linux",
+      "flare-vm"
+    ],
+    "tags": [
+      "windows",
+      "pentest",
+      "red-team",
+      "vm",
+      "distro"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una distribución ofensiva basada en Windows: parte de una instalación limpia de Windows y, con scripts automáticos, la convierte en un entorno de pentesting y red team con un amplio conjunto de herramientas preinstaladas. Viene a ser el equivalente a Kali pero en Windows, pensado sobre todo para evaluar entornos Active Directory y trabajar de forma nativa con .NET y utilidades propias de Windows.",
+        "legitimateUse": "Montar tu propio entorno de trabajo ofensivo en Windows para auditar con permiso tus sistemas o practicar en laboratorios, aprovechando herramientas nativas de Windows."
+      },
+      "en": {
+        "summary": "A Windows-based offensive distribution: it starts from a clean Windows install and, with automated scripts, turns it into a pentesting and red-team environment with a broad set of preinstalled tools. It is essentially the Windows equivalent of Kali, aimed especially at assessing Active Directory environments and working natively with .NET and Windows utilities.",
+        "legitimateUse": "Build your own Windows offensive work environment to audit your own systems with permission or practise in labs, taking advantage of native Windows tooling."
+      }
+    }
+  },
+  {
+    "id": "portswigger-academy",
+    "category": "labs",
+    "subcategory": "platforms",
+    "name": "PortSwigger Web Security Academy",
+    "license": "free",
+    "github": false,
+    "appliesTo": [
+      "individual"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://portswigger.net/web-security",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "hackthebox",
+      "tryhackme"
+    ],
+    "tags": [
+      "web-security",
+      "training",
+      "labs",
+      "free",
+      "platform"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma online y gratuita para aprender seguridad web, creada por los autores de Burp Suite. Combina material teórico con laboratorios interactivos en el navegador donde explotas vulnerabilidades reales (inyección SQL, XSS, SSRF, deserialización…) en aplicaciones de prueba, con dificultad creciente. Es una de las referencias para formarse en pentesting web.",
+        "legitimateUse": "Aprender y practicar ataques web de forma legal en los laboratorios que la propia plataforma te proporciona, ideal para formarte en seguridad de aplicaciones web."
+      },
+      "en": {
+        "summary": "A free online platform to learn web security, created by the authors of Burp Suite. It combines theory with interactive browser labs where you exploit real vulnerabilities (SQL injection, XSS, SSRF, deserialization…) in test applications, with increasing difficulty. It is one of the references for learning web pentesting.",
+        "legitimateUse": "Legally learn and practise web attacks in the labs the platform itself provides, ideal for training in web application security."
+      }
+    }
+  },
+  {
+    "id": "overthewire",
+    "category": "labs",
+    "subcategory": "platforms",
+    "name": "OverTheWire",
+    "license": "free",
+    "github": false,
+    "appliesTo": [
+      "individual"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "beginner",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://overthewire.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "root-me"
+    ],
+    "tags": [
+      "wargames",
+      "linux",
+      "training",
+      "free",
+      "platform"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es un conjunto de 'wargames' gratuitos para aprender seguridad jugando. Te conectas por SSH a sus servidores y vas resolviendo niveles encadenados (empezando por Bandit, para fundamentos de Linux y línea de comandos), donde cada nivel te da la pista o la contraseña del siguiente. Es un clásico para empezar desde cero con Linux y seguridad.",
+        "legitimateUse": "Practicar de forma legal en los servidores de wargames que la plataforma ofrece para ese fin, aprendiendo Linux, redes y seguridad paso a paso."
+      },
+      "en": {
+        "summary": "A set of free 'wargames' to learn security by playing. You connect over SSH to their servers and solve chained levels (starting with Bandit, for Linux and command-line fundamentals), where each level gives you the clue or password for the next. It is a classic way to start from scratch with Linux and security.",
+        "legitimateUse": "Legally practise on the wargame servers the platform provides for that purpose, learning Linux, networking and security step by step."
+      }
+    }
+  },
+  {
+    "id": "root-me",
+    "category": "labs",
+    "subcategory": "platforms",
+    "name": "Root Me",
+    "license": "freemium",
+    "github": false,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://www.root-me.org",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "overthewire",
+      "hackthebox"
+    ],
+    "tags": [
+      "ctf",
+      "challenges",
+      "training",
+      "platform"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una plataforma online con cientos de retos de ciberseguridad de todos los niveles, mantenida por una asociación sin ánimo de lucro. Cubre web, criptografía, forense, redes, esteganografía y más, con entornos virtuales donde practicar y una comunidad que comparte soluciones. Es de las bibliotecas de retos más grandes y variadas.",
+        "legitimateUse": "Resolver de forma legal los retos y entornos que la propia plataforma ofrece para aprender, cubriendo muchas áreas de la ciberseguridad.",
+        "price": "Acceso gratuito a la mayoría de retos; suscripción Premium (y Root-Me PRO para organizaciones) para contenido y entornos adicionales. Consultado el 01/01/2027 en https://www.root-me.org"
+      },
+      "en": {
+        "summary": "An online platform with hundreds of cybersecurity challenges of all levels, maintained by a non-profit association. It covers web, cryptography, forensics, networking, steganography and more, with virtual environments to practise in and a community that shares solutions. It is one of the largest and most varied challenge libraries.",
+        "legitimateUse": "Legally solve the challenges and environments the platform itself offers for learning, covering many areas of cybersecurity.",
+        "price": "Free access to most challenges; Premium subscription (and Root-Me PRO for organisations) for extra content and environments. Checked 2027-01-01 at https://www.root-me.org"
+      }
+    }
   }
 ]
