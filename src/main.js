@@ -97,15 +97,34 @@ async function boot() {
 function render(store, data, mounts) {
   const { locale } = store.get();
 
+  // Every render rebuilds the controls from scratch, which would drop focus
+  // from the search box after each keystroke. Remember whether it was focused
+  // (and the caret) so we can restore it once the new input is mounted.
+  const active = document.activeElement;
+  const searchWasFocused = active?.classList?.contains("search");
+  const caret = searchWasFocused ? active.selectionStart : null;
+
   // Fill the static text nodes in index.html (subtitle, disclaimer) for the
   // active language.
   for (const node of document.querySelectorAll("[data-i18n]")) {
     node.textContent = t(locale, node.dataset.i18n);
   }
 
-  replace(mounts.controls, renderControls(store));
+  replace(mounts.controls, renderControls(store, data));
   replace(mounts.tree, renderTree(store, data));
   replace(mounts.panel, renderPanel(store, data));
+
+  if (searchWasFocused) {
+    const input = mounts.controls.querySelector(".search");
+    if (input) {
+      input.focus();
+      // type="search" rejects setSelectionRange in some browsers; ignore then.
+      try {
+        const pos = caret ?? input.value.length;
+        input.setSelectionRange(pos, pos);
+      } catch {}
+    }
+  }
 }
 
 /** Swap a mount point's single child without losing the container element. */
