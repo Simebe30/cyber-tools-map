@@ -461,7 +461,7 @@ a { color: var(--link); }
 .map-crumbs button { background: transparent; border: 0; color: var(--text-muted); font: inherit; cursor: pointer; padding: 2px 4px; border-radius: 6px; }
 .map-crumbs button:hover { color: var(--text); text-decoration: underline; }
 .map-crumbs__sep { color: var(--text-muted); }
-.map-crumbs__cur { color: var(--text); font-weight: 600; }
+.map-crumbs__cur { color: var(--zone, var(--text)); font-weight: 700; }
 .map-hub--cat .map-node__box { fill: color-mix(in srgb, var(--zone) 14%, var(--surface)); stroke: var(--zone); }
 .map-illo-box {
   border: 1px solid var(--border-soft); border-radius: 12px; padding: 12px 14px;
