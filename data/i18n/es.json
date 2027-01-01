@@ -15,7 +15,8 @@
     "pricingTitle": "Precio",
     "howItWorks": "Cómo funciona",
     "typicalFlow": "flujo típico",
-    "freeVersionTitle": "Versión gratuita"
+    "freeVersionTitle": "Versión gratuita",
+    "securityTitle": "Aviso de seguridad"
   },
   "controls": {
     "branchMode": "Ramas abiertas",

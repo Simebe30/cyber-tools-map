@@ -80,6 +80,14 @@ export function renderPanel(store, data) {
          </div>`
       : ""}
 
+    <!-- Security notice: only for tools with a current advisory worth flagging -->
+    ${text.security
+      ? `<div class="callout callout--security" role="note">
+           <span class="callout__label">${t(locale, "app.securityTitle")}</span>
+           <p style="margin:var(--space-2) 0 0">${annotate(data.glossary, text.security, locale)}</p>
+         </div>`
+      : ""}
+
     <!-- Facts grid. "Applies to" only shows when the tool declares it -->
     <dl class="meta">
       ${tool.appliesTo ? `<div><dt>${t(locale, "field.appliesTo")}</dt>

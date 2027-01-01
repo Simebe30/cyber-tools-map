@@ -15,7 +15,8 @@
     "pricingTitle": "Pricing",
     "howItWorks": "How it works",
     "typicalFlow": "typical flow",
-    "freeVersionTitle": "Free version"
+    "freeVersionTitle": "Free version",
+    "securityTitle": "Security notice"
   },
   "controls": {
     "branchMode": "Open branches",

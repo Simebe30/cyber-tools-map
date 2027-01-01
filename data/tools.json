@@ -8416,13 +8416,58 @@
         "summary": "Es la plataforma de referencia para el análisis de enlaces en investigaciones OSINT. Representa en un grafo las relaciones entre entidades (dominios, correos, IPs, infraestructura, perfiles) y, mediante 'transforms' que consultan fuentes de datos, va expandiendo ese grafo de forma automática, de modo que puedes ver conexiones que en una lista de texto pasarían desapercibidas.",
         "legitimateUse": "Mapear la infraestructura y las relaciones expuestas de tu propia organización (dominios, subdominios, servidores, correos) en investigaciones autorizadas para entender y reducir tu superficie de ataque.",
         "freeVersion": "Community Edition (plan Basic), gratuita con registro: permite crear grafos y ejecutar transforms con límites en el número de resultados y en el acceso a datos comerciales; suficiente para aprender análisis de enlaces.",
-        "price": "Planes de pago para uso intensivo y comercial: Professional (del orden de 5.000 €/año por usuario, la cifra varía según la fuente y el revendedor) y Organization a medida. Consultado el 01/01/2027 en maltego.com/pricing."
+        "price": "Planes de pago para uso intensivo y comercial: Professional (del orden de 5.000 €/año por usuario, la cifra varía según la fuente y el revendedor) y Organization a medida. Consultado el 01/01/2027 en maltego.com/pricing.",
+        "security": "Consultado el 01/01/2027. El instalador para Windows de Maltego se ha visto afectado por fallos que permiten ejecución de código. Por un lado, una vulnerabilidad propia del instalador (CVE-2026-107090, en la versión 4.13.0 del instalador de Windows): permite a un atacante local ejecutar código por la lógica de resolución de ejecutables, y afecta solo al instalador, no a las instalaciones ya hechas salvo que se vuelva a ejecutar. Por otro, a raíz del fallo de Java “Java4Shell” (CVE-2026-114938), Maltego retiró temporalmente el instalador de Windows de Maltego Graph Desktop mientras preparaba una versión parcheada (los servicios en la nube quedaron mitigados). Descarga siempre desde maltego.com y verifica la versión antes de (re)ejecutar el instalador."
       },
       "en": {
         "summary": "The reference platform for link analysis in OSINT investigations. It represents the relationships between entities (domains, emails, IPs, infrastructure, profiles) in a graph and, through 'transforms' that query data sources, expands that graph automatically, so you can see connections that would go unnoticed in a text list.",
         "legitimateUse": "Map your own organisation's exposed infrastructure and relationships (domains, subdomains, servers, emails) in authorised investigations to understand and reduce your attack surface.",
         "freeVersion": "Community Edition (Basic plan), free with registration: lets you build graphs and run transforms with limits on the number of results and on commercial-data access; enough to learn link analysis.",
-        "price": "Paid plans for heavy and commercial use: Professional (around EUR 5,000/yr per user, the figure varies by source and reseller) and Organization (custom). Checked 2027-01-01 at maltego.com/pricing."
+        "price": "Paid plans for heavy and commercial use: Professional (around EUR 5,000/yr per user, the figure varies by source and reseller) and Organization (custom). Checked 2027-01-01 at maltego.com/pricing.",
+        "security": "Checked 2027-01-01. Maltego's Windows installer has been affected by code-execution flaws. First, an installer-specific vulnerability (CVE-2026-107090, in Windows installer version 4.13.0): it lets a local attacker run code via the installer's executable-resolution logic, and affects only the installer, not already-installed instances unless it is re-run. Second, following the Java “Java4Shell” flaw (CVE-2026-114938), Maltego temporarily withdrew the Windows installer of Maltego Graph Desktop while preparing a patched release (its cloud services were mitigated). Always download from maltego.com and check the version before (re)running the installer."
+      }
+    }
+  },
+  {
+    "id": "maigret",
+    "category": "osint",
+    "subcategory": "social",
+    "name": "Maigret",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "individual",
+      "organization"
+    ],
+    "platforms": [
+      "cli"
+    ],
+    "level": "intermediate",
+    "status": "active",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/soxoj/maigret",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "sherlock",
+      "holehe",
+      "spiderfoot"
+    ],
+    "tags": [
+      "osint",
+      "username",
+      "accounts",
+      "social",
+      "footprint"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta que, a partir de un nombre de usuario, comprueba en miles de sitios web si existe una cuenta con ese nombre y recopila la información pública asociada. Sobre cada coincidencia extrae datos del perfil y genera un informe, de modo que reúne en un solo sitio la huella pública ligada a ese alias. Es el sucesor más potente de Sherlock.",
+        "legitimateUse": "Comprobar en qué servicios existe tu propio nombre de usuario y qué información pública tuya queda expuesta, para cerrar o limpiar cuentas que no recordabas."
+      },
+      "en": {
+        "summary": "A tool that, from a username, checks thousands of websites for an account with that name and collects the associated public information. For each match it extracts profile data and builds a report, gathering in one place the public footprint tied to that alias. It is the more powerful successor to Sherlock.",
+        "legitimateUse": "Check which services your own username exists on and what public information about you is exposed, so you can close or clean up accounts you had forgotten."
       }
     }
   }
