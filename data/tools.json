@@ -8470,5 +8470,45 @@
         "legitimateUse": "Check which services your own username exists on and what public information about you is exposed, so you can close or clean up accounts you had forgotten."
       }
     }
+  },
+  {
+    "id": "foca",
+    "category": "osint",
+    "subcategory": "metadata",
+    "name": "FOCA",
+    "license": "free",
+    "github": true,
+    "appliesTo": [
+      "organization",
+      "individual"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "level": "intermediate",
+    "status": "historical",
+    "flagship": false,
+    "osiLayer": null,
+    "url": "https://github.com/ElevenPaths/FOCA",
+    "verifiedAt": "2027-01-01",
+    "related": [
+      "exiftool"
+    ],
+    "tags": [
+      "metadata",
+      "documents",
+      "fingerprinting",
+      "osint"
+    ],
+    "i18n": {
+      "es": {
+        "summary": "Es una herramienta para encontrar metadatos e información oculta en los documentos que una organización publica en su web (PDF, ficheros de Office, etc.). Localiza y descarga esos documentos, les extrae datos como nombres de usuario, rutas internas, software o servidores, y con ello ayuda a dibujar un mapa de la infraestructura de la organización. Hoy está sin mantenimiento (última versión de 2022) y funciona solo en Windows.",
+        "legitimateUse": "Analizar los documentos que tu propia organización ha publicado en internet para ver qué metadatos estáis filtrando sin querer y limpiarlos antes de que los aproveche un atacante."
+      },
+      "en": {
+        "summary": "A tool to find metadata and hidden information in the documents an organisation publishes on its website (PDFs, Office files, etc.). It locates and downloads those documents, extracts data such as usernames, internal paths, software or servers, and thereby helps map the organisation's infrastructure. It is now unmaintained (last release in 2022) and runs only on Windows.",
+        "legitimateUse": "Analyse the documents your own organisation has published online to see what metadata you are leaking unintentionally and clean it before an attacker uses it."
+      }
+    }
   }
 ]
