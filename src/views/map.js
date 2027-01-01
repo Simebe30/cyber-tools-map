@@ -18,6 +18,10 @@ const ROW_H = 74;
 const TOP = 56;
 const LIC_COLOR = { free: "#2BBE8E", freemium: "#E0952B", paid: "#D6409F" };
 
+/** Estimated box width: a fixed minimum that grows only when the label is long. */
+const nodeWidth = (label, { lead = 42, min = 170 } = {}) =>
+  Math.max(min, Math.round(lead + (label ? label.length : 0) * 7.2 + 16));
+
 const escapeHtml = (s) =>
   s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
@@ -46,9 +50,9 @@ function renderOverview(store, data) {
   const H = TOP * 2 + ROW_H * (rows - 1) + NODE_H;
   const hubY = H / 2;
   const rowY = (i) => TOP + NODE_H / 2 + i * ROW_H;
-  const NODE_W = 215;
+  const MINW = 170;
   const LEFT_X = 110;
-  const RIGHT_X = W - LEFT_X - NODE_W;
+  const RIGHT_X = 675;
   const HUB_W = 184;
   const HUB_H = 72;
   const HUB_L = (W - HUB_W) / 2;
@@ -58,20 +62,23 @@ function renderOverview(store, data) {
 
   const node = (c, i, side) => {
     const accent = data.taxonomy.zones[c.zone].accent;
+    const label = t(locale, `category.${c.id}`);
+    const w = nodeWidth(label, { min: MINW });
     const x = side === "left" ? LEFT_X : RIGHT_X;
     const y = rowY(i);
-    return `<g class="map-node map-node--pill" data-category="${c.id}" style="--zone:${accent}"
-               role="button" tabindex="0" aria-label="${escapeHtml(t(locale, `category.${c.id}`))}">
-      <rect class="map-node__box" x="${x}" y="${y - NODE_H / 2}" width="${NODE_W}" height="${NODE_H}" rx="${NODE_H / 2}"/>
+    return `<g class="map-node" data-category="${c.id}" style="--zone:${accent}"
+               role="button" tabindex="0" aria-label="${escapeHtml(label)}">
+      <rect class="map-node__box" x="${x}" y="${y - NODE_H / 2}" width="${w}" height="${NODE_H}" rx="10"/>
       <use class="map-node__ico" href="#icon-${c.icon}" x="${x + 16}" y="${y - 9}" width="18" height="18" style="color:${accent}"/>
-      <text class="map-node__label" x="${x + 42}" y="${y + 4}" style="fill:${accent}">${escapeHtml(t(locale, `category.${c.id}`))}</text>
+      <text class="map-node__label" x="${x + 42}" y="${y + 4}" style="fill:${accent}">${escapeHtml(label)}</text>
     </g>`;
   };
   const link = (c, i, side) => {
     const y = rowY(i);
+    const w = nodeWidth(t(locale, `category.${c.id}`), { min: MINW });
     const d =
       side === "left"
-        ? `M${HUB_L} ${hubY} H${SPINE_L} V${y} H${LEFT_X + NODE_W}`
+        ? `M${HUB_L} ${hubY} H${SPINE_L} V${y} H${LEFT_X + w}`
         : `M${HUB_R} ${hubY} H${SPINE_R} V${y} H${RIGHT_X}`;
     return `<path class="map-link map-link--bus" d="${d}"/>`;
   };
@@ -132,9 +139,7 @@ function renderCategoryLevel(store, data) {
   const CAT_X = 30;
   const CAT_W = 250;
   const SUB_X = 400;
-  const SUB_W = 330;
   const TOOL_X = 810;
-  const TOOL_W = 320;
   const SPINE1 = 365;
   const SPINE2 = 775;
   const BOX_H = 152;
@@ -148,6 +153,7 @@ function renderCategoryLevel(store, data) {
   let y = T;
   for (const x of subs) {
     x.y = y;
+    x.w = nodeWidth(t(locale, `subcategory.${x.sub.id}`), { min: 190 });
     y += NH + GAP;
     if (x.sub.id === mapSubcategory) {
       x.boxY = y;
@@ -157,6 +163,7 @@ function renderCategoryLevel(store, data) {
   const subBottom = y;
   const sel = selIndex >= 0 ? subs[selIndex] : null;
   const toolY = (i) => (sel ? sel.y : T) + i * (NH + GAP);
+  const toolW = (tool) => nodeWidth(`${tool.name}${tool.flagship ? " *" : ""}`, { lead: 30, min: 190 });
 
   const subLinks = subs
     .map(
@@ -168,7 +175,7 @@ function renderCategoryLevel(store, data) {
     ? tools
         .map(
           (_, i) =>
-            `<path class="map-link" style="stroke:${accent}" d="M${SUB_X + SUB_W} ${sel.y + MID} H${SPINE2} V${toolY(i) + MID} H${TOOL_X}"/>`,
+            `<path class="map-link" style="stroke:${accent}" d="M${SUB_X + sel.w} ${sel.y + MID} H${SPINE2} V${toolY(i) + MID} H${TOOL_X}"/>`,
         )
         .join("")
     : "";
@@ -193,16 +200,16 @@ function renderCategoryLevel(store, data) {
       return `<g class="map-node${on ? " map-node--on" : ""}" data-subcategory="${x.sub.id}"
                  style="--zone:${accent}" role="button" tabindex="0"
                  aria-label="${escapeHtml(t(locale, `subcategory.${x.sub.id}`))}">
-        <rect class="map-node__box" x="${SUB_X}" y="${x.y}" width="${SUB_W}" height="${NH}" rx="${MID}"/>
+        <rect class="map-node__box" x="${SUB_X}" y="${x.y}" width="${x.w}" height="${NH}" rx="10"/>
         <use class="map-node__ico" href="#icon-${cat.icon}" x="${SUB_X + 14}" y="${x.y + MID - 9}" width="18" height="18" style="color:${accent}"/>
         <text class="map-node__label" x="${SUB_X + 40}" y="${x.y + MID + 4}" style="fill:${accent}">${escapeHtml(t(locale, `subcategory.${x.sub.id}`))}</text>
-        <text class="map-node__count" x="${SUB_X + SUB_W - 14}" y="${x.y + MID + 4}" text-anchor="end">${x.tools.length}</text>
+        <text class="map-node__count" x="${SUB_X + x.w - 14}" y="${x.y + MID + 4}" text-anchor="end">${x.tools.length}</text>
       </g>`;
     })
     .join("");
 
   const subBox = sel
-    ? `<foreignObject x="${SUB_X}" y="${sel.boxY}" width="${SUB_W}" height="${BOX_H}">
+    ? `<foreignObject x="${SUB_X}" y="${sel.boxY}" width="${Math.max(sel.w, 300)}" height="${BOX_H}">
         <div xmlns="http://www.w3.org/1999/xhtml" class="map-subbox" style="--zone:${accent}">
           <p class="map-illo-desc">${escapeHtml(t(locale, `subcategoryDesc.${sel.sub.id}`))}</p>
           ${howtoStrip(data, cat, sel.sub, locale)}
@@ -215,7 +222,7 @@ function renderCategoryLevel(store, data) {
       const on = tool.id === selectedToolId;
       return `<g class="map-node${on ? " map-node--on" : ""}" data-tool="${tool.id}"
                  style="--zone:${accent}" role="button" tabindex="0" aria-label="${escapeHtml(tool.name)}">
-        <rect class="map-node__box" x="${TOOL_X}" y="${toolY(i)}" width="${TOOL_W}" height="${NH}" rx="${MID}"/>
+        <rect class="map-node__box" x="${TOOL_X}" y="${toolY(i)}" width="${toolW(tool)}" height="${NH}" rx="10"/>
         <circle cx="${TOOL_X + 16}" cy="${toolY(i) + MID}" r="4.5" fill="${LIC_COLOR[tool.license] || "#888"}"/>
         <text class="map-node__label map-tool__label" x="${TOOL_X + 30}" y="${toolY(i) + MID + 4}">${escapeHtml(tool.name)}${tool.flagship ? " ★" : ""}</text>
       </g>`;

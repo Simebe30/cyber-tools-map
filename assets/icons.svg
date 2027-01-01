@@ -45,4 +45,10 @@
   <symbol id="icon-filter" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
     <path d="M3.5 4.5 H16.5 L11.8 10.2 V15.2 L8.2 16.8 V10.2 Z"/>
   </symbol>
+  <symbol id="icon-expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 8 V4 H8"/><path d="M16 8 V4 H12"/><path d="M4 12 V16 H8"/><path d="M16 12 V16 H12"/>
+  </symbol>
+  <symbol id="icon-compress" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 4 V8 H4"/><path d="M12 4 V8 H16"/><path d="M8 16 V12 H4"/><path d="M12 16 V12 H16"/>
+  </symbol>
 </svg>

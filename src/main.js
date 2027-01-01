@@ -74,6 +74,7 @@ async function boot() {
     mapCategory: null, // map drill-down: selected category (level 1)
     mapSubcategory: null, // map drill-down: selected subcategory (level 2)
     branchMode: "single", // "single" = opening a category closes the others
+    mapFocus: false, // focus mode: show only the search + an enlarged map
     query: "",
     filtersOpen: false, // whether the filter panel is expanded
     filters: {
@@ -104,13 +105,20 @@ async function boot() {
   store.subscribe((state) => {
     document.documentElement.dataset.theme = state.theme;
     document.documentElement.dataset.view = state.view;
+    document.documentElement.dataset.focus = state.mapFocus && state.view === "map" ? "on" : "off";
     document.documentElement.lang = state.locale;
     render(store, data, mounts);
+  });
+
+  // Leave focus mode with Escape.
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && store.get().mapFocus) store.set({ mapFocus: false });
   });
 
   render(store, data, mounts); // first paint
   document.documentElement.dataset.theme = "dark";
   document.documentElement.dataset.view = store.get().view;
+  document.documentElement.dataset.focus = "off";
 }
 
 /** Rebuilds the three views from the current state. */
