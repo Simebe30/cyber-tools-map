@@ -241,7 +241,7 @@ function renderCategoryLevel(store, data) {
     ${subLinks}${toolLinks}${catCard}${subNodes}${subBox}${toolNodes}
   </svg>`;
 
-  const crumb = `<nav class="map-crumbs" aria-label="breadcrumb">
+  const crumb = `<nav class="map-crumbs" style="--zone:${accent}" aria-label="breadcrumb">
       <button type="button" data-crumb="overview">${t(locale, "view.root")}</button>
       <span class="map-crumbs__sep">›</span>
       <button type="button" data-crumb="category"${mapSubcategory ? "" : ' class="map-crumbs__cur"'}>${escapeHtml(t(locale, `category.${cat.id}`))}</button>
