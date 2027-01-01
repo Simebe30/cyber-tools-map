@@ -70,7 +70,7 @@ function renderOverview(store, data) {
                role="button" tabindex="0" aria-label="${escapeHtml(label)}">
       <rect class="map-node__box" x="${x}" y="${y - NODE_H / 2}" width="${w}" height="${NODE_H}" rx="10"/>
       <use class="map-node__ico" href="#icon-${c.icon}" x="${x + 16}" y="${y - 9}" width="18" height="18" style="color:${accent}"/>
-      <text class="map-node__label" x="${x + 42}" y="${y + 4}" style="fill:${accent}">${escapeHtml(label)}</text>
+      <text class="map-node__label" x="${x + 42}" y="${y + 4}">${escapeHtml(label)}</text>
     </g>`;
   };
   const link = (c, i, side) => {
@@ -202,7 +202,7 @@ function renderCategoryLevel(store, data) {
                  aria-label="${escapeHtml(t(locale, `subcategory.${x.sub.id}`))}">
         <rect class="map-node__box" x="${SUB_X}" y="${x.y}" width="${x.w}" height="${NH}" rx="10"/>
         <use class="map-node__ico" href="#icon-${cat.icon}" x="${SUB_X + 14}" y="${x.y + MID - 9}" width="18" height="18" style="color:${accent}"/>
-        <text class="map-node__label" x="${SUB_X + 40}" y="${x.y + MID + 4}" style="fill:${accent}">${escapeHtml(t(locale, `subcategory.${x.sub.id}`))}</text>
+        <text class="map-node__label" x="${SUB_X + 40}" y="${x.y + MID + 4}">${escapeHtml(t(locale, `subcategory.${x.sub.id}`))}</text>
         <text class="map-node__count" x="${SUB_X + x.w - 14}" y="${x.y + MID + 4}" text-anchor="end">${x.tools.length}</text>
       </g>`;
     })
