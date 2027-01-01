@@ -252,6 +252,9 @@
     "map": "Mapa",
     "hint": "Pulsa una categoría para ver sus subcategorías y herramientas.",
     "categories": "categorías",
-    "toggle": "Vista"
+    "toggle": "Vista",
+    "back": "Volver",
+    "backMap": "Volver al mapa",
+    "noResults": "Ninguna herramienta cumple los filtros."
   }
 }

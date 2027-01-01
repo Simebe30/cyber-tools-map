@@ -71,7 +71,8 @@ async function boot() {
     locales: LOCALES,
     theme: "dark",
     view: "map", // "map" (hub overview) or "tree" (accordion); mobile forces tree via CSS
-    mapCategory: null, // which category's detail is open in the map view
+    mapCategory: null, // map drill-down: selected category (level 1)
+    mapSubcategory: null, // map drill-down: selected subcategory (level 2)
     branchMode: "single", // "single" = opening a category closes the others
     query: "",
     filtersOpen: false, // whether the filter panel is expanded
