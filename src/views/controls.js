@@ -3,6 +3,8 @@ import { search } from "../search.js";
 import { subKey } from "./tree.js";
 import { countActive } from "./filters.js";
 
+const LIC_COLOR = { free: "#2BBE8E", freemium: "#E0952B", paid: "#D6409F" };
+
 /**
  * Header controls (top-right of the header): language switch and theme toggle.
  * The rest of the interactive controls live in the toolbar below the header.
@@ -53,8 +55,7 @@ export function renderToolbar(store, data) {
   const { locale, branchMode, query, filters, filtersOpen } = store.get();
 
   const q = query.trim();
-  const tools = q ? search(data.index, query).slice(0, 10) : [];
-  const subcats = q ? searchSubcats(data, q, locale) : [];
+  const tools = q ? search(data.index, query).slice(0, 14) : [];
   const active = countActive(filters);
 
   const el = document.createElement("div");
@@ -68,7 +69,7 @@ export function renderToolbar(store, data) {
              aria-label="${t(locale, "app.searchLabel")}"
              autocomplete="off" role="combobox"
              aria-expanded="${q ? "true" : "false"}" />
-      ${q ? renderResults(subcats, tools, locale, data) : ""}
+      ${q ? renderResults(tools, locale, data) : ""}
     </div>
 
     <button type="button" class="filters-btn${filtersOpen ? " filters-btn--open" : ""}"
@@ -126,49 +127,52 @@ export function renderToolbar(store, data) {
 
 /* ---- search dropdown ---- */
 
-function renderResults(subcats, tools, locale, data) {
-  if (!subcats.length && !tools.length) {
+function renderResults(tools, locale, data) {
+  if (!tools.length) {
     return `<div class="results-pop"><p class="results__count">${t(
       locale,
       "app.searchNoResults",
     )}</p></div>`;
   }
 
-  const subSection = subcats.length
-    ? `<p class="results__group">${t(locale, "app.searchGroupSubcats")}</p>
-       ${subcats
-         .map((s) => {
-           const accent = data.taxonomy.zones[s.zone].accent;
-           return `<button type="button" class="results__item" role="option"
-                     data-result-sub="${s.subId}" data-result-cat="${s.catId}">
-             <span class="results__row">
-               <span class="results__dot" style="background:${accent}"></span>
-               <span class="results__name">${escapeHtml(s.label)}</span>
-               <span class="results__badge">${s.count}</span>
-             </span>
-           </button>`;
-         })
-         .join("")}`
-    : "";
+  // Group the matching tools under their "Category › Subcategory" path.
+  const groups = [];
+  const byKey = new Map();
+  for (const tool of tools) {
+    const key = `${tool.category}/${tool.subcategory}`;
+    let g = byKey.get(key);
+    if (!g) {
+      g = { cat: tool.category, sub: tool.subcategory, items: [] };
+      byKey.set(key, g);
+      groups.push(g);
+    }
+    g.items.push(tool);
+  }
 
-  const toolSection = tools.length
-    ? `<p class="results__group">${t(locale, "app.searchGroupTools")}</p>
-       ${tools
-         .map(
-           (tool) => `<button type="button" class="results__item" role="option" data-result-id="${tool.id}">
-             <span class="results__path">${escapeHtml(
-               t(locale, `category.${tool.category}`),
-             )} › ${escapeHtml(t(locale, `subcategory.${tool.subcategory}`))}</span>
-             <span class="results__name">${escapeHtml(tool.name)}</span>
-             <span class="results__snip">${escapeHtml(
-               truncate(tool.i18n[locale]?.summary ?? "", 90),
-             )}</span>
-           </button>`,
-         )
-         .join("")}`
-    : "";
+  const body = groups
+    .map((g) => {
+      const accent = data.taxonomy.zones[data.zoneOf(g.cat)].accent;
+      const head = `<button type="button" class="results__group" style="color:${accent}"
+          data-result-sub="${g.sub}" data-result-cat="${g.cat}">
+          <span class="results__griddot" style="background:${accent}"></span>${escapeHtml(t(locale, `category.${g.cat}`))} › ${escapeHtml(t(locale, `subcategory.${g.sub}`))}</button>`;
+      const items = g.items
+        .map(
+          (tool) => `<button type="button" class="results__item" role="option" data-result-id="${tool.id}">
+            <span class="results__name">
+              <span class="results__lic" style="background:${LIC_COLOR[tool.license] || "#888"}"></span>
+              ${escapeHtml(tool.name)}${tool.flagship ? " ★" : ""}
+              ${tool.license === "paid" ? `<span class="results__pay">${escapeHtml(t(locale, "license.paid"))}</span>` : ""}
+            </span>
+            <span class="results__snip">${escapeHtml(truncate(tool.i18n[locale]?.summary ?? "", 95))}</span>
+          </button>`,
+        )
+        .join("");
+      return head + items;
+    })
+    .join("");
 
-  return `<div class="results-pop" role="listbox">${subSection}${toolSection}</div>`;
+  return `<div class="results-pop" role="listbox">${body}
+    <p class="results__foot">${t(locale, "app.searchFoot")}</p></div>`;
 }
 
 function searchSubcats(data, query, locale) {
