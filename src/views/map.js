@@ -33,8 +33,15 @@ export function renderMap(store, data) {
 function renderOverview(store, data) {
   const { locale } = store.get();
   const cats = data.taxonomy.categories;
+  // Offensive categories on the right; transversal (then defensive) on the
+  // left, keeping each zone's own order — matches the reference layout.
+  const zoneRank = { transversal: 0, defensive: 1 };
   const right = cats.filter((c) => c.zone === "offensive");
-  const left = cats.filter((c) => c.zone !== "offensive");
+  const left = cats
+    .map((c, i) => ({ c, i }))
+    .filter((o) => o.c.zone !== "offensive")
+    .sort((a, b) => zoneRank[a.c.zone] - zoneRank[b.c.zone] || a.i - b.i)
+    .map((o) => o.c);
   const rows = Math.max(left.length, right.length);
   const H = TOP * 2 + ROW_H * (rows - 1) + NODE_H;
   const hubY = H / 2;
@@ -44,31 +51,37 @@ function renderOverview(store, data) {
   const RIGHT_X = W - LEFT_X - NODE_W;
   const HUB_W = 184;
   const HUB_H = 72;
+  const HUB_L = (W - HUB_W) / 2;
+  const HUB_R = HUB_L + HUB_W;
+  const SPINE_L = HUB_L - 42;
+  const SPINE_R = HUB_R + 42;
 
   const node = (c, i, side) => {
     const accent = data.taxonomy.zones[c.zone].accent;
     const x = side === "left" ? LEFT_X : RIGHT_X;
     const y = rowY(i);
-    return `<g class="map-node" data-category="${c.id}" style="--zone:${accent}"
+    return `<g class="map-node map-node--pill" data-category="${c.id}" style="--zone:${accent}"
                role="button" tabindex="0" aria-label="${escapeHtml(t(locale, `category.${c.id}`))}">
-      <rect class="map-node__box" x="${x}" y="${y - NODE_H / 2}" width="${NODE_W}" height="${NODE_H}" rx="10"/>
-      <circle class="map-node__dot" cx="${x + 16}" cy="${y}" r="4"/>
-      <text class="map-node__label" x="${x + 30}" y="${y + 4}">${escapeHtml(t(locale, `category.${c.id}`))}</text>
+      <rect class="map-node__box" x="${x}" y="${y - NODE_H / 2}" width="${NODE_W}" height="${NODE_H}" rx="${NODE_H / 2}"/>
+      <use class="map-node__ico" href="#icon-${c.icon}" x="${x + 16}" y="${y - 9}" width="18" height="18" style="color:${accent}"/>
+      <text class="map-node__label" x="${x + 42}" y="${y + 4}" style="fill:${accent}">${escapeHtml(t(locale, `category.${c.id}`))}</text>
     </g>`;
   };
   const link = (c, i, side) => {
-    const accent = data.taxonomy.zones[c.zone].accent;
     const y = rowY(i);
-    const [x1, x2] = side === "left" ? [408, LEFT_X + NODE_W] : [W - 408, RIGHT_X];
-    return `<path class="map-link" style="stroke:${accent}" d="M${x1} ${hubY} L${x2} ${y}"/>`;
+    const d =
+      side === "left"
+        ? `M${HUB_L} ${hubY} H${SPINE_L} V${y} H${LEFT_X + NODE_W}`
+        : `M${HUB_R} ${hubY} H${SPINE_R} V${y} H${RIGHT_X}`;
+    return `<path class="map-link map-link--bus" d="${d}"/>`;
   };
 
-  const svg = `<svg class="map-svg" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+  const svg = `<svg class="map-svg map-overview" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
     ${left.map((c, i) => link(c, i, "left")).join("")}
     ${right.map((c, i) => link(c, i, "right")).join("")}
     <g class="map-hub">
-      <rect class="map-hub__box" x="${(W - HUB_W) / 2}" y="${hubY - HUB_H / 2}" width="${HUB_W}" height="${HUB_H}" rx="14"/>
-      <text class="map-hub__title" x="${W / 2}" y="${hubY - 4}" text-anchor="middle">Cyber Tools Map</text>
+      <rect class="map-hub__box" x="${HUB_L}" y="${hubY - HUB_H / 2}" width="${HUB_W}" height="${HUB_H}" rx="16"/>
+      <text class="map-hub__title" x="${W / 2}" y="${hubY - 4}" text-anchor="middle">${escapeHtml(t(locale, "view.root"))}</text>
       <text class="map-hub__sub" x="${W / 2}" y="${hubY + 16}" text-anchor="middle">${cats.length} ${t(locale, "view.categories")}</text>
     </g>
     ${left.map((c, i) => node(c, i, "left")).join("")}
