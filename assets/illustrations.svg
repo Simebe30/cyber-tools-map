@@ -6,10 +6,13 @@
     <path d="M91 65l9 9" stroke-width="4" stroke-linecap="round"/>
   </symbol>
   <symbol id="illu-scanning" viewBox="0 0 120 80" fill="none" stroke="currentColor">
-    <circle cx="60" cy="42" r="30" stroke-width="3" opacity=".4"/>
-    <circle cx="60" cy="42" r="18" stroke-width="3" opacity=".4"/>
-    <path d="M60 42V12M60 42l26-14" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="78" cy="30" r="4" fill="currentColor" stroke="none"/>
+    <circle cx="60" cy="42" r="30" stroke-width="3" opacity=".35"/>
+    <circle cx="60" cy="42" r="18" stroke-width="3" opacity=".35"/>
+    <path d="M60 42L60 12A30 30 0 0185.5 27Z" fill="currentColor" opacity=".16" stroke="none"/>
+    <path d="M60 42L85.5 27" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="74" cy="34" r="3.5" fill="currentColor" stroke="none"/>
+    <circle cx="48" cy="55" r="3" fill="currentColor" stroke="none" opacity=".7"/>
+    <circle cx="60" cy="42" r="2.5" fill="currentColor" stroke="none"/>
   </symbol>
   <symbol id="illu-network-analysis" viewBox="0 0 120 80" fill="none" stroke="currentColor">
     <path d="M14 56h16l8-30 10 48 10-56 10 48 8-26h20" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -64,9 +67,11 @@
     <path d="M48 42l9 9 17-18" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   </symbol>
   <symbol id="illu-reversing" viewBox="0 0 120 80" fill="none" stroke="currentColor">
-    <ellipse cx="54" cy="44" rx="14" ry="18" stroke-width="4"/>
-    <path d="M54 26v-8M40 34l-10-6M68 34l10-6M38 44H26M70 44h12M42 56l-10 8M66 56l10 8" stroke-width="3" stroke-linecap="round"/>
-    <path d="M54 30v28" stroke-width="2.5" opacity=".6"/>
+    <rect x="28" y="26" width="34" height="34" rx="3" stroke-width="4"/>
+    <rect x="38" y="36" width="14" height="14" rx="2" stroke-width="3" opacity=".6"/>
+    <path d="M28 34h-8M28 43h-8M28 52h-8M62 34h8M62 43h8M62 52h8M38 26v-8M48 26v-8M38 60v8M48 60v8" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="80" cy="54" r="14" stroke-width="4"/>
+    <path d="M90 64l10 10" stroke-width="4" stroke-linecap="round"/>
   </symbol>
   <symbol id="illu-privacy" viewBox="0 0 120 80" fill="none" stroke="currentColor">
     <rect x="40" y="38" width="40" height="30" rx="5" stroke-width="4"/>
