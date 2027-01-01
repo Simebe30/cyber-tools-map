@@ -75,8 +75,9 @@ function renderOverview(store, data) {
 
   const el = wrap(`<div class="map-canvas">${svg}</div>
     <p class="map-hint">${t(locale, "view.hint")}</p>`);
+  const pz = panZoom(el.querySelector(".map-canvas"));
   el.querySelectorAll("[data-category]").forEach((g) =>
-    activate(g, () => store.set({ mapCategory: g.dataset.category, mapSubcategory: null })),
+    activate(g, () => store.set({ mapCategory: g.dataset.category, mapSubcategory: null }), pz),
   );
   return el;
 }
@@ -140,8 +141,9 @@ function renderCategoryLevel(store, data) {
   el.querySelector("[data-back]").addEventListener("click", () =>
     store.set({ mapCategory: null, mapSubcategory: null }),
   );
+  const pz = panZoom(el.querySelector(".map-canvas"));
   el.querySelectorAll("[data-subcategory]").forEach((g) =>
-    activate(g, () => store.set({ mapSubcategory: g.dataset.subcategory })),
+    activate(g, () => store.set({ mapSubcategory: g.dataset.subcategory }), pz),
   );
   return el;
 }
@@ -185,12 +187,95 @@ function wrap(html) {
   return el;
 }
 
-function activate(node, fn) {
-  node.addEventListener("click", fn);
+function activate(node, fn, pz) {
+  node.addEventListener("click", () => {
+    if (pz && pz.moved()) return; // ignore the click that ends a drag
+    fn();
+  });
   node.addEventListener("keydown", (e) => {
     if (e.key === "Enter" || e.key === " ") {
       e.preventDefault();
       fn();
     }
   });
+}
+
+/**
+ * Turn a .map-canvas into a pannable / zoomable viewport: drag to move the
+ * diagram, wheel to zoom. Returns a `moved()` guard so a drag doesn't trigger a
+ * node click. Pan/zoom state is local (resets when the view re-renders).
+ */
+function panZoom(canvas) {
+  const svg = canvas.querySelector("svg");
+  const vb = svg.viewBox.baseVal;
+  const W = vb.width || 1000;
+  const H = vb.height || 700;
+  Object.assign(svg.style, {
+    position: "absolute",
+    top: "0",
+    left: "0",
+    width: `${W}px`,
+    height: `${H}px`,
+    transformOrigin: "0 0",
+  });
+
+  let scale = 1;
+  let tx = 0;
+  let ty = 0;
+  let moved = false;
+  const apply = () => {
+    svg.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
+  };
+
+  const center = () => {
+    const cw = canvas.clientWidth;
+    const ch = canvas.clientHeight;
+    if (!cw) return;
+    scale = Math.min(1, cw / W);
+    tx = (cw - W * scale) / 2;
+    ty = Math.max(12, (ch - H * scale) / 2);
+    apply();
+  };
+  requestAnimationFrame(center);
+
+  canvas.addEventListener("pointerdown", (e) => {
+    moved = false;
+    canvas.classList.add("grabbing");
+    const startX = e.clientX;
+    const startY = e.clientY;
+    const otx = tx;
+    const oty = ty;
+    const move = (ev) => {
+      tx = otx + (ev.clientX - startX);
+      ty = oty + (ev.clientY - startY);
+      if (Math.hypot(ev.clientX - startX, ev.clientY - startY) > 4) moved = true;
+      apply();
+    };
+    const up = () => {
+      canvas.classList.remove("grabbing");
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("pointerup", up);
+    };
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", up);
+  });
+
+  canvas.addEventListener(
+    "wheel",
+    (e) => {
+      e.preventDefault();
+      const rect = canvas.getBoundingClientRect();
+      const mx = e.clientX - rect.left;
+      const my = e.clientY - rect.top;
+      const factor = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+      const ns = Math.min(3, Math.max(0.3, scale * factor));
+      tx = mx - (mx - tx) * (ns / scale);
+      ty = my - (my - ty) * (ns / scale);
+      scale = ns;
+      apply();
+    },
+    { passive: false },
+  );
+
+  return { moved: () => moved };
 }
