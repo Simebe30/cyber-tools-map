@@ -498,3 +498,22 @@ a { color: var(--link); }
 :root[data-focus="on"] .filters-btn:not(.focus-btn) { display: none; }
 :root[data-focus="on"] .map-canvas { height: 88vh; }
 .focus-btn[aria-pressed="true"] { color: var(--zone, var(--text)); border-color: var(--border-strong); }
+
+/* ---- Map: merged category card (hub + description) ---- */
+.map-catcard {
+  box-sizing: border-box; height: 100%; padding: 12px 14px;
+  border: 1.5px solid var(--zone); border-radius: 14px;
+  background: color-mix(in srgb, var(--zone) 10%, var(--surface-2));
+}
+.map-catcard__head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.map-catcard__ico {
+  display: flex; align-items: center; justify-content: center; flex: none;
+  width: 34px; height: 34px; border-radius: 9px;
+  border: 1px solid var(--zone); color: var(--zone);
+  background: color-mix(in srgb, var(--zone) 16%, var(--surface-2));
+}
+.map-catcard__ico svg { width: 18px; height: 18px; }
+.map-catcard__meta { min-width: 0; }
+.map-catcard__name { margin: 0; font-size: 14px; font-weight: 600; color: var(--text); }
+.map-catcard__count { margin: 2px 0 0; font-size: 11.5px; color: var(--text-muted); }
+.map-catcard__desc { margin: 0; font-size: 12px; line-height: 1.45; color: var(--text); }
