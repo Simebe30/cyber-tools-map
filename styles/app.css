@@ -129,7 +129,7 @@ a { color: var(--link); }
   border: 0; border-radius: var(--radius); background: transparent;
   color: var(--text); font: inherit; text-align: left; cursor: pointer;
 }
-.tool-link:hover { background: var(--border-soft); }
+.tool-link:hover { background: color-mix(in srgb, var(--zone) 10%, transparent); }
 .tool-link__name { font-family: var(--font-mono); font-size: 13px; }
 .tool-link__dot { width: 8px; height: 8px; border-radius: 50%; flex: none; align-self: center; }
 .tool-link__dot--free { background: #2BBE8E; }
@@ -348,3 +348,19 @@ a { color: var(--link); }
   background: color-mix(in srgb, var(--zone) 4%, transparent);
   padding-right: var(--space-3);
 }
+
+/* ---- Hover states ---- */
+.field:hover { border-color: var(--text-muted); }
+.subcategory__head:hover { background: var(--surface-2); }
+.subcategory[data-open="true"] .subcategory__head:hover { background: color-mix(in srgb, var(--zone) 18%, transparent); }
+.segmented__btn:not([aria-pressed="true"]):hover { background: var(--surface-2); }
+
+/* ---- Hover states (zone-adapted inside categories, neutral for chrome) ---- */
+.category__head:hover { background: color-mix(in srgb, var(--zone) 10%, var(--surface)); }
+.category[data-open="true"] > .category__head:hover { background: color-mix(in srgb, var(--zone) 16%, var(--surface)); }
+.icon-btn:hover { background: var(--surface-2); border-color: var(--text-muted); }
+.fchip:not(.fchip--on):hover { border-color: var(--text-muted); background: color-mix(in srgb, var(--text-muted) 12%, var(--surface-2)); }
+.achip:hover { border-color: var(--text-muted); background: color-mix(in srgb, var(--text-muted) 12%, var(--surface-2)); }
+.results__item:hover, .results__item:focus-visible { background: color-mix(in srgb, var(--text-muted) 10%, var(--surface-2)); }
+.filters-panel__clear:hover, .filters-btn:hover { color: var(--text); }
+.panel__cta:hover { opacity: 0.88; }
