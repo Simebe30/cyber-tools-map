@@ -517,3 +517,13 @@ a { color: var(--link); }
 .map-catcard__name { margin: 0; font-size: 14px; font-weight: 600; color: var(--text); }
 .map-catcard__count { margin: 2px 0 0; font-size: 11.5px; color: var(--text-muted); }
 .map-catcard__desc { margin: 0; font-size: 12px; line-height: 1.45; color: var(--text); }
+
+/* ---- Filters panel: close (X) next to Clear ---- */
+.filters-panel__actions { margin-left: auto; display: flex; align-items: center; gap: var(--space-3); }
+.filters-panel__clear { margin-left: 0; }
+.filters-panel__close {
+  display: inline-flex; align-items: center; justify-content: center; padding: 3px;
+  background: transparent; border: 0; color: var(--text-muted); cursor: pointer; border-radius: 6px;
+}
+.filters-panel__close:hover { color: var(--text); background: var(--border-soft); }
+.filters-panel__close .icon { width: 16px; height: 16px; }
